@@ -7547,10 +7547,10 @@
       }
     ]
   },
-  "settled_accuracy": "53.9%",
-  "settled_count": 783,
-  "holding_count": 170,
-  "total_success": 422,
+  "settled_accuracy": "54.0%",
+  "settled_count": 785,
+  "holding_count": 169,
+  "total_success": 424,
   "total_fail": 361,
   "2026-03-30": {
     "predictions": [
@@ -19450,10 +19450,12 @@
         "settlement_days": 10,
         "position": "5-10%",
         "score": 90,
-        "result": "holding",
-        "settled_date": null,
-        "settled_price": null,
-        "holding_days": 1
+        "result": "success",
+        "settled_date": "2026-11-30",
+        "settled_price": 45.3,
+        "holding_days": 1,
+        "return_pct": 2.49,
+        "fail_reason": "鐵律出場（盤前已決）：11-27 法人爆量賣超 L4（-5,744 張佔 5 日均量 22.1%）列 11-30 開盤出場；入帳價依規則用當日收盤 45.3（停損 39.78 未觸，當日低點 41.4）。開盤價 42.9，若實際開盤賣出約 -2.94%，與帳面 +2.49% 不同"
       },
       {
         "symbol": "2603",
@@ -19465,6 +19467,29 @@
         "settlement_days": 10,
         "position": "5-10%",
         "score": 78,
+        "result": "success",
+        "settled_date": "2026-11-30",
+        "settled_price": 254.5,
+        "holding_days": 1,
+        "return_pct": 0.2,
+        "fail_reason": "鐵律出場（盤前已決）：11-27 法人爆量賣超 L4（-2,424 張佔 8.6%）列 11-30 開盤出場；入帳價依規則用當日收盤 254.5（停損 228.6 未觸，當日低點 248）。開盤價 249，若實際開盤賣出約 -1.97%，與帳面 +0.20% 不同"
+      }
+    ],
+    "settled_accuracy": null,
+    "settled_count": 0
+  },
+  "2026-11-30": {
+    "predictions": [
+      {
+        "symbol": "2610",
+        "name": "華航",
+        "recommend_price": 21.6,
+        "target_price": 23.33,
+        "stop_loss": 19.44,
+        "stop_loss_pct": -10,
+        "settlement_days": 10,
+        "position": "5-10%",
+        "score": 94,
         "result": "holding",
         "settled_date": null,
         "settled_price": null,

@@ -32,9 +32,9 @@
       "settlement_days": 10,
       "position": "5-10%",
       "score": 90,
-      "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "result": "success",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "entry_rule": "參考昨收；開盤高於 45.5（+3%）不追；開盤低於停損價 39.78 不進場",
       "score_breakdown": {
         "時事": 21,
@@ -53,11 +53,15 @@
       "intraday_pct_vs_recommend": -6.45,
       "intraday_time": "12:43:11",
       "intraday_status": "續抱不加碼；開盤43.85符合進場規則；今日-6.45%，出場訊號工具列強烈建議出場（跌破MA5/MA10），三鐵律未觸發；距停損39.78僅3.8%",
-      "actual_close": 42.15,
-      "close_price": 42.15,
-      "return_pct": -4.64,
-      "change_percent": -4.64,
-      "holding_status": "D0；收 42.15（-4.6%）距停損 39.78 5.6%；今日法人 -5,744 張佔 5 日均量 22.1% → L4，次日開盤出場"
+      "actual_close": 45.3,
+      "close_price": 45.3,
+      "return_pct": 2.49,
+      "change_percent": 2.49,
+      "holding_status": "已結算 success",
+      "settled_date": "2026-11-30",
+      "settled_price": 45.3,
+      "success_note": "鐵律出場（盤前已決）：11-27 法人爆量賣超 L4（-5,744 張佔 5 日均量 22.1%）列 11-30 開盤出場；入帳價依規則用當日收盤 45.3（停損 39.78 未觸，當日低點 41.4）。開盤價 42.9，若實際開盤賣出約 -2.94%，與帳面 +2.49% 不同",
+      "sync_note": "v8.3.7 三處同步：①tracking_2026-11-27.json（來源） ②tracking_2026-11-30.json removed_stocks ③predictions.json"
     },
     {
       "stock_code": "2603",
@@ -70,9 +74,9 @@
       "settlement_days": 10,
       "position": "5-10%",
       "score": 78,
-      "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "result": "success",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "entry_rule": "參考昨收；開盤高於 261.5（+3%）不追；開盤低於停損價 228.6 不進場",
       "score_breakdown": {
         "時事": 22,
@@ -90,11 +94,15 @@
       "intraday_pct_vs_recommend": -2.56,
       "intraday_time": "12:43:06",
       "intraday_status": "續抱；開盤253.5符合進場規則；跌破MA10（一般訊號），反轉L0",
-      "actual_close": 249.0,
-      "close_price": 249.0,
-      "return_pct": -1.97,
-      "change_percent": -1.97,
-      "holding_status": "D0；收 249（-2.0%）距停損 228.6 8.2%；今日法人 -2,424 張佔 5 日均量 8.6% → L4，次日開盤出場"
+      "actual_close": 254.5,
+      "close_price": 254.5,
+      "return_pct": 0.2,
+      "change_percent": 0.2,
+      "holding_status": "已結算 success",
+      "settled_date": "2026-11-30",
+      "settled_price": 254.5,
+      "success_note": "鐵律出場（盤前已決）：11-27 法人爆量賣超 L4（-2,424 張佔 8.6%）列 11-30 開盤出場；入帳價依規則用當日收盤 254.5（停損 228.6 未觸，當日低點 248）。開盤價 249，若實際開盤賣出約 -1.97%，與帳面 +0.20% 不同",
+      "sync_note": "v8.3.7 三處同步：①tracking_2026-11-27.json（來源） ②tracking_2026-11-30.json removed_stocks ③predictions.json"
     }
   ],
   "carry_over": [

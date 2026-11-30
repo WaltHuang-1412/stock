@@ -1,0 +1,493 @@
+{
+  "date": "2026-11-30",
+  "lookback_dates": [
+    "2026-11-30",
+    "2026-11-27",
+    "2026-11-25",
+    "2026-11-24",
+    "2026-11-23",
+    "2026-11-20",
+    "2026-11-19"
+  ],
+  "leader_trends": {
+    "Micron": {
+      "cumulative": -5.89,
+      "consecutive_up": 1,
+      "latest_change": 7.6,
+      "signal_level": "weak",
+      "days_tracked": 7
+    },
+    "NVIDIA": {
+      "cumulative": 2.31,
+      "consecutive_up": 1,
+      "latest_change": 0.8,
+      "signal_level": "nascent",
+      "days_tracked": 7
+    },
+    "Apple": {
+      "cumulative": 1.92,
+      "consecutive_up": 4,
+      "latest_change": 0.83,
+      "signal_level": "strong",
+      "days_tracked": 7
+    },
+    "AMD": {
+      "cumulative": -14.86,
+      "consecutive_up": 1,
+      "latest_change": 4.56,
+      "signal_level": "weak",
+      "days_tracked": 7
+    },
+    "Tesla": {
+      "cumulative": 6.18,
+      "consecutive_up": 1,
+      "latest_change": 5.22,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    },
+    "Super Micro": {
+      "cumulative": 0.08,
+      "consecutive_up": 2,
+      "latest_change": 1.93,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    },
+    "Broadcom": {
+      "cumulative": -7.87,
+      "consecutive_up": 1,
+      "latest_change": 3.82,
+      "signal_level": "weak",
+      "days_tracked": 7
+    },
+    "Lam Research": {
+      "cumulative": -6.88,
+      "consecutive_up": 1,
+      "latest_change": 4.15,
+      "signal_level": "weak",
+      "days_tracked": 7
+    },
+    "Applied Materials": {
+      "cumulative": -6.07,
+      "consecutive_up": 1,
+      "latest_change": 3.49,
+      "signal_level": "weak",
+      "days_tracked": 7
+    },
+    "Western Digital": {
+      "cumulative": 5.35,
+      "consecutive_up": 1,
+      "latest_change": 7.22,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    },
+    "Dell": {
+      "cumulative": 1.71,
+      "consecutive_up": 2,
+      "latest_change": 6.7,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    },
+    "ASML": {
+      "cumulative": -3.44,
+      "consecutive_up": 1,
+      "latest_change": 1.75,
+      "signal_level": "none",
+      "days_tracked": 7
+    }
+  },
+  "preposition_candidates": [
+    {
+      "code": "3008",
+      "name": "大立光",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": 880,
+        "buy_days": 4,
+        "sell_days": 5,
+        "momentum_pct": -68.65671641791045,
+        "consecutive_buy": 0,
+        "cumulative_foreign": 1426,
+        "reversal_level": "Level 1",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "2474",
+      "name": "可成",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -3634,
+        "buy_days": 1,
+        "sell_days": 8,
+        "momentum_pct": 6.083244397011742,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -8539,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除｜累計-3,634為負",
+        "passed": false
+      }
+    },
+    {
+      "code": "3673",
+      "name": "TPK-KY",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": 1604,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": 127.34693877551022,
+        "consecutive_buy": 3,
+        "cumulative_foreign": 1388,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "動能+127%>100%排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "6415",
+      "name": "矽力-KY",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -586,
+        "buy_days": 6,
+        "sell_days": 4,
+        "momentum_pct": 148.09565987599643,
+        "consecutive_buy": 0,
+        "cumulative_foreign": 124,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-586為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -6870,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": 79.79002624671917,
+        "consecutive_buy": 1,
+        "cumulative_foreign": -5158,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-6,870為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "2392",
+      "name": "正崴",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -1154,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": 115.3958944281525,
+        "consecutive_buy": 1,
+        "cumulative_foreign": -1065,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-1,154為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": 3411,
+        "buy_days": 10,
+        "sell_days": 0,
+        "momentum_pct": -31.222167243938642,
+        "consecutive_buy": 10,
+        "cumulative_foreign": 1229,
+        "reversal_level": "Level 1",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": 921,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": 3.7610619469026454,
+        "consecutive_buy": 1,
+        "cumulative_foreign": -2753,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "2354",
+      "name": "鴻準",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "strong",
+      "leader_cumulative": 1.92,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -9574,
+        "buy_days": 3,
+        "sell_days": 7,
+        "momentum_pct": -16.41048824593129,
+        "consecutive_buy": 3,
+        "cumulative_foreign": -11242,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-9,574為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "1513",
+      "name": "中興電",
+      "tw_industry": "電動車",
+      "us_leader": "Tesla",
+      "signal_level": "moderate",
+      "leader_cumulative": 6.18,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": 1665,
+        "buy_days": 9,
+        "sell_days": 1,
+        "momentum_pct": -124.38692098092643,
+        "consecutive_buy": 4,
+        "cumulative_foreign": -859,
+        "reversal_level": "Level 1",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "tw_industry": "電動車",
+      "us_leader": "Tesla",
+      "signal_level": "moderate",
+      "leader_cumulative": 6.18,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    },
+    {
+      "code": "1503",
+      "name": "士電",
+      "tw_industry": "電動車",
+      "us_leader": "Tesla",
+      "signal_level": "moderate",
+      "leader_cumulative": 6.18,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    },
+    {
+      "code": "2049",
+      "name": "上銀",
+      "tw_industry": "電動車",
+      "us_leader": "Tesla",
+      "signal_level": "moderate",
+      "leader_cumulative": 6.18,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    },
+    {
+      "code": "2231",
+      "name": "為升",
+      "tw_industry": "電動車",
+      "us_leader": "Tesla",
+      "signal_level": "moderate",
+      "leader_cumulative": 6.18,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    },
+    {
+      "code": "5284",
+      "name": "jpp-KY",
+      "tw_industry": "電動車",
+      "us_leader": "Tesla",
+      "signal_level": "moderate",
+      "leader_cumulative": 6.18,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    }
+  ],
+  "already_in_top50": [
+    {
+      "code": "3035",
+      "name": "智原",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "leader_cumulative": 1.92,
+      "tw_5d_change": 0.0
+    },
+    {
+      "code": "4977",
+      "name": "眾達-KY",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Super Micro",
+      "leader_cumulative": 0.08,
+      "tw_5d_change": -18.125
+    },
+    {
+      "code": "4938",
+      "name": "和碩",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "leader_cumulative": 1.92,
+      "tw_5d_change": 3.9072001082088463
+    },
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "leader_cumulative": 1.92,
+      "tw_5d_change": 3.752345269471149
+    },
+    {
+      "code": "3706",
+      "name": "神達",
+      "tw_industry": "電動車",
+      "us_leader": "Tesla",
+      "leader_cumulative": 6.18,
+      "tw_5d_change": 3.6525825832201084
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "tw_industry": "電動車",
+      "us_leader": "Tesla",
+      "leader_cumulative": 6.18,
+      "tw_5d_change": 4.017857142857143
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Super Micro",
+      "leader_cumulative": 0.08,
+      "tw_5d_change": 3.329228888331344
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Super Micro",
+      "leader_cumulative": 0.08,
+      "tw_5d_change": 3.7372540297976666
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": -7.87,
+      "tw_5d_change": 1.0471204188481675
+    },
+    {
+      "code": "4904",
+      "name": "遠傳",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": -7.87,
+      "tw_5d_change": -3.2407407407407405
+    }
+  ],
+  "already_moved_count": 80
+}
