@@ -34,6 +34,11 @@ METADATA_KEY = '__cache_date__'
 # 同一個 process 內的記憶體快取（避免同一天讀檔多次）
 _memory_cache = {}
 
+# 下載失敗／尚無資料的日期在這段秒數內不重打 API。盤前掃描整批股票時「今天」
+# 一定查無資料，沒有這層會每檔各等一次 15 秒逾時。期限短，盤後輪詢仍抓得到。
+FAILED_RETRY_SECONDS = 300
+_failed_at = {}
+
 
 def _cache_path(date_str):
     """快取檔案路徑"""
@@ -128,7 +133,14 @@ def fetch_all_institutional(date_str):
         except (json.JSONDecodeError, IOError):
             pass  # 快取損壞，重新下載
 
-    return _download(date_str)
+    failed = _failed_at.get(date_str)
+    if failed is not None and time.monotonic() - failed < FAILED_RETRY_SECONDS:
+        return {}
+
+    result = _download(date_str)
+    if not result:
+        _failed_at[date_str] = time.monotonic()
+    return result
 
 
 def _is_preliminary(cache_file, date_str):
@@ -270,3 +282,4 @@ def get_institutional_data(stock_code, date_str):
 def clear_memory_cache():
     """清除記憶體快取（測試用）"""
     _memory_cache.clear()
+    _failed_at.clear()
