@@ -139,8 +139,8 @@
         "momentum_pct": 211.14649681528667,
         "consecutive_buy": 1,
         "cumulative_foreign": 1323,
-        "reversal_level": "Level 0",
-        "exclusion_reason": "動能+211%>100%排除",
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除｜動能+211%>100%排除",
         "passed": false
       }
     },
@@ -241,30 +241,6 @@
       }
     },
     {
-      "code": "3037",
-      "name": "欣興",
-      "tw_industry": "DRAM/記憶體",
-      "us_leader": "Micron",
-      "signal_level": "strong",
-      "leader_cumulative": 9.9,
-      "leader_consecutive_up": 3,
-      "maturity": "mid",
-      "tw_5d_change": null,
-      "in_top50": false,
-      "score": 82,
-      "chip_data": {
-        "cumulative_total": -8788,
-        "buy_days": 3,
-        "sell_days": 7,
-        "momentum_pct": 54.38276719138359,
-        "consecutive_buy": 0,
-        "cumulative_foreign": -11101,
-        "reversal_level": "Level 4",
-        "exclusion_reason": "反轉Level 4排除｜累計-8,788為負",
-        "passed": false
-      }
-    },
-    {
       "code": "6488",
       "name": "環球晶",
       "tw_industry": "DRAM/記憶體",
@@ -348,7 +324,17 @@
       "tw_5d_change": null,
       "in_top50": false,
       "score": 82,
-      "chip_data": {}
+      "chip_data": {
+        "cumulative_total": 600,
+        "buy_days": 7,
+        "sell_days": 3,
+        "momentum_pct": 500,
+        "consecutive_buy": 2,
+        "cumulative_foreign": 595,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除｜動能+500%>100%排除",
+        "passed": false
+      }
     },
     {
       "code": "5388",
@@ -379,8 +365,8 @@
       "chip_data": {}
     },
     {
-      "code": "2353",
-      "name": "宏碁",
+      "code": "6274",
+      "name": "台燿",
       "tw_industry": "DRAM/記憶體",
       "us_leader": "Micron",
       "signal_level": "strong",
@@ -393,8 +379,22 @@
       "chip_data": {}
     },
     {
-      "code": "6274",
-      "name": "台燿",
+      "code": "6213",
+      "name": "聯茂",
+      "tw_industry": "DRAM/記憶體",
+      "us_leader": "Micron",
+      "signal_level": "strong",
+      "leader_cumulative": 9.9,
+      "leader_consecutive_up": 3,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {}
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
       "tw_industry": "DRAM/記憶體",
       "us_leader": "Micron",
       "signal_level": "strong",
@@ -417,6 +417,22 @@
       "tw_5d_change": -1.3725490196078431
     },
     {
+      "code": "2353",
+      "name": "宏碁",
+      "tw_industry": "DRAM/記憶體",
+      "us_leader": "Micron",
+      "leader_cumulative": 9.9,
+      "tw_5d_change": 1.834862385321101
+    },
+    {
+      "code": "4904",
+      "name": "遠傳",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": -0.18,
+      "tw_5d_change": -0.4830917874396135
+    },
+    {
       "code": "6770",
       "name": "力積電",
       "tw_industry": "DRAM/記憶體",
@@ -433,12 +449,28 @@
       "tw_5d_change": 3.7372540297976666
     },
     {
+      "code": "2357",
+      "name": "華碩",
+      "tw_industry": "DRAM/記憶體",
+      "us_leader": "Micron",
+      "leader_cumulative": 9.9,
+      "tw_5d_change": 4.811443433029909
+    },
+    {
       "code": "3231",
       "name": "緯創",
       "tw_industry": "AI伺服器",
       "us_leader": "NVIDIA",
       "leader_cumulative": 12.57,
       "tw_5d_change": 2.4539877300613497
+    },
+    {
+      "code": "2377",
+      "name": "微星",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 12.57,
+      "tw_5d_change": 2.82258064516129
     },
     {
       "code": "2337",
@@ -455,39 +487,7 @@
       "us_leader": "NVIDIA",
       "leader_cumulative": 12.57,
       "tw_5d_change": 7.735849056603773
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "tw_industry": "AI伺服器",
-      "us_leader": "NVIDIA",
-      "leader_cumulative": 12.57,
-      "tw_5d_change": 8.045977011494253
-    },
-    {
-      "code": "1605",
-      "name": "華新",
-      "tw_industry": "AI伺服器",
-      "us_leader": "NVIDIA",
-      "leader_cumulative": 12.57,
-      "tw_5d_change": 7.8291773157469
-    },
-    {
-      "code": "2409",
-      "name": "友達",
-      "tw_industry": "網通",
-      "us_leader": "Broadcom",
-      "leader_cumulative": -0.18,
-      "tw_5d_change": 8.713694390994275
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "tw_industry": "DRAM/記憶體",
-      "us_leader": "Micron",
-      "leader_cumulative": 9.9,
-      "tw_5d_change": 19.41747572815534
     }
   ],
-  "already_moved_count": 60
+  "already_moved_count": 80
 }
