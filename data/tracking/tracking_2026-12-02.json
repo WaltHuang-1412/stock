@@ -266,8 +266,41 @@
     "fetch_note": "market_intelligence／topic_tracker／industry_signals／market_regime 皆抓取成功"
   },
   "preflight_notes": "缺檔 8 項為分析前正常狀態（已補齊）；daily.sh 字面比對誤報（已知）；軌道B 深度展開缺席警告 11-25（本日已展開）",
-  "track_b_observations": [],
+  "track_b_observations": [
+    {
+      "stock_code": "2239",
+      "stock_name": "英利-KY",
+      "reason": "偵測器強75但爆量跌-9.3%型態轉弱、法人+24張、處置預警"
+    },
+    {
+      "stock_code": "2049",
+      "stock_name": "上銀",
+      "reason": "10日累計-647張、動能+180.9%、反轉狀態不明"
+    },
+    {
+      "stock_code": "6426",
+      "stock_name": "統新",
+      "reason": "官方注意股、累計-186張"
+    },
+    {
+      "stock_code": "1340",
+      "stock_name": "勝悅-KY",
+      "reason": "法人買盤微量、股價4元"
+    }
+  ],
   "removed_stocks": [],
   "tomorrow_opening_exits": [],
-  "pending_review": []
+  "pending_review": [],
+  "intraday": {
+    "time": "12:30",
+    "taiex": 41303.69,
+    "taiex_chg_pct": -0.57,
+    "prices": {
+      "3661": 4020.0,
+      "2412": 161.0,
+      "2610": 22.0,
+      "5880": 26.25
+    },
+    "notes": "3661 -5.0% 未觸停損3807，L0，續抱不加碼；2412 續抱；2610/5880 依已決事項開盤出場；無盤中新推薦"
+  }
 }
