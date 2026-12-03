@@ -7547,11 +7547,11 @@
       }
     ]
   },
-  "settled_accuracy": "54.0%",
-  "settled_count": 787,
+  "settled_accuracy": "53.9%",
+  "settled_count": 788,
   "holding_count": 169,
   "total_success": 425,
-  "total_fail": 362,
+  "total_fail": 363,
   "2026-03-30": {
     "predictions": [
       {
@@ -19536,6 +19536,29 @@
         "settlement_days": 10,
         "position": "5%",
         "score": 72,
+        "result": "fail",
+        "settled_date": "2026-12-03",
+        "settled_price": 4200.0,
+        "holding_days": 1,
+        "return_pct": -0.71,
+        "fail_reason": "鐵律出場（12-02 定案）：12-02 反轉 L4（賣超 -385 張佔 5 日均量 10.5%）列 12-03 開盤出場；入帳價依規則用當日收盤 4,200。開盤價 4,010（-5.20%），收盤帳面 -0.71%。今日 T86 轉買 +273 張（L0），已決事項不重評"
+      }
+    ],
+    "settled_accuracy": null,
+    "settled_count": 0
+  },
+  "2026-12-03": {
+    "predictions": [
+      {
+        "symbol": "5880",
+        "name": "合庫金",
+        "recommend_price": 26.4,
+        "target_price": 28.51,
+        "stop_loss": 23.76,
+        "stop_loss_pct": -10,
+        "settlement_days": 10,
+        "position": "5%",
+        "score": 85,
         "result": "holding",
         "settled_date": null,
         "settled_price": null,
