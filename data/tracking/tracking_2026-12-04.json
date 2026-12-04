@@ -47,7 +47,10 @@
         "EPS": -5
       },
       "reason": "12-03 三大法人 +20K 張（外資 +19K、投信 -927），在 TOP50 買超名單；10 日累計 +30K 張但 5 買 5 賣、真連買 1 天；近 5 日外資 +10K；反轉 L0；動能 -38.5%；光通訊超強催化影響鏈標↑。弱點：籌碼一天買一天賣、投信賣；Q3 EPS -0.33 元、連 3 季年減（-5）；營收連 4 月衰退（-5）；季線下 -14%",
-      "dossier": "12/02 香港 Non-Deal Roadshow（已過）；除權息、重大訊息無；三來源 ok；mentions 3 筆（僅影響鏈與產業訊號，無個股新聞）"
+      "dossier": "12/02 香港 Non-Deal Roadshow（已過）；除權息、重大訊息無；三來源 ok；mentions 3 筆（僅影響鏈與產業訊號，無個股新聞）",
+      "intraday_price": 26.0,
+      "intraday_return_pct": -2.99,
+      "intraday_status": "D0；盤中 26.0（-3.0%），反轉 L0，停損 24.12 未觸；出場工具示警（跌破MA5、自5日高點-5.4%）但鐵律未觸發，續抱不加碼"
     }
   ],
   "carry_over": [
@@ -83,14 +86,17 @@
         "龍頭預警_L1": -5
       },
       "dossier": "法說會／除權息／重大訊息無事件；三來源 ok；mentions 23 筆：台股市場動態↑逆勢創高、電信避險↑",
-      "holding_days": 9,
-      "holding_days_label": "D9/10",
+      "holding_days": 10,
+      "holding_days_label": "D10/10",
       "note": "⏳沿用進行中追蹤 D9/10（settlement_checker 輸出），維持原進場價 166.0／停損 149.4，不重複建倉；今日收盤為 D10 結算",
       "premarket_status": "12-03 收 159.5（-3.9%）；反轉 L0（+5,003 張）；今日重評 100 分但①催化未對齊、②外資近 5 日賣超",
       "actual_close": 159.5,
       "close_price": 159.5,
       "return_pct": -3.92,
-      "holding_status": "D9；收 159.5（-3.9%）距停損 149.4 6.3%；今日三大法人 +5,003 張（外資 +4,306、投信 +838），反轉 L0 → 續抱不加碼；12-04 為 D10"
+      "holding_status": "D9；收 159.5（-3.9%）距停損 149.4 6.3%；今日三大法人 +5,003 張（外資 +4,306、投信 +838），反轉 L0 → 續抱不加碼；12-04 為 D10",
+      "intraday_price": 160.5,
+      "intraday_return_pct": -3.31,
+      "intraday_status": "D10 到期日；盤中 160.5（-3.3%），反轉 L0，停損 149.4 未觸；盤後以收盤價結算（收盤 > 166.0 才成功）"
     },
     {
       "stock_code": "5880",
@@ -106,8 +112,8 @@
       "track": "A",
       "score": 85,
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "entry_rule": "開盤高於 27.19（+3%）不追；低於 23.76 不進場",
       "score_breakdown": {
         "時事": 20,
@@ -127,7 +133,10 @@
       "holding_status": "D0；收 26.5（+0.4%）距停損 23.76 10.3%；今日三大法人 +377 張（外資 +589、投信 -25），反轉 L1（買超減速 -86%）→ 續抱不加碼",
       "change_percent": 0.38,
       "note": "⏳沿用進行中追蹤 D0/10（settlement_checker 輸出），維持原進場價 26.4／停損 23.76，不重複建倉",
-      "premarket_status": "12-03 收 26.5（+0.4%）；反轉 L0；今日重評 78 分，三篩全過"
+      "premarket_status": "12-03 收 26.5（+0.4%）；反轉 L0；今日重評 78 分，三篩全過",
+      "intraday_price": 26.35,
+      "intraday_return_pct": -0.19,
+      "intraday_status": "D1；盤中 26.35（-0.2%），反轉 L0，停損 23.76 未觸；續抱不加碼"
     }
   ],
   "opening_exits_today": [
@@ -136,49 +145,56 @@
       "stock_name": "力積電",
       "category": "持倉（已決事項）",
       "reason": "鐵律① 12-03 收 54.8<停損 73.26（已決沿用）",
-      "status": "已決事項（沿用），原樣抄入、未重評"
+      "status": "已決事項（沿用），原樣抄入、未重評",
+      "intraday_note": "盤中 53.3；維持已決出場，不重評"
     },
     {
       "stock_code": "2337",
       "stock_name": "旺宏",
       "category": "持倉（已決事項）",
       "reason": "鐵律① 12-03 收 74.3<停損 147.6（已決沿用）",
-      "status": "已決事項（沿用），原樣抄入、未重評"
+      "status": "已決事項（沿用），原樣抄入、未重評",
+      "intraday_note": "盤中 71.8；維持已決出場，不重評"
     },
     {
       "stock_code": "2313",
       "stock_name": "華通",
       "category": "持倉（已決事項）",
       "reason": "鐵律① 12-03 收 235.5<停損 235.98（已決沿用）；官方注意股",
-      "status": "已決事項（沿用），原樣抄入、未重評"
+      "status": "已決事項（沿用），原樣抄入、未重評",
+      "intraday_note": "盤中 224.5；維持已決出場，不重評"
     },
     {
       "stock_code": "3090",
       "stock_name": "日電貿",
       "category": "持倉（已決事項）",
       "reason": "鐵律① 12-03 收 124.0<停損 256.5（已決沿用）",
-      "status": "已決事項（沿用），原樣抄入、未重評"
+      "status": "已決事項（沿用），原樣抄入、未重評",
+      "intraday_note": "盤中 119.0；維持已決出場，不重評"
     },
     {
       "stock_code": "1301",
       "stock_name": "台塑",
       "category": "持倉（已決事項）",
       "reason": "11-06 出場決議（已決沿用）；12-03 收 63.0>停損 54.08",
-      "status": "已決事項（沿用），原樣抄入、未重評"
+      "status": "已決事項（沿用），原樣抄入、未重評",
+      "intraday_note": "盤中 61.9；維持已決出場，不重評"
     },
     {
       "stock_code": "4938",
       "stock_name": "和碩",
       "category": "持倉（已決事項）",
       "reason": "11/12 已決維持；12-03 收 86.6>停損 76.5",
-      "status": "已決事項（沿用），原樣抄入、未重評"
+      "status": "已決事項（沿用），原樣抄入、未重評",
+      "intraday_note": "盤中 85.0；維持已決出場，不重評"
     },
     {
       "stock_code": "2330",
       "stock_name": "台積電零股",
       "category": "持倉（已決事項）",
       "reason": "L3/L4 已決沿用；12-03 收 2,315，不重評",
-      "status": "已決事項（沿用），原樣抄入、未重評"
+      "status": "已決事項（沿用），原樣抄入、未重評",
+      "intraday_note": "盤中 2285.0；維持已決出場，不重評"
     }
   ],
   "track_b_recommendations": [],
@@ -302,5 +318,39 @@
     "foreign_ratio": "2026-12-03",
     "step_1b": "美股判勢 skill 未執行"
   },
-  "pending_review": []
+  "pending_review": [],
+  "intraday_price_time": "2026-12-04 12:13（Yahoo 延遲報價）",
+  "track_b_observations": [
+    {
+      "stock_code": "2072",
+      "stock_name": "世紀能源",
+      "intraday_price": 79.0,
+      "detector_strength": 65,
+      "reason": "偵測器強訊號；籌碼動能 +500% >100% → 排除"
+    },
+    {
+      "stock_code": "1504",
+      "stock_name": "東元",
+      "intraday_price": 60.1,
+      "reason": "反轉 L0、動能 -9.3%；分數 65 未達盤中門檻 75"
+    },
+    {
+      "stock_code": "3035",
+      "stock_name": "智原",
+      "intraday_price": 187.5,
+      "reason": "偵測器中訊號；籌碼動能 +407% >100% → 排除"
+    },
+    {
+      "stock_code": "4571",
+      "stock_name": "鈞興-KY",
+      "intraday_price": 170.0,
+      "reason": "偵測器中訊號；籌碼動能 +201% >100% → 排除"
+    },
+    {
+      "stock_code": "1708",
+      "stock_name": "東鹼",
+      "intraday_price": 49.2,
+      "reason": "偵測器中訊號；反轉狀態不明、近5日外資 -1,865 張"
+    }
+  ]
 }
