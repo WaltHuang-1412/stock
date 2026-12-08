@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "version": "v8.3.11",
-  "phase": "before_market",
+  "phase": "intraday",
   "settings": {
     "stop_loss_pct": -10,
     "settlement_days": 10
@@ -43,7 +43,10 @@
         "龍頭預警L1_Broadcom": -5
       },
       "reason": "12-07 三大法人 +4,967 張（外資 +3,228、投信 +1,586），TOP50 平均排名 4.5；真連買 6 天、近 5 日外資 +29K 張；反轉 L0；月季線上；Q3 EPS +28.7%；避險資金轉進電信（中度催化）。弱點：10 日外資累計 -39K 張；12-04 才以失敗結算同一檔（-3.0%）；10 日要漲 8% 對電信股偏難",
-      "dossier": "窗口內無法說會／除權息／重大訊息，三來源 ok；mentions 14 筆（防禦偏多；Broadcom 龍頭預警列名）"
+      "dossier": "窗口內無法說會／除權息／重大訊息，三來源 ok；mentions 14 筆（防禦偏多；Broadcom 龍頭預警列名）",
+      "intraday_price": 165.5,
+      "intraday_return_pct": -0.3,
+      "intraday_action": "續抱不加碼"
     }
   ],
   "carry_over": [
@@ -66,10 +69,13 @@
       "track": "A",
       "score": 100,
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 40.4／停損 36.36，不重複建倉",
-      "reason": "重評 100 分（五維 65＋動能+15＋訊號A L3+15＋EPS+5）；12-07 三大法人 +1,487 張、真連買 4 天、反轉 L0"
+      "reason": "重評 100 分（五維 65＋動能+15＋訊號A L3+15＋EPS+5）；12-07 三大法人 +1,487 張、真連買 4 天、反轉 L0",
+      "intraday_price": 41.05,
+      "intraday_return_pct": 1.61,
+      "intraday_action": "續抱不加碼"
     },
     {
       "stock_code": "5880",
@@ -85,10 +91,13 @@
       "track": "A",
       "score": 80,
       "result": "holding",
-      "holding_days": 2,
-      "holding_days_label": "D2/10",
+      "holding_days": 3,
+      "holding_days_label": "D3/10",
       "note": "⏳沿用進行中追蹤 D2/10，維持原進場價 26.4／停損 23.76，不重複建倉",
-      "reason": "重評 80 分（五維 60＋動能+15＋訊號A L3+15－營收5－金融弱模式5）；12-07 +103 張、反轉 L0、真連買 4 天"
+      "reason": "重評 80 分（五維 60＋動能+15＋訊號A L3+15－營收5－金融弱模式5）；12-07 +103 張、反轉 L0、真連買 4 天",
+      "intraday_price": 26.05,
+      "intraday_return_pct": -1.33,
+      "intraday_action": "續抱不加碼"
     },
     {
       "stock_code": "2501",
@@ -104,10 +113,13 @@
       "track": "A",
       "score": 63,
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 21.65／停損 19.48，不重複建倉",
-      "reason": "重評 63 分（訊號A 已不在名單、不在當日 TOP50）；12-07 +150 張、反轉 L0、真連買 3 天；續抱不加碼"
+      "reason": "重評 63 分（訊號A 已不在名單、不在當日 TOP50）；12-07 +150 張、反轉 L0、真連買 3 天；續抱不加碼",
+      "intraday_price": 22.2,
+      "intraday_return_pct": 2.54,
+      "intraday_action": "續抱不加碼"
     }
   ],
   "opening_exits_today": [
@@ -168,5 +180,33 @@
     "2327": "91 分但 10 日 5買5賣、近 5 日三大 -749 張（Step 8 觀察）；12/09 法說；被動元件弱模式",
     "2345": "覆寫後約 71 分，但 10 日 4買6賣、真連買 1 天（Step 8 觀察）",
     "5876": "69 分未達 70"
-  }
+  },
+  "track_b_observations": [
+    {
+      "stock_code": "8466",
+      "stock_name": "美吉吉-KY",
+      "note": "偵測器中訊號55，12/08起處置，排除"
+    },
+    {
+      "stock_code": "2327",
+      "stock_name": "國巨*",
+      "note": "10日5買5賣、真連買1天；12/09法說"
+    },
+    {
+      "stock_code": "6505",
+      "stock_name": "台塑化",
+      "note": "67分，未達75；油價催化向下"
+    },
+    {
+      "stock_code": "6239",
+      "stock_name": "力成",
+      "note": "52分，未達75"
+    },
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦",
+      "note": "盤前71分，未達75"
+    }
+  ],
+  "intraday_note": "加權約38,734(-0.4% vs 12-07收38,886.28)；今日無盤中新推薦"
 }
