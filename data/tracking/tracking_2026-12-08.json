@@ -1,212 +1,356 @@
 {
+ "date": "2026-12-08",
+ "version": "v8.3.11",
+ "phase": "after_market",
+ "settings": {
+  "stop_loss_pct": -10,
+  "settlement_days": 10
+ },
+ "market_context": {
+  "regime": "空頭",
+  "score": -2,
+  "defense_ratio": "40-60%",
+  "taiex_prev_close": 38886.28,
+  "taiex_as_of": "2026-12-07",
+  "vix": 23.26,
+  "sox_pct": -3.96
+ },
+ "recommendations": [
+  {
+   "stock_code": "2412",
+   "stock_name": "中華電",
+   "industry": "電信（industry_chains 電信 tier_0 電信龍頭）",
+   "recommend_date": "2026-12-08",
+   "recommend_price": 166.0,
+   "target_price": 179.28,
+   "stop_loss_pct": -10,
+   "stop_loss": 149.4,
+   "settlement_days": 10,
+   "position": "5%",
+   "track": "A",
+   "score": 76,
+   "result": "holding",
+   "holding_days": 0,
+   "holding_days_label": "D0/10",
+   "entry_rule": "開盤高於 170.98（+3%）不追；低於 149.4 不進場",
+   "score_breakdown": {
+    "時事": 15,
+    "法人": 25,
+    "產業": 16,
+    "技術": 11,
+    "價格位置": 11,
+    "EPS": 3,
+    "龍頭預警L1_Broadcom": -5
+   },
+   "reason": "12-07 三大法人 +4,967 張（外資 +3,228、投信 +1,586），TOP50 平均排名 4.5；真連買 6 天、近 5 日外資 +29K 張；反轉 L0；月季線上；Q3 EPS +28.7%；避險資金轉進電信（中度催化）。弱點：10 日外資累計 -39K 張；12-04 才以失敗結算同一檔（-3.0%）；10 日要漲 8% 對電信股偏難",
+   "dossier": "窗口內無法說會／除權息／重大訊息，三來源 ok；mentions 14 筆（防禦偏多；Broadcom 龍頭預警列名）",
+   "intraday_price": 165.5,
+   "intraday_return_pct": -0.3,
+   "intraday_action": "續抱不加碼",
+   "actual_close": 164.5,
+   "close_price": 164.5,
+   "return_pct": -0.9,
+   "holding_status": "D0；收 164.5（-0.9%）；今日三大法人 +8,368 張（外資 +8,258）、真連買 7 天；反轉 L0（加速買超）→ 續抱不加碼",
+   "change_percent": -0.9
+  }
+ ],
+ "carry_over": [
+  "1229",
+  "5880",
+  "2501"
+ ],
+ "carry_over_recommendations": [
+  {
+   "stock_code": "1229",
+   "stock_name": "聯華",
+   "industry": "控股／麵粉／系統整合（tier 未驗證，台廠籌資擴產 中度催化）",
+   "recommend_date": "2026-12-07",
+   "recommend_price": 40.4,
+   "target_price": 43.63,
+   "stop_loss_pct": -10,
+   "stop_loss": 36.36,
+   "settlement_days": 10,
+   "position": "10%",
+   "track": "A",
+   "score": 100,
+   "result": "holding",
+   "holding_days": 1,
+   "holding_days_label": "D1/10",
+   "note": "⏳沿用進行中追蹤 D1/10，維持原進場價 40.4／停損 36.36，不重複建倉",
+   "reason": "重評 100 分（五維 65＋動能+15＋訊號A L3+15＋EPS+5）；12-07 三大法人 +1,487 張、真連買 4 天、反轉 L0",
+   "intraday_price": 41.05,
+   "intraday_return_pct": 1.61,
+   "intraday_action": "續抱不加碼",
+   "actual_close": 41.25,
+   "close_price": 41.25,
+   "return_pct": 2.1,
+   "holding_status": "D1；收 41.25（+2.1%）；今日三大法人 +1,315 張（外資 +1,320）、真連買 5 天；反轉 L0 → 續抱不加碼",
+   "change_percent": 2.1
+  },
+  {
+   "stock_code": "5880",
+   "stock_name": "合庫金",
+   "industry": "金融（聯準會利率政策 tier_from_tracker）",
+   "recommend_date": "2026-12-03",
+   "recommend_price": 26.4,
+   "target_price": 28.51,
+   "stop_loss_pct": -10,
+   "stop_loss": 23.76,
+   "settlement_days": 10,
+   "position": "5%",
+   "track": "A",
+   "score": 80,
+   "result": "holding",
+   "holding_days": 3,
+   "holding_days_label": "D3/10",
+   "note": "⏳沿用進行中追蹤 D3/10，維持原進場價 26.4／停損 23.76，不重複建倉",
+   "reason": "重評 80 分（五維 60＋動能+15＋訊號A L3+15－營收5－金融弱模式5）；12-07 +103 張、反轉 L0、真連買 4 天",
+   "intraday_price": 26.05,
+   "intraday_return_pct": -1.33,
+   "intraday_action": "續抱不加碼",
+   "actual_close": 26.0,
+   "close_price": 26.0,
+   "return_pct": -1.52,
+   "holding_status": "D3；收 26.0（-1.5%）；今日三大法人 -526 張（外資 -804）、真連買歸零；反轉 L2（單日反轉，佔量 4.4%）→ 續抱觀察不加碼",
+   "change_percent": -1.52
+  },
+  {
+   "stock_code": "2501",
+   "stock_name": "國建",
+   "industry": "建設營建（台灣房市 弱催化）",
+   "recommend_date": "2026-12-07",
+   "recommend_price": 21.65,
+   "target_price": 23.38,
+   "stop_loss_pct": -10,
+   "stop_loss": 19.48,
+   "settlement_days": 10,
+   "position": "5%",
+   "track": "A",
+   "score": 63,
+   "result": "holding",
+   "holding_days": 1,
+   "holding_days_label": "D1/10",
+   "note": "⏳沿用進行中追蹤 D1/10，維持原進場價 21.65／停損 19.48，不重複建倉",
+   "reason": "重評 63 分（訊號A 已不在名單、不在當日 TOP50）；12-07 +150 張、反轉 L0、真連買 3 天；續抱不加碼",
+   "intraday_price": 22.2,
+   "intraday_return_pct": 2.54,
+   "intraday_action": "續抱不加碼",
+   "actual_close": 22.35,
+   "close_price": 22.35,
+   "return_pct": 3.23,
+   "holding_status": "D1；收 22.35（+3.2%）；今日三大法人 +1,385 張、真連買 4 天；反轉 L0 → 續抱不加碼",
+   "change_percent": 3.23
+  }
+ ],
+ "opening_exits_today": [
+  {
+   "stock_code": "6770",
+   "stock_name": "力積電",
+   "category": "持倉（已決事項）",
+   "reason": "鐵律① 12-07 收 49.55<停損 73.26（已決沿用）"
+  },
+  {
+   "stock_code": "2337",
+   "stock_name": "旺宏",
+   "category": "持倉（已決事項）",
+   "reason": "鐵律① 12-07 收 66.9<停損 147.6（已決沿用）"
+  },
+  {
+   "stock_code": "2313",
+   "stock_name": "華通",
+   "category": "持倉（已決事項）",
+   "reason": "鐵律① 12-07 收 217.0<停損 235.98（已決沿用）；官方處置股，分盤撮合"
+  },
+  {
+   "stock_code": "3090",
+   "stock_name": "日電貿",
+   "category": "持倉（已決事項）",
+   "reason": "鐵律① 12-07 收 115.0<停損 256.5（已決沿用）"
+  },
+  {
+   "stock_code": "1301",
+   "stock_name": "台塑",
+   "category": "持倉（已決事項）",
+   "reason": "11-06 出場決議（已決沿用）；12-07 收 59.8>停損 54.08"
+  },
+  {
+   "stock_code": "4938",
+   "stock_name": "和碩",
+   "category": "持倉（已決事項）",
+   "reason": "11/12 已決維持；12-07 收 81.2>停損 76.5"
+  },
+  {
+   "stock_code": "2330",
+   "stock_name": "台積電零股",
+   "category": "持倉（已決事項）",
+   "reason": "L3/L4 已決沿用；12-07 收 2,140，不重評"
+  }
+ ],
+ "tomorrow_opening_exits": [
+  {
+   "stock_code": "6770",
+   "stock_name": "力積電",
+   "category": "持倉（已決事項）",
+   "reason": "鐵律① 12-08 收 51.2<停損 73.26（已決沿用）"
+  },
+  {
+   "stock_code": "2337",
+   "stock_name": "旺宏",
+   "category": "持倉（已決事項）",
+   "reason": "鐵律① 12-08 收 67.3<停損 147.6（已決沿用）"
+  },
+  {
+   "stock_code": "2313",
+   "stock_name": "華通",
+   "category": "持倉（已決事項）",
+   "reason": "鐵律① 12-08 收 224.0<停損 235.98（已決沿用）；官方處置股，分盤撮合"
+  },
+  {
+   "stock_code": "3090",
+   "stock_name": "日電貿",
+   "category": "持倉（已決事項）",
+   "reason": "鐵律① 12-08 收 118.0<停損 256.5（已決沿用）"
+  },
+  {
+   "stock_code": "1301",
+   "stock_name": "台塑",
+   "category": "持倉（已決事項）",
+   "reason": "11-06 出場決議（已決沿用）；12-08 收 60.5>停損 54.08"
+  },
+  {
+   "stock_code": "4938",
+   "stock_name": "和碩",
+   "category": "持倉（已決事項）",
+   "reason": "11/12 已決維持；12-08 收 84.3>停損 76.5"
+  },
+  {
+   "stock_code": "2330",
+   "stock_name": "台積電零股",
+   "category": "持倉（已決事項）",
+   "reason": "L3/L4 已決沿用；12-08 收 2,130，不重評"
+  }
+ ],
+ "track_b_recommendations": [],
+ "stale_series": [
+  {
+   "stock_code": "2867",
+   "stock_name": "三商壽",
+   "note": "序列查詢失敗（併購停牌），凍結判定"
+  }
+ ],
+ "pending_review": [],
+ "not_recommended_reasons": {
+  "2327": "91 分但 10 日 5買5賣、近 5 日三大 -749 張（Step 8 觀察）；12/09 法說；被動元件弱模式",
+  "2345": "覆寫後約 71 分，但 10 日 4買6賣、真連買 1 天（Step 8 觀察）",
+  "5876": "69 分未達 70"
+ },
+ "track_b_observations": [
+  {
+   "stock_code": "8466",
+   "stock_name": "美吉吉-KY",
+   "note": "偵測器中訊號55，12/08起處置，排除"
+  },
+  {
+   "stock_code": "2327",
+   "stock_name": "國巨*",
+   "note": "10日5買5賣、真連買1天；12/09法說"
+  },
+  {
+   "stock_code": "6505",
+   "stock_name": "台塑化",
+   "note": "67分，未達75；油價催化向下"
+  },
+  {
+   "stock_code": "6239",
+   "stock_name": "力成",
+   "note": "52分，未達75"
+  },
+  {
+   "stock_code": "2345",
+   "stock_name": "智邦",
+   "note": "盤前71分，未達75"
+  }
+ ],
+ "intraday_note": "加權約38,734(-0.4% vs 12-07收38,886.28)；今日無盤中新推薦",
+ "removed_stocks": [],
+ "tomorrow_recommendations": [
+  {
+   "stock_code": "9933",
+   "stock_name": "中鼎",
+   "industry": "統包工程（industry_chains AI／tier_from_tracker「AI Factory電力架構與重電」）",
+   "recommend_date": "2026-12-09",
+   "recommend_price": 60.0,
+   "target_price": 64.8,
+   "stop_loss_pct": -10,
+   "stop_loss": 54.0,
+   "settlement_days": 10,
+   "position": "10%",
+   "track": "A",
+   "score": 98,
+   "score_breakdown": {
+    "時事": 14,
+    "法人": 20,
+    "產業": 14,
+    "技術": 12,
+    "價格位置": 13,
+    "動能": 10,
+    "訊號A_L2": 10,
+    "EPS": 5,
+    "外資持股比": 5,
+    "重電冷門模式": -5
+   },
+   "entry_rule": "開盤高於 61.8（+3%）不追；低於 54.0 不進場",
+   "reason": "三大法人連買 10 天、10 日累計 +23,078 張（12-08 +2,788）、外資近 5 日 +10,982 張；反轉 L0；訊號A L2；月季線上（月線 +7.9%）；Q3 EPS YoY +155%；外資持股比週 +0.52%；10 月營收 YoY +53.9%（未回檔不加分）。弱點：11-23 以來已漲 15.6%；前 10 月累計營收年減 6.7%；題材僅中度；重電類歷史勝率 20%"
+  }
+ ],
+ "after_market_prices": {
   "date": "2026-12-08",
-  "version": "v8.3.11",
-  "phase": "intraday",
-  "settings": {
-    "stop_loss_pct": -10,
-    "settlement_days": 10
-  },
-  "market_context": {
-    "regime": "空頭",
-    "score": -2,
-    "defense_ratio": "40-60%",
-    "taiex_prev_close": 38886.28,
-    "taiex_as_of": "2026-12-07",
-    "vix": 23.26,
-    "sox_pct": -3.96
-  },
-  "recommendations": [
-    {
-      "stock_code": "2412",
-      "stock_name": "中華電",
-      "industry": "電信（industry_chains 電信 tier_0 電信龍頭）",
-      "recommend_date": "2026-12-08",
-      "recommend_price": 166.0,
-      "target_price": 179.28,
-      "stop_loss_pct": -10,
-      "stop_loss": 149.4,
-      "settlement_days": 10,
-      "position": "5%",
-      "track": "A",
-      "score": 76,
-      "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
-      "entry_rule": "開盤高於 170.98（+3%）不追；低於 149.4 不進場",
-      "score_breakdown": {
-        "時事": 15,
-        "法人": 25,
-        "產業": 16,
-        "技術": 11,
-        "價格位置": 11,
-        "EPS": 3,
-        "龍頭預警L1_Broadcom": -5
-      },
-      "reason": "12-07 三大法人 +4,967 張（外資 +3,228、投信 +1,586），TOP50 平均排名 4.5；真連買 6 天、近 5 日外資 +29K 張；反轉 L0；月季線上；Q3 EPS +28.7%；避險資金轉進電信（中度催化）。弱點：10 日外資累計 -39K 張；12-04 才以失敗結算同一檔（-3.0%）；10 日要漲 8% 對電信股偏難",
-      "dossier": "窗口內無法說會／除權息／重大訊息，三來源 ok；mentions 14 筆（防禦偏多；Broadcom 龍頭預警列名）",
-      "intraday_price": 165.5,
-      "intraday_return_pct": -0.3,
-      "intraday_action": "續抱不加碼"
-    }
-  ],
-  "carry_over": [
-    "1229",
-    "5880",
-    "2501"
-  ],
-  "carry_over_recommendations": [
-    {
-      "stock_code": "1229",
-      "stock_name": "聯華",
-      "industry": "控股／麵粉／系統整合（tier 未驗證，台廠籌資擴產 中度催化）",
-      "recommend_date": "2026-12-07",
-      "recommend_price": 40.4,
-      "target_price": 43.63,
-      "stop_loss_pct": -10,
-      "stop_loss": 36.36,
-      "settlement_days": 10,
-      "position": "10%",
-      "track": "A",
-      "score": 100,
-      "result": "holding",
-      "holding_days": 1,
-      "holding_days_label": "D1/10",
-      "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 40.4／停損 36.36，不重複建倉",
-      "reason": "重評 100 分（五維 65＋動能+15＋訊號A L3+15＋EPS+5）；12-07 三大法人 +1,487 張、真連買 4 天、反轉 L0",
-      "intraday_price": 41.05,
-      "intraday_return_pct": 1.61,
-      "intraday_action": "續抱不加碼"
-    },
-    {
-      "stock_code": "5880",
-      "stock_name": "合庫金",
-      "industry": "金融（聯準會利率政策 tier_from_tracker）",
-      "recommend_date": "2026-12-03",
-      "recommend_price": 26.4,
-      "target_price": 28.51,
-      "stop_loss_pct": -10,
-      "stop_loss": 23.76,
-      "settlement_days": 10,
-      "position": "5%",
-      "track": "A",
-      "score": 80,
-      "result": "holding",
-      "holding_days": 3,
-      "holding_days_label": "D3/10",
-      "note": "⏳沿用進行中追蹤 D2/10，維持原進場價 26.4／停損 23.76，不重複建倉",
-      "reason": "重評 80 分（五維 60＋動能+15＋訊號A L3+15－營收5－金融弱模式5）；12-07 +103 張、反轉 L0、真連買 4 天",
-      "intraday_price": 26.05,
-      "intraday_return_pct": -1.33,
-      "intraday_action": "續抱不加碼"
-    },
-    {
-      "stock_code": "2501",
-      "stock_name": "國建",
-      "industry": "建設營建（台灣房市 弱催化）",
-      "recommend_date": "2026-12-07",
-      "recommend_price": 21.65,
-      "target_price": 23.38,
-      "stop_loss_pct": -10,
-      "stop_loss": 19.48,
-      "settlement_days": 10,
-      "position": "5%",
-      "track": "A",
-      "score": 63,
-      "result": "holding",
-      "holding_days": 1,
-      "holding_days_label": "D1/10",
-      "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 21.65／停損 19.48，不重複建倉",
-      "reason": "重評 63 分（訊號A 已不在名單、不在當日 TOP50）；12-07 +150 張、反轉 L0、真連買 3 天；續抱不加碼",
-      "intraday_price": 22.2,
-      "intraday_return_pct": 2.54,
-      "intraday_action": "續抱不加碼"
-    }
-  ],
-  "opening_exits_today": [
-    {
-      "stock_code": "6770",
-      "stock_name": "力積電",
-      "category": "持倉（已決事項）",
-      "reason": "鐵律① 12-07 收 49.55<停損 73.26（已決沿用）"
-    },
-    {
-      "stock_code": "2337",
-      "stock_name": "旺宏",
-      "category": "持倉（已決事項）",
-      "reason": "鐵律① 12-07 收 66.9<停損 147.6（已決沿用）"
-    },
-    {
-      "stock_code": "2313",
-      "stock_name": "華通",
-      "category": "持倉（已決事項）",
-      "reason": "鐵律① 12-07 收 217.0<停損 235.98（已決沿用）；官方處置股，分盤撮合"
-    },
-    {
-      "stock_code": "3090",
-      "stock_name": "日電貿",
-      "category": "持倉（已決事項）",
-      "reason": "鐵律① 12-07 收 115.0<停損 256.5（已決沿用）"
-    },
-    {
-      "stock_code": "1301",
-      "stock_name": "台塑",
-      "category": "持倉（已決事項）",
-      "reason": "11-06 出場決議（已決沿用）；12-07 收 59.8>停損 54.08"
-    },
-    {
-      "stock_code": "4938",
-      "stock_name": "和碩",
-      "category": "持倉（已決事項）",
-      "reason": "11/12 已決維持；12-07 收 81.2>停損 76.5"
-    },
-    {
-      "stock_code": "2330",
-      "stock_name": "台積電零股",
-      "category": "持倉（已決事項）",
-      "reason": "L3/L4 已決沿用；12-07 收 2,140，不重評"
-    }
-  ],
-  "tomorrow_opening_exits": [],
-  "track_b_recommendations": [],
-  "stale_series": [
-    {
-      "stock_code": "2867",
-      "stock_name": "三商壽",
-      "note": "序列查詢失敗（併購停牌），凍結判定"
-    }
-  ],
-  "pending_review": [],
-  "not_recommended_reasons": {
-    "2327": "91 分但 10 日 5買5賣、近 5 日三大 -749 張（Step 8 觀察）；12/09 法說；被動元件弱模式",
-    "2345": "覆寫後約 71 分，但 10 日 4買6賣、真連買 1 天（Step 8 觀察）",
-    "5876": "69 分未達 70"
-  },
-  "track_b_observations": [
-    {
-      "stock_code": "8466",
-      "stock_name": "美吉吉-KY",
-      "note": "偵測器中訊號55，12/08起處置，排除"
-    },
-    {
-      "stock_code": "2327",
-      "stock_name": "國巨*",
-      "note": "10日5買5賣、真連買1天；12/09法說"
-    },
-    {
-      "stock_code": "6505",
-      "stock_name": "台塑化",
-      "note": "67分，未達75；油價催化向下"
-    },
-    {
-      "stock_code": "6239",
-      "stock_name": "力成",
-      "note": "52分，未達75"
-    },
-    {
-      "stock_code": "2345",
-      "stock_name": "智邦",
-      "note": "盤前71分，未達75"
-    }
-  ],
-  "intraday_note": "加權約38,734(-0.4% vs 12-07收38,886.28)；今日無盤中新推薦"
+  "2412": 164.5,
+  "1229": 41.25,
+  "2501": 22.35,
+  "5880": 26.0,
+  "9933": 60.0,
+  "6770": 51.2,
+  "2337": 67.3,
+  "2313": 224.0,
+  "3090": 118.0,
+  "1301": 60.5,
+  "4938": 84.3,
+  "2330": 2130.0,
+  "TAIEX": 38976.81
+ },
+ "data_quality_after": {
+  "t86": "2026-12-08（當日初版，之後可能修訂）",
+  "market_net": "三大法人 -281.8 億（外資 -249.5、投信 -50.5、自營商 +18.2）"
+ },
+ "yesterday_verification": {
+  "accuracy": "53.8%（425 勝／365 敗，共 790 筆）",
+  "settled": [],
+  "results": [
+   {
+    "stock_code": "2412",
+    "result": "holding",
+    "return_pct": -0.9,
+    "close_price": 164.5
+   },
+   {
+    "stock_code": "1229",
+    "result": "holding",
+    "return_pct": 2.1,
+    "close_price": 41.25
+   },
+   {
+    "stock_code": "5880",
+    "result": "holding",
+    "return_pct": -1.52,
+    "close_price": 26.0
+   },
+   {
+    "stock_code": "2501",
+    "result": "holding",
+    "return_pct": 3.23,
+    "close_price": 22.35
+   }
+  ]
+ }
 }
