@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-09",
+  "lookback_dates": [
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01"
+  ],
+  "leader_trends": {
+    "Micron": {
+      "cumulative": 3.71,
+      "consecutive_up": 0,
+      "latest_change": -1.91,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "NVIDIA": {
+      "cumulative": -14.15,
+      "consecutive_up": 0,
+      "latest_change": -0.77,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Apple": {
+      "cumulative": -1.23,
+      "consecutive_up": 2,
+      "latest_change": 1.31,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    },
+    "AMD": {
+      "cumulative": -0.24,
+      "consecutive_up": 0,
+      "latest_change": -2.27,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Tesla": {
+      "cumulative": -8.52,
+      "consecutive_up": 0,
+      "latest_change": -0.93,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Super Micro": {
+      "cumulative": -5.51,
+      "consecutive_up": 0,
+      "latest_change": -3.21,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Broadcom": {
+      "cumulative": 0.47,
+      "consecutive_up": 1,
+      "latest_change": 0.59,
+      "signal_level": "nascent",
+      "days_tracked": 7
+    },
+    "Lam Research": {
+      "cumulative": -1.27,
+      "consecutive_up": 0,
+      "latest_change": -0.76,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Applied Materials": {
+      "cumulative": -1.21,
+      "consecutive_up": 1,
+      "latest_change": 1.38,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Western Digital": {
+      "cumulative": 3.12,
+      "consecutive_up": 0,
+      "latest_change": -0.1,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Dell": {
+      "cumulative": 8.44,
+      "consecutive_up": 1,
+      "latest_change": 2.35,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    },
+    "ASML": {
+      "cumulative": 0.45,
+      "consecutive_up": 0,
+      "latest_change": -0.3,
+      "signal_level": "none",
+      "days_tracked": 7
+    }
+  },
+  "preposition_candidates": [
+    {
+      "code": "3008",
+      "name": "大立光",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": 142,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": 310.07751937984494,
+        "consecutive_buy": 2,
+        "cumulative_foreign": 21,
+        "reversal_level": "unknown",
+        "exclusion_reason": "動能+310%>100%排除｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "2474",
+      "name": "可成",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": -1384,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": 136.77478300593876,
+        "consecutive_buy": 1,
+        "cumulative_foreign": -4517,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-1,384為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "3673",
+      "name": "TPK-KY",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": 2142,
+        "buy_days": 7,
+        "sell_days": 3,
+        "momentum_pct": -109.19881305637983,
+        "consecutive_buy": 1,
+        "cumulative_foreign": 2165,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "3035",
+      "name": "智原",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": 2959,
+        "buy_days": 6,
+        "sell_days": 4,
+        "momentum_pct": -142.47667185069986,
+        "consecutive_buy": 0,
+        "cumulative_foreign": 2472,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": -2580,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": 106.28405375953504,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -297,
+        "reversal_level": "Level 3",
+        "exclusion_reason": "反轉Level 3排除｜累計-2,580為負",
+        "passed": false
+      }
+    },
+    {
+      "code": "2392",
+      "name": "正崴",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": -207,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": -293.6651583710408,
+        "consecutive_buy": 1,
+        "cumulative_foreign": -177,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-207為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": 2650,
+        "buy_days": 9,
+        "sell_days": 1,
+        "momentum_pct": 40.69028156221618,
+        "consecutive_buy": 0,
+        "cumulative_foreign": 819,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": 895,
+        "buy_days": 6,
+        "sell_days": 4,
+        "momentum_pct": 500,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -2841,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "動能+500%>100%排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "2354",
+      "name": "鴻準",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "signal_level": "moderate",
+      "leader_cumulative": -1.23,
+      "leader_consecutive_up": 2,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": -6359,
+        "buy_days": 3,
+        "sell_days": 7,
+        "momentum_pct": -82.99955496217179,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -5959,
+        "reversal_level": "Level 3",
+        "exclusion_reason": "反轉Level 3排除｜累計-6,359為負",
+        "passed": false
+      }
+    },
+    {
+      "code": "3711",
+      "name": "日月光",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "signal_level": "moderate",
+      "leader_cumulative": 8.44,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {
+        "cumulative_total": 4157,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": -103.30309374273085,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -23953,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "signal_level": "moderate",
+      "leader_cumulative": 8.44,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    },
+    {
+      "code": "3324",
+      "name": "雙鴻",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "signal_level": "moderate",
+      "leader_cumulative": 8.44,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    },
+    {
+      "code": "6230",
+      "name": "超眾",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "signal_level": "moderate",
+      "leader_cumulative": 8.44,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "signal_level": "moderate",
+      "leader_cumulative": 8.44,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    },
+    {
+      "code": "3234",
+      "name": "光環",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "signal_level": "moderate",
+      "leader_cumulative": 8.44,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 80,
+      "chip_data": {}
+    }
+  ],
+  "already_in_top50": [
+    {
+      "code": "4938",
+      "name": "和碩",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "leader_cumulative": -1.23,
+      "tw_5d_change": -1.8626291568098117
+    },
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "leader_cumulative": -1.23,
+      "tw_5d_change": 1.0771965276530278
+    },
+    {
+      "code": "6415",
+      "name": "矽力-KY",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "leader_cumulative": -1.23,
+      "tw_5d_change": -10.130246020260492
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "tw_industry": "蘋果供應鏈",
+      "us_leader": "Apple",
+      "leader_cumulative": -1.23,
+      "tw_5d_change": -5.9880239520958085
+    },
+    {
+      "code": "2449",
+      "name": "京元電",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "leader_cumulative": 8.44,
+      "tw_5d_change": -11.75
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "leader_cumulative": 8.44,
+      "tw_5d_change": -3.616636528028933
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "leader_cumulative": 8.44,
+      "tw_5d_change": -2.4911103528979477
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "leader_cumulative": 8.44,
+      "tw_5d_change": -1.329394387001477
+    },
+    {
+      "code": "6239",
+      "name": "力成",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "leader_cumulative": 8.44,
+      "tw_5d_change": -7.013574660633484
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "tw_industry": "AI伺服器",
+      "us_leader": "Dell",
+      "leader_cumulative": 8.44,
+      "tw_5d_change": -2.137767220902613
+    }
+  ],
+  "already_moved_count": 1
+}

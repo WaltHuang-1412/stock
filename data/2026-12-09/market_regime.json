@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "regime": "恐慌",
+  "score": -5,
+  "details": [
+    "台股略在年線下-2.7%",
+    "台股在季線下-12.8%",
+    "VIX 21.8（偏高）",
+    "S&P500在季線下-4.1%",
+    "外資今日大賣 249 億"
+  ],
+  "taiex": {
+    "current": 38976.81,
+    "as_of": "2026-12-08",
+    "ma20": 40259.11,
+    "ma60": 44447.87,
+    "ma240": 40022.4,
+    "high_52w": 49822.55,
+    "low_52w": 27468.53,
+    "vs_ma20": -3.19,
+    "vs_ma60": -12.31,
+    "vs_ma240": -2.61,
+    "source": "Yahoo ^TWII (fix_market_regime_taiex.py)"
+  },
+  "sp500": {
+    "current": 7257.080078125,
+    "ma60": 7565.0,
+    "vs_ma60": -4.07
+  },
+  "vix": 21.829999923706055,
+  "institutional": {
+    "foreign": {
+      "today_net": -249.46,
+      "consecutive_days": -3,
+      "net_5d": -408.17,
+      "net_10d": -2072.96
+    },
+    "trust": {
+      "today_net": -50.54,
+      "consecutive_days": -2,
+      "net_5d": 71.57,
+      "net_10d": 1276.94
+    },
+    "dealer": {
+      "today_net": 18.16,
+      "consecutive_days": 1,
+      "net_5d": -48.16,
+      "net_10d": 22.14
+    },
+    "total": {
+      "today_net": -281.84,
+      "net_5d": -384.76,
+      "net_10d": -773.88
+    }
+  },
+  "etf_buy_multiplier": 5,
+  "stock_defense_ratio": "60-75%",
+  "settlement": {
+    "settlement_date": "2026-12-16",
+    "is_settlement_week": false,
+    "days_from_settlement": -7,
+    "status": "非結算週"
+  },
+  "taiex_original": {
+    "current": 38886.28125,
+    "ma20": 40446.0,
+    "ma60": 44583.0,
+    "ma240": 39977.0,
+    "high_52w": 49822.55078125,
+    "low_52w": 25357.16015625,
+    "vs_ma20": -3.86,
+    "vs_ma60": -12.78,
+    "vs_ma240": -2.73
+  },
+  "taiex_fixed_at": "2026-12-09 08:00:40"
+}
