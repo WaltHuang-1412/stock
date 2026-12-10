@@ -32,8 +32,8 @@
    "position": "5%",
    "track": "A",
    "score": 85,
-   "result": "holding",
-   "holding_days": 0,
+   "result": "fail",
+   "holding_days": 5,
    "holding_days_label": "D0/10",
    "entry_rule": "開盤高於 27.19（+3%）不追；低於 23.76 不進場",
    "score_breakdown": {
@@ -51,11 +51,15 @@
    "intraday_price": 26.45,
    "intraday_return_pct": 0.19,
    "intraday_status": "D0；盤中 26.45（+0.2%），反轉 L0，停損 23.76 未觸；續抱",
-   "actual_close": 26.5,
-   "close_price": 26.5,
-   "return_pct": 0.38,
+   "actual_close": 26.2,
+   "close_price": 26.2,
+   "return_pct": -0.76,
    "holding_status": "D0；收 26.5（+0.4%）距停損 23.76 10.3%；今日三大法人 +377 張（外資 +589、投信 -25），反轉 L1（買超減速 -86%）→ 續抱不加碼",
-   "change_percent": 0.38
+   "change_percent": 0.38,
+   "settled_date": "2026-12-10",
+   "settled_price": 26.2,
+   "fail_reason": "法人反轉出場：12-09 盤後 L4（賣超 -1,112 張佔日均量 10.4%）定案，12-10 開盤出場；收盤價入帳 26.2（開盤價 25.9 計為 -1.89%）。出場當日法人回買 +1,381 張",
+   "sync_note": "12-10 盤後回寫"
   }
  ],
  "carry_over": [
