@@ -29,8 +29,8 @@
    "position": "10%",
    "track": "A",
    "score": 91,
-   "result": "holding",
-   "holding_days": 0,
+   "result": "fail",
+   "holding_days": 1,
    "holding_days_label": "D0/10",
    "entry_rule": "開盤高於 47.0（+3%）不追；低於 41.04 不進場",
    "score_breakdown": {
@@ -46,11 +46,15 @@
    "reason": "12-09 三大法人 +865 張（外資 +884）、真連買 10 天、10 日累計 +12K 張、近 5 日外資 +5,274 張；反轉 L0；訊號A L2；月線上 +15.4%；Q3 EPS YoY +536%。營收快取仍為 10 月，本因子未採計。弱點：10 個交易日由 33.35 漲至 45.6（+37%）且中間曾單日大幅回落；當日時事資料無提及；題材弱",
    "dossier": "三來源 ok；無法說會／除權息／重訊；mentions 0 筆",
    "intraday_price": 44.35,
-   "actual_close": 44.9,
-   "close_price": 44.9,
-   "return_pct": -1.54,
+   "actual_close": 40.45,
+   "close_price": 40.45,
+   "return_pct": -11.29,
    "holding_status": "D0；收 44.9（-1.5%）；今日 -65 張（外資 -62）、連買中斷；L2（佔日均量 2.1%） → 續抱不加碼、明日密切觀察",
-   "change_percent": -1.54
+   "change_percent": -1.54,
+   "settled_date": "2026-12-11",
+   "settled_price": 40.45,
+   "fail_reason": "停損出場：12-11 收盤 40.45（跌停）低於停損 41.04；當日加權 -5.31%。法人小買 +178 張，非法人出貨觸發",
+   "sync_note": "12-11 盤後回寫"
   },
   {
    "stock_code": "3045",

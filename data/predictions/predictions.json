@@ -7548,10 +7548,10 @@
     ]
   },
   "settled_accuracy": "53.7%",
-  "settled_count": 791,
-  "holding_count": 174,
+  "settled_count": 792,
+  "holding_count": 173,
   "total_success": 425,
-  "total_fail": 366,
+  "total_fail": 367,
   "2026-03-30": {
     "predictions": [
       {
@@ -19685,10 +19685,12 @@
         "settlement_days": 10,
         "position": "10%",
         "score": 91,
-        "result": "holding",
-        "settled_date": null,
-        "settled_price": null,
-        "holding_days": 1
+        "result": "fail",
+        "settled_date": "2026-12-11",
+        "settled_price": 40.45,
+        "holding_days": 1,
+        "return_pct": -11.29,
+        "fail_reason": "停損出場：12-11 收盤 40.45（跌停）低於停損 41.04；當日加權 -5.31%。法人小買 +178 張，非法人出貨觸發"
       },
       {
         "symbol": "3045",
