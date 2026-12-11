@@ -41,11 +41,12 @@
       "track": "A",
       "score": 76,
       "result": "holding",
-      "holding_days": 2,
-      "holding_days_label": "D2/10",
+      "holding_days": 3,
+      "holding_days_label": "D3/10",
       "note": "⏳沿用進行中追蹤 D2/10，維持原進場價 166.0／停損 149.4，不重複建倉",
       "reason": "今日重評 81 分（通過全部門檻）；12-10 三大法人 +3,037 張（外資 +2,700）、真連買 9 天、反轉 Level 0",
-      "today_score": 81
+      "today_score": 81,
+      "intraday_price": 168.0
     },
     {
       "stock_code": "9933",
@@ -61,11 +62,12 @@
       "track": "A",
       "score": 99,
       "result": "holding",
-      "holding_days": 1,
-      "holding_days_label": "D1/10",
+      "holding_days": 2,
+      "holding_days_label": "D2/10",
       "note": "⏳沿用進行中追蹤 D1/10，維持原進場價 60.0／停損 54.0，不重複建倉",
       "reason": "12-10 +1,977 張、真連買 10 天、反轉 L0、訊號A L3；當日資料源無提及",
-      "today_score": 104
+      "today_score": 104,
+      "intraday_price": 58.6
     },
     {
       "stock_code": "3045",
@@ -81,11 +83,12 @@
       "track": "A",
       "score": 83,
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 127.5／停損 114.75，不重複建倉",
       "reason": "12-10 +602 張、真連買 9 天、反轉 L0、訊號A L3；11 月 EPS 0.9 元、年增近 1 倍",
-      "today_score": 92
+      "today_score": 92,
+      "intraday_price": 129.5
     },
     {
       "stock_code": "1229",
@@ -101,10 +104,11 @@
       "track": "A",
       "score": 100,
       "result": "holding",
-      "holding_days": 3,
-      "holding_days_label": "D3/10",
+      "holding_days": 4,
+      "holding_days_label": "D4/10",
       "note": "⏳沿用進行中追蹤 D3/10，維持原進場價 40.4／停損 36.36，不重複建倉",
-      "reason": "12-10 +2,482 張、真連買 7 天、反轉 L0；續抱不加碼"
+      "reason": "12-10 +2,482 張、真連買 7 天、反轉 L0；續抱不加碼",
+      "intraday_price": 41.6
     },
     {
       "stock_code": "2501",
@@ -120,10 +124,11 @@
       "track": "A",
       "score": 63,
       "result": "holding",
-      "holding_days": 3,
-      "holding_days_label": "D3/10",
+      "holding_days": 4,
+      "holding_days_label": "D4/10",
       "note": "⏳沿用進行中追蹤 D3/10，維持原進場價 21.65／停損 19.48，不重複建倉",
-      "reason": "12-10 +1,066 張、真連買 6 天、反轉 L0；距目標 2.3%；續抱不加碼"
+      "reason": "12-10 +1,066 張、真連買 6 天、反轉 L0；距目標 2.3%；續抱不加碼",
+      "intraday_price": 22.05
     },
     {
       "stock_code": "1808",
@@ -139,10 +144,11 @@
       "track": "A",
       "score": 91,
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 45.6／停損 41.04，不重複建倉",
-      "reason": "12-10 -65 張、反轉 L2；密切觀察；當日資料源無提及"
+      "reason": "12-10 -65 張、反轉 L2；密切觀察；當日資料源無提及",
+      "intraday_price": 42.8
     },
     {
       "stock_code": "2382",
@@ -158,10 +164,11 @@
       "track": "A",
       "score": 79,
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 268.5／停損 255.07，不重複建倉",
-      "reason": "12-10 +525 張、反轉 L0；NVIDIA -5.46% 龍頭預警 L2；停損 -5%（255.07），最高警戒、不加碼"
+      "reason": "12-10 +525 張、反轉 L0；NVIDIA -5.46% 龍頭預警 L2；停損 -5%（255.07），最高警戒、不加碼",
+      "intraday_price": 263.5
     }
   ],
   "opening_exits_today": [
@@ -235,5 +242,33 @@
     "5876": "上海商銀 81 分但遭金管會裁罰（催化未對齊）",
     "2002": "中鋼 78 分但動能 +500%",
     "6239": "力成催化未對齊（撤回）"
-  }
+  },
+  "track_b_observations": [
+    {
+      "stock_code": "3023",
+      "stock_name": "信邦",
+      "note": "75 分；真連買僅 2 天，觀察"
+    },
+    {
+      "stock_code": "3044",
+      "stock_name": "健鼎",
+      "note": "98 分（盤前同源）；真連買僅 2 天，觀察"
+    },
+    {
+      "stock_code": "2542",
+      "stock_name": "興富發",
+      "note": "低於 75 分；房市偏空、催化未對齊"
+    },
+    {
+      "stock_code": "2352",
+      "stock_name": "佳世達",
+      "note": "66 分；催化未對齊"
+    },
+    {
+      "stock_code": "1583",
+      "stock_name": "程泰",
+      "note": "偵測器 65；五維度約 47 分（含偵測器 +5），10 日累計僅 +9 張"
+    }
+  ],
+  "intraday_note": "12-11 盤中無新推薦；加權 37045.91(-4.72%，12:16)；追蹤 7 檔皆未觸發出場鐵律；持倉已決出場 7 筆沿用；2867 停牌凍結"
 }
