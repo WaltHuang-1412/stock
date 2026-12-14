@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-14",
+  "lookback_dates": [
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04"
+  ],
+  "leader_trends": {
+    "Micron": {
+      "cumulative": 6.43,
+      "consecutive_up": 1,
+      "latest_change": 6.62,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    },
+    "NVIDIA": {
+      "cumulative": -16.68,
+      "consecutive_up": 1,
+      "latest_change": 1.56,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Apple": {
+      "cumulative": -3.49,
+      "consecutive_up": 0,
+      "latest_change": -0.81,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "AMD": {
+      "cumulative": -7.4,
+      "consecutive_up": 1,
+      "latest_change": 3.15,
+      "signal_level": "weak",
+      "days_tracked": 7
+    },
+    "Tesla": {
+      "cumulative": -18.83,
+      "consecutive_up": 1,
+      "latest_change": 0.37,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Super Micro": {
+      "cumulative": -16.11,
+      "consecutive_up": 0,
+      "latest_change": -3.53,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Broadcom": {
+      "cumulative": 3.77,
+      "consecutive_up": 4,
+      "latest_change": 8.72,
+      "signal_level": "strong",
+      "days_tracked": 7
+    },
+    "Lam Research": {
+      "cumulative": -8.11,
+      "consecutive_up": 1,
+      "latest_change": 2.41,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Applied Materials": {
+      "cumulative": -5.76,
+      "consecutive_up": 1,
+      "latest_change": 4.37,
+      "signal_level": "weak",
+      "days_tracked": 7
+    },
+    "Western Digital": {
+      "cumulative": -5.54,
+      "consecutive_up": 1,
+      "latest_change": 2.41,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "Dell": {
+      "cumulative": -15.96,
+      "consecutive_up": 0,
+      "latest_change": -8.85,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "ASML": {
+      "cumulative": 0.54,
+      "consecutive_up": 1,
+      "latest_change": 5.3,
+      "signal_level": "weak",
+      "days_tracked": 7
+    }
+  },
+  "preposition_candidates": [
+    {
+      "code": "2345",
+      "name": "智邦",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": 1381,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": -17.086092715231786,
+        "consecutive_buy": 1,
+        "cumulative_foreign": -5562,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "2449",
+      "name": "京元電子",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -10834,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": 60.2785659014702,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -9236,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除｜累計-10,834為負",
+        "passed": false
+      }
+    },
+    {
+      "code": "3234",
+      "name": "光環",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": null,
+        "buy_days": null,
+        "sell_days": null,
+        "momentum_pct": null,
+        "consecutive_buy": null,
+        "cumulative_foreign": null,
+        "reversal_level": "unknown",
+        "exclusion_reason": "數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "4977",
+      "name": "眾達-KY",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -537,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": -500,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -442,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除｜累計-537為負",
+        "passed": false
+      }
+    },
+    {
+      "code": "4908",
+      "name": "前鼎",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": null,
+        "buy_days": null,
+        "sell_days": null,
+        "momentum_pct": null,
+        "consecutive_buy": null,
+        "cumulative_foreign": null,
+        "reversal_level": "unknown",
+        "exclusion_reason": "數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "2455",
+      "name": "全新",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -1138,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": 128.5175879396985,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -5846,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-1,138為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "3406",
+      "name": "玉晶光",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": 594,
+        "buy_days": 7,
+        "sell_days": 3,
+        "momentum_pct": -61.21495327102803,
+        "consecutive_buy": 0,
+        "cumulative_foreign": 1170,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": 451,
+        "buy_days": 4,
+        "sell_days": 6,
+        "momentum_pct": -183.1275720164609,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -717,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -560,
+        "buy_days": 6,
+        "sell_days": 4,
+        "momentum_pct": -287.63693270735524,
+        "consecutive_buy": 1,
+        "cumulative_foreign": -4469,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "累計-560為負",
+        "passed": false
+      }
+    },
+    {
+      "code": "6451",
+      "name": "訊芯-KY",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {
+        "cumulative_total": -1836,
+        "buy_days": 2,
+        "sell_days": 8,
+        "momentum_pct": 92.44288224956063,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -1866,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-1,836為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "7928",
+      "name": "合聖科技",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {}
+    },
+    {
+      "code": "6854",
+      "name": "錼創-KY",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {}
+    },
+    {
+      "code": "3008",
+      "name": "大立光",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {}
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {}
+    },
+    {
+      "code": "4979",
+      "name": "華星光",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "signal_level": "strong",
+      "leader_cumulative": 3.77,
+      "leader_consecutive_up": 4,
+      "maturity": "mid",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 82,
+      "chip_data": {}
+    }
+  ],
+  "already_in_top50": [
+    {
+      "code": "3042",
+      "name": "晶技",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -14.55223880597015
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -6.407766990291262
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -26.266666666666666
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -16.724137931034484
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -4.308390022675737
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -24.947807933194156
+    },
+    {
+      "code": "6239",
+      "name": "力成",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -12.672811059907835
+    },
+    {
+      "code": "4906",
+      "name": "正文",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -1.1993934917029472
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -9.862385321100918
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 3.77,
+      "tw_5d_change": -6.969375593251908
+    }
+  ],
+  "already_moved_count": 2
+}
