@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-16",
+  "window_days": 5,
+  "source_status": {
+    "法說會(MOPS)": "ok(cache)",
+    "除權息(TWSE)": "ok(cache)",
+    "重大訊息(TWSE+TPEx)": "ok"
+  },
+  "stocks": {
+    "2317": {
+      "name": "鴻海",
+      "events": [
+        {
+          "type": "重大訊息(今日)",
+          "date": "2026-12-16",
+          "days_until": 0,
+          "detail": "代子公司鴻揚創業投資股份有限公司公告取得義和能源股份有限公司股份"
+        },
+        {
+          "type": "重大訊息(今日)",
+          "date": "2026-12-16",
+          "days_until": 0,
+          "detail": "代子公司義和能源股份有限公司公告取得台灣和暄綠能股份有限公司股份"
+        }
+      ],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 22,
+          "text": "- **台股影響鏈**：鴻海(2317)↓；緯創(3231)↓；緯穎(6669)↓；和碩(4938)↓；英業達(2356)↓；廣達(2382)↓；技嘉(2376)↓；仁寶(2324)↓；永擎(7711)↓；神達(3706)→子公司增資約1.49億美元；台達電(2308)→；中租-KY(5871)→"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 29,
+          "text": "- **台股影響鏈**：台積電(2330)↓；鴻海(2317)↓；緯創(3231)↓大摩維持優於大盤；廣達(2382)↓大摩維持優於大盤；緯穎(6669)↓；技嘉(2376)↓；華碩(2357)→今日法說；台達電(2308)↓；京元電(2449)→；日月光投控(3711)↓；欣興(3037)→；智邦(2345)→；川湖(2059)→；勤誠(8210)→；信驊(5274)→；奇鋐(3017)→；麗臺(2465)↑11月EPS 2.51"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 36,
+          "text": "- **台股影響鏈**：台積電(2330)→；鴻海(2317)↓；廣達(2382)↓；緯創(3231)↓；緯穎(6669)↓；仁寶(2324)↓；華碩(2357)↓；和碩(4938)→；技嘉(2376)↓走私案牽連；麗臺(2465)→轉攻非中市場"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 85,
+          "text": "- **台股影響鏈**：台積電(2330)↓；廣達(2382)↓；鴻海(2317)↓；緯創(3231)↓；緯穎(6669)↓；南亞科(2408)↓；旺矽(6223)↓；精測(6510)↓；國泰金(2882)↓；中信金(2891)→"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 106,
+          "text": "- **台股影響鏈**：台積電(2330)→；鴻海(2317)→；雷虎(8033)↑；新纖(1409)↑；巨大(9921)↓；東台(4526)↓；儒鴻(1476)↓；聚陽(1477)↓；豐泰(9910)↓；中鋼(2002)→；東陽(1319)→（多羅宣言巴西拒背書；習近平當面批評關稅；1/5 301徵詢截止）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 112,
+          "text": "- **台股影響鏈**：台積電(2330)→；廣達(2382)↓；鴻海(2317)↓；緯穎(6669)↓；華城(1519)→；台達電(2308)→；士電(1503)→（華倫提案大型AI資料中心每度電最高課20美分，10年估收4,410億美元）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 115,
+          "text": "- **台股影響鏈**：麗臺(2465)↑11月EPS 2.51；一詮(2486)↑法說看好毛利率；大甲永和(2221)↑11月EPS 1.07；鴻海(2317)↑；台積電(2330)↑；國巨(2327)↑；玉山金(2884)↑前11月EPS 2.22；中信金(2891)↑11月獲利居冠；富邦金(2881)↓11月僅2.2億（13金控前11月6,907億創高；甲骨文優於預期；12/18美光）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 121,
+          "text": "- **台股影響鏈**：廣達(2382)↓；緯創(3231)↓；鴻海(2317)↓；緯穎(6669)↓；台積電(2330)→；富邦金(2881)→（Anthropic盤中131.82美元創高、41位分析師37位喊買；解禁最多3.03億股）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 133,
+          "text": "- **台股影響鏈**：台積電(2330)↑；鴻海(2317)↑；廣達(2382)↑；仁寶(2324)↑；和碩(4938)↑；大立光(3008)↑；玉晶光(3406)↑；新日興(3376)↑；富世達(6805)↑；臻鼎-KY(4958)→"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 136,
+          "text": "- **台股影響鏈**：新漢(8234)↑；直得(1597)↑；盟立(2464)↑；亞光(3019)↑；達明(4585)↑；和椿(6215)↑；大銀微(4576)↑；上銀(2049)↑；所羅門(2359)↑；鴻海(2317)↑"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 172,
+          "text": "- **台股影響鏈**：鴻海(2317)→（初領失業金19.3萬）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 178,
+          "text": "- **台股影響鏈**：台積電(2330)↑；鴻海(2317)↑；廣達(2382)↑；萬海(2615)↑（國泰台大估明年GDP 5.1%、央行本週可能升息半碼）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 205,
+          "text": "- **台股影響鏈**：鴻海(2317)↑；緯創(3231)↑；昇達科(3491)↑；台積電(2330)→；貿聯-KY(3665)↑（Colossus 3擬投500億美元，待電力審批、最快明年4月動工）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 246,
+          "text": "- **強度**：觀察中｜→｜首見11/25｜**最後訊號**：12/15｜叡揚(6752)↑；鴻海(2317)↑；91APP-KY(6741)→"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 262,
+          "text": "- **強度**：觀察中｜↑風電3-3期選商揭曉、鴻海46.74億投資綠能｜首見11/25｜**最後訊號**：12/16｜鴻海(2317)↑；世紀鋼(9958)↑；泓德能源(6873)→；亞通(6179)↑"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 611,
+          "text": "| L2 一線整機 | 直接組裝 AI 伺服器，最先受訂單增益 | 廣達(2382)：NVIDIA GB200 NVL主力、技嘉(2376)：DGX/HGX伺服器、鴻海(2317)：Google AI代理供應鏈 |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 843,
+          "text": "| 2317 | 鴻海 | 13053.2 | 🔺+45.7% | +40.4% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 865,
+          "text": "| 2317 | 鴻海 | 13053.2 | 🔺+45.7% | +40.4% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 899,
+          "text": "| 2317 | 鴻海 | 13053.2 | 🔺+45.7% | +40.4% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 942,
+          "text": "| 2317 | 鴻海 | 13053.2 | 🔺+45.7% | +40.4% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 954,
+          "text": "| 2317 | 鴻海 | 13053.2 | 🔺+45.7% | +40.4% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1051,
+          "text": "| 2317 | 鴻海 | 13053.2 | 🔺+45.7% | +40.4% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1070,
+          "text": "| 2317 | 鴻海 | 13053.2 | 🔺+45.7% | +40.4% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1143,
+          "text": "| 2317 | 鴻海 | 13053.2 | 🔺+45.7% | +40.4% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1245,
+          "text": "3. **SpaceX 算力園區跨步 擬砸1.6兆元打造 6GW 基建 鴻海、緯創接單可期** （2026-12-16 02:40）"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1246,
+          "text": "> SpaceX執行長馬斯克擘劃的AI超級算力園區「Colossus 3」建設邁出關鍵一大步，取得亞利桑那州關鍵土地用途批准，該計畫預計投入500億美元（逾新台幣1.6兆元），打造最大規模達6GW（10億瓦）AI基建項目，為鴻海、緯創等協力廠接單暖身，後續若電力審批通過，最快明年4月開始建設。"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1263,
+          "text": "9. **鴻海46億拓展綠能版圖** （2026-12-16 02:09）"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1264,
+          "text": "> 鴻海加速布局綠電，昨（15）日公告斥資46.74億元投資台灣和暄綠能，拓展再生能源版圖；同日經濟部揭曉離岸風電3-3期選商結果，由沃旭大肚一號勝出，最高可取得1,260MW開發容量。"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 197,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 198,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 309,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 310,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 447,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 448,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 1255,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 1256,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 1858,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 1859,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2015,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2016,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2092,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2093,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2253,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2254,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2573,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2574,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2713,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2714,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3505,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3506,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3596,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3597,
+          "text": "\"name\": \"鴻海\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 4172,
+          "text": "\"code\": \"2317\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 4173,
+          "text": "\"name\": \"鴻海\","
+        }
+      ]
+    },
+    "2353": {
+      "name": "宏碁",
+      "events": [],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 184,
+          "text": "- **台股影響鏈**：明昌國際(7978)↑興櫃參考價42元；兆捷(6959)↑；貝爾威勒(7861)↑；旭誼工程(7849)↑；饗賓(7883)→；昕力資訊(7781)→；數聯資安(7974)→；宏碁遊戲(6908)→"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1087,
+          "text": "| 6908 | 宏碁遊戲-創 | 5.5 | -2.9% | -2.9% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1229,
+          "text": "> 宏碁集團旗下海柏特（6884）今年營運持續升溫，預期全年營收有望創新高。展望後市，海柏特看好明年營運成長，公司將持續多品牌、多國及多品項的「三多策略」，總經理林俊男指出，今年印度市場還在打底，預期明年可以有更多貢獻，並規劃透過併購，加速整體營運成長。"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3777,
+          "text": "\"name\": \"宏碁遊戲\","
+        },
+        {
+          "file": "tw_market_news.json",
+          "line": 33,
+          "text": "\"subject\": \"宏碁遊戲股份有限公司上市股票（宏碁遊戲-創，代號：6908）自115年12月16日起得為融資融券交易。\","
+        },
+        {
+          "file": "tw_market_news.json",
+          "line": 81,
+          "text": "\"title\": \"宏碁遊戲股份有限公司上市股票自本（115）年 12 月 16 日起得為融資融券交易\","
+        }
+      ]
+    },
+    "2301": {
+      "name": "光寶科",
+      "events": [],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 157,
+          "text": "- **台股影響鏈**：一詮(2486)↑明年散熱營收占比逾65%；貿聯-KY(3665)↑獲UL廠內見證測試資格；光寶科(2301)↑；台達電(2308)↓；雙鴻(3324)↓；奇鋐(3017)→；健策(3653)↓；華城(1519)→；士電(1503)↑；中興電(1513)↑；AES-KY(6781)→"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 163,
+          "text": "- **台股影響鏈**：美律(2439)↑與致伸換股結盟；致伸(4915)→換股比例1.35股換美律1股；廣達(2382)→注資美國車用廠約4,300萬美元；金像電(2368)↑；日月光投控(3711)↑；光寶科(2301)↑；元太(8069)↑；智邦(2345)↑；大立光(3008)↑；南亞科(2408)↑；合晶(6182)↓；中鼎(9933)→；旺矽(6223)→"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3162,
+          "text": "\"code\": \"2301\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3163,
+          "text": "\"name\": \"光寶科\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3351,
+          "text": "\"code\": \"2301\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3352,
+          "text": "\"name\": \"光寶科\","
+        }
+      ]
+    },
+    "2548": {
+      "name": "華固",
+      "events": [],
+      "mentions": []
+    },
+    "3706": {
+      "name": "神達",
+      "events": [
+        {
+          "type": "重大訊息(今日)",
+          "date": "2026-12-16",
+          "days_until": 0,
+          "detail": "代子公司MiTAC Information Systems Corp.公告\r\n董事會決議辦理現金增資案"
+        },
+        {
+          "type": "重大訊息(今日)",
+          "date": "2026-12-16",
+          "days_until": 0,
+          "detail": "代子公司MiTAC Computing Technology Holdings Corp.公告董事會決議增資\r\nMiTAC Information Systems Corp."
+        }
+      ],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 22,
+          "text": "- **台股影響鏈**：鴻海(2317)↓；緯創(3231)↓；緯穎(6669)↓；和碩(4938)↓；英業達(2356)↓；廣達(2382)↓；技嘉(2376)↓；仁寶(2324)↓；永擎(7711)↓；神達(3706)→子公司增資約1.49億美元；台達電(2308)→；中租-KY(5871)→"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 185,
+          "text": "| 2026-12-15 18:42 | 3706 | 神達 | 代子公司MiTAC Computing Technology Holdings Corp.公告董事會決議增資 MiTAC Information Systems Corp. | 資本 |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 187,
+          "text": "| 2026-12-15 18:41 | 3706 | 神達 | 代子公司MiTAC Information Systems Corp.公告 董事會決議辦理現金增資案 | 資本 |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 260,
+          "text": "**(3706)神達**　`2026-12-15 18:42`"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 344,
+          "text": "**(3706)神達**　`2026-12-15 18:41`"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 260,
+          "text": "\"code\": \"3706\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 261,
+          "text": "\"name\": \"神達\","
+        }
+      ]
+    },
+    "2489": {
+      "name": "瑞軒",
+      "events": [],
+      "mentions": []
+    },
+    "2542": {
+      "name": "興富發",
+      "events": [],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 175,
+          "text": "- **台股影響鏈**：鄉林(5531)→；愛山林(2540)↓；皇翔(2545)→；國建(2501)↓；興富發(2542)↓"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1059,
+          "text": "| 2542 | 興富發 | 52.8 | 🔺+31.7% | +185.5% |"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3561,
+          "text": "\"code\": \"2542\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3562,
+          "text": "\"name\": \"興富發\","
+        }
+      ]
+    },
+    "1709": {
+      "name": "和益",
+      "events": [],
+      "mentions": []
+    },
+    "3029": {
+      "name": "零壹",
+      "events": [],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 124,
+          "text": "- **台股影響鏈**：力旺(3529)↑；叡揚(6752)↑；創泓科技(7714)↑；安碁資訊(6690)↑；中華資安(7765)↑；中保科(9917)↑；普鴻(6590)↑；零壹(3029)↑；精誠(6214)↑；敦陽科(2480)↑；佳能(2374)↑；資通(2471)↑（金管會盯銀行四大風控缺口、網銀盜轉責任歸屬）"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 906,
+          "text": "| 3029 | 零壹 | 39.2 | 🔺+91.1% | +28.7% |"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2351,
+          "text": "\"code\": \"3029\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2352,
+          "text": "\"name\": \"零壹\","
+        }
+      ]
+    },
+    "1229": {
+      "name": "聯華",
+      "events": [],
+      "mentions": []
+    },
+    "1717": {
+      "name": "長興",
+      "events": [],
+      "mentions": []
+    },
+    "2105": {
+      "name": "正新",
+      "events": [],
+      "mentions": []
+    },
+    "6214": {
+      "name": "精誠",
+      "events": [],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 124,
+          "text": "- **台股影響鏈**：力旺(3529)↑；叡揚(6752)↑；創泓科技(7714)↑；安碁資訊(6690)↑；中華資安(7765)↑；中保科(9917)↑；普鴻(6590)↑；零壹(3029)↑；精誠(6214)↑；敦陽科(2480)↑；佳能(2374)↑；資通(2471)↑（金管會盯銀行四大風控缺口、網銀盜轉責任歸屬）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 169,
+          "text": "- **台股影響鏈**：精誠(6214)→；富邦金(2881)→；國泰金(2882)→；中信金(2891)→（BTC 44,356、-2.95%）"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 218,
+          "text": "- **強度**：觀察中｜→招募、考核、解僱須人為決策｜首見12/15｜**最後訊號**：12/16｜精誠(6214)→；叡揚(6752)→"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 224,
+          "text": "- **強度**：觀察中｜→｜首見12/09｜**最後訊號**：12/15｜精誠(6214)↑；中華電(2412)↑"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 244,
+          "text": "- **強度**：觀察中｜→｜首見11/27｜**最後訊號**：12/13｜精誠(6214)→；91APP-KY(6741)→；博弘(6997)→；叡揚(6752)↑"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 254,
+          "text": "- **強度**：觀察中｜↑｜首見12/08｜**最後訊號**：12/14｜第一金(2892)→；中信金(2891)→；精誠(6214)↑"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1042,
+          "text": "| 6214 | 精誠 | 35.6 | +11.6% | +39.6% |"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2358,
+          "text": "\"code\": \"6214\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 2359,
+          "text": "\"name\": \"精誠\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3456,
+          "text": "\"code\": \"6214\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3457,
+          "text": "\"name\": \"精誠\","
+        }
+      ]
+    },
+    "1216": {
+      "name": "統一",
+      "events": [],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 166,
+          "text": "- **台股影響鏈**：元大台灣50(0050)↓；主動中信台灣收益(00406A)↓遭外資賣超7.8萬張、1/4除息；群益台灣精選高息(00919)↓今除息；主動統一台股增長(00981A)↓今除息；滙豐PLUS台灣AI動能(00427A)→募集中"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 196,
+          "text": "- **台股影響鏈**：中華電(2412)↑創高；資拓宏宇(6614)↑創高；台灣大(3045)↑；遠傳(4904)↑；兆豐金(2886)↑；統一(1216)↑"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 220,
+          "text": "- **強度**：觀察中｜↑｜首見12/10｜**最後訊號**：12/15｜大成(1210)→；卜蜂(1215)→；統一(1216)→"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 252,
+          "text": "- **強度**：觀察中｜↑五大行前11月刷卡年增17.4%、股市下跌壓抑買氣｜首見11/20｜**最後訊號**：12/16｜遠百(2903)↓；統一超(2912)→；漢來美食(1268)→；王品(2727)→；雄獅(2731)→；瓦城(2729)→"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1112,
+          "text": "| 1216 | 統一 | 571.0 | +5.3% | +4.3% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 1180,
+          "text": "除權息：主動聯博動能50、富邦臺灣優質高息、凱基IG精選15+、國泰台灣科技龍頭、富邦特選高股息30、凱基優選高股息30、群益台灣精選高息、主動統一台股增長"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3969,
+          "text": "\"code\": \"1216\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 3970,
+          "text": "\"name\": \"統一\","
+        }
+      ]
+    },
+    "6278": {
+      "name": "台表科",
+      "events": [],
+      "mentions": []
+    },
+    "3661": {
+      "name": "世芯-KY",
+      "events": [],
+      "mentions": [
+        {
+          "file": "topic_tracker.md",
+          "line": 8,
+          "text": "- **台股影響鏈**：台積電(2330)↓昨收2,000元（盤中1,995）；中華電(2412)↑創高防禦；佳能(2374)↑資安抗跌；資通(2471)↑；所羅門(2359)↑；啟碁(6285)↑法人連買；可成(2474)↑法人連買；世芯-KY(3661)↑逆勢收紅；創意(3443)↑逆勢收紅；聯亞(3081)↓；元大台灣50反1(00632R)↑"
+        },
+        {
+          "file": "topic_tracker.md",
+          "line": 57,
+          "text": "- **台股影響鏈**：聯發科(2454)→；世芯-KY(3661)↑；創意(3443)↑；台積電(2330)→；智原(3035)→；力旺(3529)↑；精測(6510)↓；譜瑞-KY(4966)→；智邦(2345)→；祥碩(5269)→；信驊(5274)→；穎崴(6515)→；緯穎(6669)→"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 623,
+          "text": "| L5 IC設計客戶 | 採用台積電先進製程的本土IC設計 | 世芯-KY(3661)：ASIC設計，CoWoS受益 |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 666,
+          "text": "| 3661 | 世芯-KY | 102.6 | 🔺+515.8% | +72.6% |"
+        },
+        {
+          "file": "market_intelligence.md",
+          "line": 743,
+          "text": "| 3661 | 世芯-KY | 102.6 | 🔺+515.8% | +72.6% |"
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 71,
+          "text": "\"code\": \"3661\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 72,
+          "text": "\"name\": \"世芯-KY\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 730,
+          "text": "\"code\": \"3661\","
+        },
+        {
+          "file": "industry_signals.json",
+          "line": 731,
+          "text": "\"name\": \"世芯-KY\","
+        }
+      ]
+    }
+  }
+}
