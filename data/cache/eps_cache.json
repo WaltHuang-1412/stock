@@ -192591,6 +192591,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-03-31",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 42918000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-06-30",
       "stock_id": "6282",
       "type": "OtherComprehensiveIncome",
@@ -192703,11 +192710,11 @@
       "origin_name": "基本每股盈餘"
     },
     {
-      "date": "2023-09-30",
+      "date": "2023-06-30",
       "stock_id": "6282",
-      "type": "IncomeLossFromDiscontinuedOperation",
-      "value": 24093000.0,
-      "origin_name": "停業單位損益"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 47508000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2023-09-30",
@@ -192715,13 +192722,6 @@
       "type": "OtherComprehensiveIncome",
       "value": 319125000.0,
       "origin_name": "其他綜合損益（淨額）"
-    },
-    {
-      "date": "2023-09-30",
-      "stock_id": "6282",
-      "type": "TAX",
-      "value": 120120000.0,
-      "origin_name": "所得稅費用（利益）"
     },
     {
       "date": "2023-09-30",
@@ -192754,55 +192754,6 @@
     {
       "date": "2023-09-30",
       "stock_id": "6282",
-      "type": "OperatingIncome",
-      "value": 114917000.0,
-      "origin_name": "營業利益（損失）"
-    },
-    {
-      "date": "2023-09-30",
-      "stock_id": "6282",
-      "type": "TotalNonoperatingIncomeAndExpense",
-      "value": 54403000.0,
-      "origin_name": "營業外收入及支出"
-    },
-    {
-      "date": "2023-09-30",
-      "stock_id": "6282",
-      "type": "CostOfGoodsSold",
-      "value": 7463347000.0,
-      "origin_name": "營業成本"
-    },
-    {
-      "date": "2023-09-30",
-      "stock_id": "6282",
-      "type": "Revenue",
-      "value": 9531201000.0,
-      "origin_name": "營業收入"
-    },
-    {
-      "date": "2023-09-30",
-      "stock_id": "6282",
-      "type": "GrossProfit",
-      "value": 2067854000.0,
-      "origin_name": "營業毛利（毛損）"
-    },
-    {
-      "date": "2023-09-30",
-      "stock_id": "6282",
-      "type": "OperatingExpenses",
-      "value": 1952937000.0,
-      "origin_name": "營業費用"
-    },
-    {
-      "date": "2023-09-30",
-      "stock_id": "6282",
-      "type": "PreTaxIncome",
-      "value": 169320000.0,
-      "origin_name": "稅前淨利（淨損）"
-    },
-    {
-      "date": "2023-09-30",
-      "stock_id": "6282",
       "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
       "value": 11799000.0,
       "origin_name": "綜合損益總額歸屬於非控制權益"
@@ -192810,16 +192761,86 @@
     {
       "date": "2023-09-30",
       "stock_id": "6282",
-      "type": "IncomeFromContinuingOperations",
-      "value": 49200000.0,
-      "origin_name": "繼續營業單位本期淨利（淨損）"
+      "type": "EPS",
+      "value": 0.1,
+      "origin_name": "基本每股盈餘"
     },
     {
       "date": "2023-09-30",
       "stock_id": "6282",
-      "type": "EPS",
-      "value": 0.1,
-      "origin_name": "基本每股盈餘"
+      "type": "IncomeLossFromDiscontinuedOperation",
+      "value": -29207000.0,
+      "origin_name": "停業單位損益"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "TAX",
+      "value": 132888000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "OperatingIncome",
+      "value": 210927000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": 24461000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "CostOfGoodsSold",
+      "value": 7615961000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "Revenue",
+      "value": 9783654000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "GrossProfit",
+      "value": 2167693000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "OperatingExpenses",
+      "value": 1956766000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "PreTaxIncome",
+      "value": 235388000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 380619000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6282",
+      "type": "IncomeFromContinuingOperations",
+      "value": 102500000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
       "date": "2023-12-31",
@@ -192941,6 +192962,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-12-31",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -440399000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-03-31",
       "stock_id": "6282",
       "type": "IncomeLossFromDiscontinuedOperation",
@@ -193058,6 +193086,13 @@
       "type": "EPS",
       "value": -0.1,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 191920000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-06-30",
@@ -193179,11 +193214,11 @@
       "origin_name": "基本每股盈餘"
     },
     {
-      "date": "2024-09-30",
+      "date": "2024-06-30",
       "stock_id": "6282",
-      "type": "IncomeLossFromDiscontinuedOperation",
-      "value": 5861000.0,
-      "origin_name": "停業單位損益"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 213316000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-09-30",
@@ -193230,20 +193265,6 @@
     {
       "date": "2024-09-30",
       "stock_id": "6282",
-      "type": "OperatingIncome",
-      "value": -85106000.0,
-      "origin_name": "營業利益（損失）"
-    },
-    {
-      "date": "2024-09-30",
-      "stock_id": "6282",
-      "type": "TotalNonoperatingIncomeAndExpense",
-      "value": -115047000.0,
-      "origin_name": "營業外收入及支出"
-    },
-    {
-      "date": "2024-09-30",
-      "stock_id": "6282",
       "type": "CostOfGoodsSold",
       "value": 6502388000.0,
       "origin_name": "營業成本"
@@ -193265,20 +193286,6 @@
     {
       "date": "2024-09-30",
       "stock_id": "6282",
-      "type": "OperatingExpenses",
-      "value": 2007776000.0,
-      "origin_name": "營業費用"
-    },
-    {
-      "date": "2024-09-30",
-      "stock_id": "6282",
-      "type": "PreTaxIncome",
-      "value": -200153000.0,
-      "origin_name": "稅前淨利（淨損）"
-    },
-    {
-      "date": "2024-09-30",
-      "stock_id": "6282",
       "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
       "value": 4081000.0,
       "origin_name": "綜合損益總額歸屬於非控制權益"
@@ -193286,16 +193293,58 @@
     {
       "date": "2024-09-30",
       "stock_id": "6282",
-      "type": "IncomeFromContinuingOperations",
-      "value": -227687000.0,
-      "origin_name": "繼續營業單位本期淨利（淨損）"
+      "type": "EPS",
+      "value": -0.26,
+      "origin_name": "基本每股盈餘"
     },
     {
       "date": "2024-09-30",
       "stock_id": "6282",
-      "type": "EPS",
-      "value": -0.26,
-      "origin_name": "基本每股盈餘"
+      "type": "IncomeLossFromDiscontinuedOperation",
+      "value": 8741000.0,
+      "origin_name": "停業單位損益"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "6282",
+      "type": "OperatingIncome",
+      "value": -88787000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "6282",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -114246000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "6282",
+      "type": "OperatingExpenses",
+      "value": 2011457000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "6282",
+      "type": "PreTaxIncome",
+      "value": -203033000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -430354000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "6282",
+      "type": "IncomeFromContinuingOperations",
+      "value": -230567000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
       "date": "2024-12-31",
@@ -193417,6 +193466,20 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-12-31",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 431502000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "6282",
+      "type": "EPS",
+      "value": -0.05,
+      "origin_name": "基本每股盈餘"
+    },
+    {
       "date": "2025-03-31",
       "stock_id": "6282",
       "type": "IncomeLossFromDiscontinuedOperation",
@@ -193531,8 +193594,15 @@
     {
       "date": "2025-03-31",
       "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 79153000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "6282",
       "type": "EPS",
-      "value": -0.05,
+      "value": -0.63,
       "origin_name": "基本每股盈餘"
     },
     {
@@ -193650,8 +193720,15 @@
     {
       "date": "2025-06-30",
       "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -1678519000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "6282",
       "type": "EPS",
-      "value": -0.63,
+      "value": 0.3,
       "origin_name": "基本每股盈餘"
     },
     {
@@ -193769,8 +193846,15 @@
     {
       "date": "2025-09-30",
       "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 769037000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "6282",
       "type": "EPS",
-      "value": 0.3,
+      "value": 0.56,
       "origin_name": "基本每股盈餘"
     },
     {
@@ -193779,13 +193863,6 @@
       "type": "IncomeLossFromDiscontinuedOperation",
       "value": 0.0,
       "origin_name": "停業單位損益"
-    },
-    {
-      "date": "2025-12-31",
-      "stock_id": "6282",
-      "type": "EPS",
-      "value": 0.56,
-      "origin_name": "基本每股盈餘"
     },
     {
       "date": "2025-12-31",
@@ -193891,6 +193968,20 @@
       "type": "IncomeFromContinuingOperations",
       "value": 478319000.0,
       "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 921507000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "6282",
+      "type": "EPS",
+      "value": 0.27,
+      "origin_name": "基本每股盈餘"
     },
     {
       "date": "2026-03-31",
@@ -194007,9 +194098,9 @@
     {
       "date": "2026-03-31",
       "stock_id": "6282",
-      "type": "EPS",
-      "value": 0.27,
-      "origin_name": "基本每股盈餘"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 579513000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2026-06-30",
@@ -194129,6 +194220,139 @@
       "type": "IncomeFromContinuingOperations",
       "value": 73978000.0,
       "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 234779000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "EPS",
+      "value": 0.25,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "IncomeLossFromDiscontinuedOperation",
+      "value": 0.0,
+      "origin_name": "停業單位損益"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "OtherComprehensiveIncome",
+      "value": 21474000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "TAX",
+      "value": 84355000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "IncomeAfterTaxes",
+      "value": 206650000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 228124000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 213706000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "NoncontrollingInterests",
+      "value": -7056000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "OperatingIncome",
+      "value": 314920000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -23915000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "CostOfGoodsSold",
+      "value": 8412454000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "Revenue",
+      "value": 10805438000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "GrossProfit",
+      "value": 2392984000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "OperatingExpenses",
+      "value": 2078064000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "PreTaxIncome",
+      "value": 291005000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": -2885000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "IncomeFromContinuingOperations",
+      "value": 206650000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6282",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 231009000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     }
   ],
   "2609": [
@@ -218381,6 +218605,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-03-31",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 124158000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-06-30",
       "stock_id": "8271",
       "type": "OtherComprehensiveIncome",
@@ -218491,6 +218722,13 @@
       "type": "EPS",
       "value": 0.96,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 125817000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2023-09-30",
@@ -218605,6 +218843,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-09-30",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 153587000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-12-31",
       "stock_id": "8271",
       "type": "OtherComprehensiveIncome",
@@ -218715,6 +218960,13 @@
       "type": "EPS",
       "value": 1.36,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 143979000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-03-31",
@@ -218829,6 +219081,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-03-31",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 136790000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-06-30",
       "stock_id": "8271",
       "type": "OtherComprehensiveIncome",
@@ -218939,6 +219198,13 @@
       "type": "EPS",
       "value": 0.69,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 101103000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-09-30",
@@ -219053,6 +219319,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-09-30",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 25447000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-12-31",
       "stock_id": "8271",
       "type": "OtherComprehensiveIncome",
@@ -219163,6 +219436,13 @@
       "type": "EPS",
       "value": 0.28,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 51759000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2025-03-31",
@@ -219277,6 +219557,13 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2025-03-31",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 103264000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2025-06-30",
       "stock_id": "8271",
       "type": "EPS",
@@ -219387,6 +219674,13 @@
       "type": "IncomeFromContinuingOperations",
       "value": 135863000.0,
       "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 60858000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2025-09-30",
@@ -219501,6 +219795,13 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2025-09-30",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 239673000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2025-12-31",
       "stock_id": "8271",
       "type": "EPS",
@@ -219611,6 +219912,13 @@
       "type": "IncomeFromContinuingOperations",
       "value": 424868000.0,
       "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8271",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 431426000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2026-03-31",
@@ -564338,6 +564646,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-03-31",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 348194000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-06-30",
       "stock_id": "5289",
       "type": "OtherComprehensiveIncome",
@@ -564448,6 +564763,13 @@
       "type": "EPS",
       "value": 2.66,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 233074000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2023-09-30",
@@ -564562,6 +564884,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-09-30",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 310830000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-12-31",
       "stock_id": "5289",
       "type": "OtherComprehensiveIncome",
@@ -564672,6 +565001,13 @@
       "type": "EPS",
       "value": 2.96,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 264931000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-03-31",
@@ -564786,6 +565122,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-03-31",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 349705000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-06-30",
       "stock_id": "5289",
       "type": "OtherComprehensiveIncome",
@@ -564896,6 +565239,13 @@
       "type": "EPS",
       "value": 3.26,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 294308000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-09-30",
@@ -565010,6 +565360,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-09-30",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 189265000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-12-31",
       "stock_id": "5289",
       "type": "OtherComprehensiveIncome",
@@ -565122,6 +565479,20 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-12-31",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 272434000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "5289",
+      "type": "EPS",
+      "value": 3.68,
+      "origin_name": "基本每股盈餘"
+    },
+    {
       "date": "2025-03-31",
       "stock_id": "5289",
       "type": "OtherComprehensiveIncome",
@@ -565229,9 +565600,9 @@
     {
       "date": "2025-03-31",
       "stock_id": "5289",
-      "type": "EPS",
-      "value": 3.68,
-      "origin_name": "基本每股盈餘"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 340801000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2025-06-30",
@@ -565346,6 +565717,13 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2025-06-30",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 175058000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2025-09-30",
       "stock_id": "5289",
       "type": "EPS",
@@ -565458,6 +565836,20 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2025-09-30",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 646554000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "5289",
+      "type": "EPS",
+      "value": 9.26,
+      "origin_name": "基本每股盈餘"
+    },
+    {
       "date": "2025-12-31",
       "stock_id": "5289",
       "type": "OtherComprehensiveIncome",
@@ -565565,9 +565957,9 @@
     {
       "date": "2025-12-31",
       "stock_id": "5289",
-      "type": "EPS",
-      "value": 9.26,
-      "origin_name": "基本每股盈餘"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 875750000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2026-03-31",
@@ -565682,6 +566074,20 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2026-03-31",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 5470623000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "5289",
+      "type": "EPS",
+      "value": 108.93,
+      "origin_name": "基本每股盈餘"
+    },
+    {
       "date": "2026-06-30",
       "stock_id": "5289",
       "type": "OtherComprehensiveIncome",
@@ -565789,9 +566195,128 @@
     {
       "date": "2026-06-30",
       "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 10372241000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
       "type": "EPS",
-      "value": 108.93,
+      "value": 93.09,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "OtherComprehensiveIncome",
+      "value": -536000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "TAX",
+      "value": 2390827000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "IncomeAfterTaxes",
+      "value": 9064794000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 9064258000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 9047164000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "NoncontrollingInterests",
+      "value": 17630000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "OperatingIncome",
+      "value": 11354915000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": 100706000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "CostOfGoodsSold",
+      "value": 13080680000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "Revenue",
+      "value": 25887731000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "GrossProfit",
+      "value": 12807051000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "OperatingExpenses",
+      "value": 1452136000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "PreTaxIncome",
+      "value": 11455621000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 17649000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "IncomeFromContinuingOperations",
+      "value": 9064794000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5289",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 9046609000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     }
   ],
   "4976": [
@@ -609884,6 +610409,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-03-31",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -174611000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-06-30",
       "stock_id": "6274",
       "type": "OtherComprehensiveIncome",
@@ -609982,6 +610514,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-06-30",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 33858000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-09-30",
       "stock_id": "6274",
       "type": "OtherComprehensiveIncome",
@@ -610078,6 +610617,13 @@
       "type": "EPS",
       "value": 1.36,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 657968000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2023-12-31",
@@ -610192,6 +610738,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-12-31",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 120788000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-03-31",
       "stock_id": "6274",
       "type": "OtherComprehensiveIncome",
@@ -610288,6 +610841,13 @@
       "type": "EPS",
       "value": 1.66,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 722808000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-06-30",
@@ -610388,6 +610948,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-06-30",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 774764000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-09-30",
       "stock_id": "6274",
       "type": "OtherComprehensiveIncome",
@@ -610484,6 +611051,13 @@
       "type": "EPS",
       "value": 2.77,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 830370000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-12-31",
@@ -610584,6 +611158,20 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-12-31",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 766595000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "6274",
+      "type": "EPS",
+      "value": 2.43,
+      "origin_name": "基本每股盈餘"
+    },
+    {
       "date": "2025-03-31",
       "stock_id": "6274",
       "type": "OtherComprehensiveIncome",
@@ -610677,9 +611265,9 @@
     {
       "date": "2025-03-31",
       "stock_id": "6274",
-      "type": "EPS",
-      "value": 2.43,
-      "origin_name": "基本每股盈餘"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 839375000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2025-06-30",
@@ -610780,6 +611368,13 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2025-06-30",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -612982000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2025-09-30",
       "stock_id": "6274",
       "type": "EPS",
@@ -610878,6 +611473,20 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2025-09-30",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 1479751000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "6274",
+      "type": "EPS",
+      "value": 3.76,
+      "origin_name": "基本每股盈餘"
+    },
+    {
       "date": "2025-12-31",
       "stock_id": "6274",
       "type": "OtherComprehensiveIncome",
@@ -610971,9 +611580,9 @@
     {
       "date": "2025-12-31",
       "stock_id": "6274",
-      "type": "EPS",
-      "value": 3.76,
-      "origin_name": "基本每股盈餘"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 1662218000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2026-03-31",
@@ -611081,6 +611690,13 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2026-03-31",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 1595622000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2026-06-30",
       "stock_id": "6274",
       "type": "EPS",
@@ -611177,6 +611793,118 @@
       "type": "IncomeFromContinuingOperations",
       "value": 2341670000.0,
       "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 2465097000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "EPS",
+      "value": 12.88,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "OtherComprehensiveIncome",
+      "value": 96730000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "TAX",
+      "value": 1737526000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "IncomeAfterTaxes",
+      "value": 3856631000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 3953361000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 3856631000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "OperatingIncome",
+      "value": 5568008000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": 26149000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "CostOfGoodsSold",
+      "value": 11320696000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "Revenue",
+      "value": 17948807000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "GrossProfit",
+      "value": 6628111000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "OperatingExpenses",
+      "value": 1060103000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "PreTaxIncome",
+      "value": 5594157000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "IncomeFromContinuingOperations",
+      "value": 3856631000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "6274",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 3953361000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     }
   ],
   "6698": [
@@ -652952,6 +653680,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-03-31",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -176471000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-06-30",
       "stock_id": "5351",
       "type": "OTHNOE",
@@ -653069,6 +653804,13 @@
       "type": "EPS",
       "value": -0.48,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -101138000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2023-09-30",
@@ -653190,6 +653932,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2023-09-30",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -235791000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2023-12-31",
       "stock_id": "5351",
       "type": "OTHNOE",
@@ -653307,6 +654056,13 @@
       "type": "EPS",
       "value": -0.89,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -295882000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-03-31",
@@ -653428,6 +654184,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-03-31",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -156912000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-06-30",
       "stock_id": "5351",
       "type": "OTHNOE",
@@ -653545,6 +654308,13 @@
       "type": "EPS",
       "value": -0.39,
       "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -165537000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2024-09-30",
@@ -653666,6 +654436,13 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-09-30",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -143027000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2024-12-31",
       "stock_id": "5351",
       "type": "OTHNOE",
@@ -653785,6 +654562,20 @@
       "origin_name": "基本每股盈餘"
     },
     {
+      "date": "2024-12-31",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -147734000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "5351",
+      "type": "EPS",
+      "value": -0.61,
+      "origin_name": "基本每股盈餘"
+    },
+    {
       "date": "2025-03-31",
       "stock_id": "5351",
       "type": "OTHNOE",
@@ -653899,16 +654690,9 @@
     {
       "date": "2025-03-31",
       "stock_id": "5351",
-      "type": "EPS",
-      "value": -0.61,
-      "origin_name": "基本每股盈餘"
-    },
-    {
-      "date": "2025-06-30",
-      "stock_id": "5351",
-      "type": "TAX",
-      "value": 0.0,
-      "origin_name": "所得稅費用（利益）"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -133370000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2025-06-30",
@@ -653930,6 +654714,13 @@
       "type": "OtherComprehensiveIncome",
       "value": -64528000.0,
       "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "5351",
+      "type": "TAX",
+      "value": 0.0,
+      "origin_name": "所得稅費用（利益）"
     },
     {
       "date": "2025-06-30",
@@ -654023,11 +654814,11 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
-      "date": "2025-09-30",
+      "date": "2025-06-30",
       "stock_id": "5351",
-      "type": "TAX",
-      "value": 0.0,
-      "origin_name": "所得稅費用（利益）"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -289183000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2025-09-30",
@@ -654049,6 +654840,13 @@
       "type": "OtherComprehensiveIncome",
       "value": 57605000.0,
       "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "5351",
+      "type": "TAX",
+      "value": 0.0,
+      "origin_name": "所得稅費用（利益）"
     },
     {
       "date": "2025-09-30",
@@ -654142,11 +654940,18 @@
       "origin_name": "繼續營業單位本期淨利（淨損）"
     },
     {
+      "date": "2025-09-30",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -83829000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
       "date": "2025-12-31",
       "stock_id": "5351",
-      "type": "TAX",
-      "value": 6000000.0,
-      "origin_name": "所得稅費用（利益）"
+      "type": "EPS",
+      "value": 0.21,
+      "origin_name": "基本每股盈餘"
     },
     {
       "date": "2025-12-31",
@@ -654161,6 +654966,13 @@
       "type": "OtherComprehensiveIncome",
       "value": 205145000.0,
       "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "5351",
+      "type": "TAX",
+      "value": 6000000.0,
+      "origin_name": "所得稅費用（利益）"
     },
     {
       "date": "2025-12-31",
@@ -654256,8 +655068,15 @@
     {
       "date": "2025-12-31",
       "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 273245000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "5351",
       "type": "EPS",
-      "value": 0.21,
+      "value": 1.88,
       "origin_name": "基本每股盈餘"
     },
     {
@@ -654375,9 +655194,9 @@
     {
       "date": "2026-03-31",
       "stock_id": "5351",
-      "type": "EPS",
-      "value": 1.88,
-      "origin_name": "基本每股盈餘"
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 725739000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     },
     {
       "date": "2026-06-30",
@@ -654497,6 +655316,139 @@
       "type": "IncomeFromContinuingOperations",
       "value": 1559149000.0,
       "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 2479793000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "EPS",
+      "value": 7.59,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "OTHNOE",
+      "value": 16520000.0,
+      "origin_name": "其他收益及費損淨額"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "OtherComprehensiveIncome",
+      "value": 138673000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "TAX",
+      "value": 327563000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "IncomeAfterTaxes",
+      "value": 2474998000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 2613671000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 2492682000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "NoncontrollingInterests",
+      "value": -17684000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "OperatingIncome",
+      "value": 2781543000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": 21018000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "CostOfGoodsSold",
+      "value": 2865871000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "Revenue",
+      "value": 6791899000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "GrossProfit",
+      "value": 3926028000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "OperatingExpenses",
+      "value": 1161005000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "PreTaxIncome",
+      "value": 2802561000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": -17517000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "IncomeFromContinuingOperations",
+      "value": 2474998000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "5351",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 2631188000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
     }
   ],
   "1434": [
@@ -804879,6 +805831,1737 @@
       "stock_id": "2607",
       "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
       "value": 1730727000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    }
+  ],
+  "8096": [
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": -8862000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": -18481000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": -89784000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": -98646000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": -89811000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 27000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": -62262000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -46003000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 3565091000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 3639059000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 73968000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 136230000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": -108265000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 27000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": -89784000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": -0.6,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -98673000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 5731000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 30798000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": -273181000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": -267450000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": -273203000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 22000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": -249891000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": 7508000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 6041287000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 6308017000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 266730000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 516621000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": -242383000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 22000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": -273181000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": -1.83,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -267472000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 15500000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": -17108000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": -84940000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": -69440000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": -84965000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 25000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": -117504000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": 15456000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 6156881000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 6164260000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 7379000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 124883000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": -102048000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 25000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": -84940000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": -0.57,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -69465000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": -10485000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 12706000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": -12097000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": -22582000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": -12101000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 4000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 116532000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -115923000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 6097141000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 6330396000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 233255000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 116723000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 609000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 4000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": -12097000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": -0.08,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -22586000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 28446000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 3743000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 19474000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 47920000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 19474000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 0.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 90468000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -67251000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 7130422000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 7340329000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 209907000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 119439000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 23217000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 0.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 19474000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 0.13,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 47920000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 28071000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": -6450000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 150217000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 178288000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 150459000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": -242000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 215365000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -71598000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 7046204000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 7232039000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 185835000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": -29530000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 143767000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": -242000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 150217000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 1.01,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 178530000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": -9756000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 7724000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 268178000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 258422000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 268179000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": -1000.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 326631000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -50729000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 6706615000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 6845102000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 138487000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": -188144000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 275902000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": -1000.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 268178000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 1.8,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 258423000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 56672000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 3099000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 50102000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 106774000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 50102000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 0.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 137460000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -84259000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 6545770000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 6828930000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 283160000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 145700000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 53201000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 0.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 50102000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 0.34,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 106774000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 1.08,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 19550000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 74775000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 161927000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 181477000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 161927000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 309022000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -72320000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 13814592000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 14526906000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 712314000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 403292000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 236702000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 161927000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 181477000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": -0.51,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": -184175000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": -15223000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": -75597000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": -259772000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": -75597000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 0.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 39253000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -130073000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 6672620000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 6837502000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 164882000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 125629000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": -90820000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 0.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": -75597000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": -259772000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 0.0,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 61633000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 15849000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 150000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 61783000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 150000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 0.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": -10312000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": 26311000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 5391336000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 5500415000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 109079000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 119391000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 15999000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 0.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 150000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 61783000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 0.31,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 45532000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": -1606000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 46098000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 91630000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 46098000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "NoncontrollingInterests",
+      "value": 0.0,
+      "origin_name": "淨利（淨損）歸屬於非控制權益"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 113585000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -69093000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 7559666000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 7830787000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 271121000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 157536000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 44492000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeConsolidatedNetIncomeAttributedNonControllingInterest",
+      "value": 0.0,
+      "origin_name": "綜合損益總額歸屬於非控制權益"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 46098000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 91630000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 1.9,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": 21843000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 47432000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 284184000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 306027000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 284184000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 431588000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -99972000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 9547103000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 10173410000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 626307000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 194719000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 331616000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 284184000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 306027000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 1.4,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": -5428000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": -43698000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 209462000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 204034000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 209462000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 172238000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": -6474000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 16894618000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 17316550000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 421932000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 249694000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 165764000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 209462000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 204034000.0,
+      "origin_name": "綜合損益總額歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "EPS",
+      "value": 5.2,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "OtherComprehensiveIncome",
+      "value": -4084000.0,
+      "origin_name": "其他綜合損益（淨額）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "TAX",
+      "value": 158630000.0,
+      "origin_name": "所得稅費用（利益）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "IncomeAfterTaxes",
+      "value": 776848000.0,
+      "origin_name": "本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "TotalConsolidatedProfitForThePeriod",
+      "value": 772764000.0,
+      "origin_name": "本期綜合損益總額"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "EquityAttributableToOwnersOfParent",
+      "value": 776848000.0,
+      "origin_name": "淨利（淨損）歸屬於母公司業主"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "OperatingIncome",
+      "value": 866767000.0,
+      "origin_name": "營業利益（損失）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "TotalNonoperatingIncomeAndExpense",
+      "value": 68711000.0,
+      "origin_name": "營業外收入及支出"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "CostOfGoodsSold",
+      "value": 25561223000.0,
+      "origin_name": "營業成本"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "Revenue",
+      "value": 26875537000.0,
+      "origin_name": "營業收入"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "GrossProfit",
+      "value": 1314314000.0,
+      "origin_name": "營業毛利（毛損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "OperatingExpenses",
+      "value": 447547000.0,
+      "origin_name": "營業費用"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "PreTaxIncome",
+      "value": 935478000.0,
+      "origin_name": "稅前淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "IncomeFromContinuingOperations",
+      "value": 776848000.0,
+      "origin_name": "繼續營業單位本期淨利（淨損）"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "8096",
+      "type": "ComprehensiveIncomeAttributableToOwnersOfParent",
+      "value": 772764000.0,
       "origin_name": "綜合損益總額歸屬於母公司業主"
     }
   ]
