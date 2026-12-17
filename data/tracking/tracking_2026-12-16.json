@@ -81,19 +81,23 @@
         "訊號A L3": 15
       },
       "entry_rule": "開盤高於 110.73（+3%）不追；低於 96.75 不進場",
-      "result": "holding",
+      "result": "fail",
       "dossier": "三來源 ok",
       "reason": "12-15 三大法人 +495 張（外資 -252、投信 +190）、真連買 3 天、10 日 8 買 2 賣累計 +7,761 張、近 5 日外資 +729 張；訊號A L3；反轉 L0；月線 +2.5%、5 日 +2.9%；11 月營收 YoY +8.7%。弱點：當日外資賣超、買盤明顯降溫、季線壓在上方",
       "intraday_price": 104.5,
       "intraday_time": "12:42",
       "intraday_change_pct": -2.79,
-      "actual_close": 104.0,
-      "close_price": 104.0,
-      "return_pct": -3.26,
+      "actual_close": 103.0,
+      "close_price": 103.0,
+      "return_pct": -4.19,
       "holding_status": "D0；收 104.0（-3.3%）；今日 -1,906 張 L4（佔日均量 35.3%）→ 12-17 開盤出場",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
-      "change_percent": -3.26
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
+      "change_percent": -3.26,
+      "settled_date": "2026-12-17",
+      "settled_price": 103.0,
+      "sync_note": "2026-12-17 盤後回寫",
+      "fail_reason": "鐵律③法人反轉 L4：12-16 賣超 -1,906 張佔 5 日均量 35.3%，12-17 開盤出場已決；依規定以當日收盤價 103.0 入帳"
     }
   ],
   "carry_over": [
