@@ -74,8 +74,8 @@
       "position": "5%",
       "track": "A",
       "score": 85,
-      "result": "holding",
-      "holding_days": 0,
+      "result": "fail",
+      "holding_days": 9,
       "holding_days_label": "D0/10",
       "entry_rule": "開盤高於 22.3（+3%）不追；低於 19.48 不進場；US 費半-6.45% 預期 12-07 補跌，宜等開盤方向",
       "score_breakdown": {
@@ -92,11 +92,15 @@
       "dossier": "窗口內無事件，三來源 ok；mentions 3 筆（影響鏈標→，無利空）",
       "intraday_price": 21.5,
       "intraday_pct": -0.69,
-      "actual_close": 21.45,
+      "actual_close": 21.6,
       "close_price": 21.45,
-      "return_pct": -0.92,
+      "return_pct": -0.23,
       "holding_status": "D0；收 21.45（-0.9%）；今日三大法人 +150 張、真連買 3 天；反轉 L0 → 續抱不加碼",
-      "change_percent": -0.92
+      "change_percent": -0.92,
+      "settled_date": "2026-12-18",
+      "settled_price": 21.6,
+      "fail_reason": "鐵律③法人反轉 L4：12-17 賣超 -261 張佔日均量 9.2%（≥8%）→ 12-18 開盤出場已決；12-18 盤後完整 T86 複掃 -2,054 張佔 60.1%，出場正確；依規定以當日收盤價 21.6 入帳",
+      "sync_note": "2026-12-18 盤後結算，同步寫入來源檔／removed_stocks／predictions"
     }
   ],
   "carry_over": [
