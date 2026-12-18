@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "version": "v8.3.11",
-  "phase": "before_market",
+  "phase": "intraday",
   "settings": {
     "stop_loss_pct": -10,
     "settlement_days": 10
@@ -43,7 +43,10 @@
       "holding_days": 0,
       "holding_days_label": "D0/10",
       "reason": "12-17 外資買超 +2,654 張（三大法人 +2,711），真連買 4 天、近 5 日外資 +4,361、10 日累計 +7,861；L0、動能 +20%；對應光通訊與網通（超強，友訊↑）；Q3 EPS YoY +750%（低基期）；月季線雙上。弱點：投信 0、11 月營收 YoY -6.7%、兩日已漲 8.6%、題材量產在 2027 年、大盤局勢「恐慌」",
-      "entry_rule": "開盤高於 19.52（+3%）不追；低於 17.05 不進場"
+      "entry_rule": "開盤高於 19.52（+3%）不追；低於 17.05 不進場",
+      "intraday_price": 18.35,
+      "intraday_time": "12:35",
+      "intraday_return_pct": -3.17
     },
     {
       "recommend_date": "2026-12-18",
@@ -72,7 +75,10 @@
       "holding_days": 0,
       "holding_days_label": "D0/10",
       "reason": "12-17 外資買超 +1,069 張，真連買 3 天、10 日累計 +1,975、近 5 日外資 +662；L0；對應低軌衛星（超強，正文↑）；11 月營收 YoY +52.7%。弱點：TOP50 排名墊底（第 50）、買超量小、投信 0、動能 -63% 是「買盤降溫」而非加速、Q3 EPS YoY -30.6%、季線下 -7.3%、兩日已漲 10%、成交量薄",
-      "entry_rule": "開盤高於 34.3（+3%）不追；低於 29.97 不進場"
+      "entry_rule": "開盤高於 34.3（+3%）不追；低於 29.97 不進場",
+      "intraday_price": 32.9,
+      "intraday_time": "12:35",
+      "intraday_return_pct": -1.2
     }
   ],
   "carry_over": [
@@ -104,7 +110,10 @@
       "reason": "12-16 +1,147 張、真連買 10 天、反轉 L0、訊號A L3；防禦輪動轉弱，續抱不加碼",
       "note": "⏳沿用進行中追蹤 D7/10，維持原進場價 166.0／停損 149.4 不變，不重複建倉",
       "actual_close": 171.0,
-      "close_price": 171.0
+      "close_price": 171.0,
+      "intraday_price": 172.0,
+      "intraday_time": "12:35",
+      "intraday_return_pct": 3.61
     },
     {
       "stock_code": "9933",
@@ -126,7 +135,10 @@
       "reason": "12-16 +475 張、真連買 10 天、反轉 L0、訊號A L3；核電題材降為持平，續抱不加碼",
       "note": "⏳沿用進行中追蹤 D1/10，維持原進場價 51.7／停損 46.53 不變，不重複建倉",
       "actual_close": 55.4,
-      "close_price": 55.4
+      "close_price": 55.4,
+      "intraday_price": 55.5,
+      "intraday_time": "12:35",
+      "intraday_return_pct": 7.35
     },
     {
       "stock_code": "3045",
@@ -148,7 +160,10 @@
       "reason": "12-16 三大法人 +1,716 張、真連買 3 天、反轉 L0、訊號A L3；防禦輪動轉弱（中↓），續抱不加碼",
       "note": "⏳沿用進行中追蹤 D5/10，維持原進場價 127.5／停損 114.75 不變，不重複建倉",
       "actual_close": 127.0,
-      "close_price": 127.0
+      "close_price": 127.0,
+      "intraday_price": 127.5,
+      "intraday_time": "12:35",
+      "intraday_return_pct": 0.0
     },
     {
       "recommend_date": "2026-12-17",
@@ -183,7 +198,10 @@
       "holding_days": 0,
       "holding_days_label": "D0/10",
       "today_score": 75,
-      "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 264.0／停損 237.6 不變，不重複建倉"
+      "note": "⏳沿用進行中追蹤 D0/10，維持原進場價 264.0／停損 237.6 不變，不重複建倉",
+      "intraday_price": 281.5,
+      "intraday_time": "12:35",
+      "intraday_return_pct": 6.63
     },
     {
       "stock_code": "3023",
@@ -205,7 +223,10 @@
       "reason": "L4 待複核（佔比 7.1%、10 日累計 +2,427 張）；停損 266.85，最高警戒",
       "note": "⏳沿用進行中追蹤 D3/10，維持原進場價 296.5／停損 266.85 不變，不重複建倉",
       "actual_close": 284.5,
-      "close_price": 284.5
+      "close_price": 284.5,
+      "intraday_price": 285.0,
+      "intraday_time": "12:35",
+      "intraday_return_pct": -3.88
     },
     {
       "stock_code": "2501",
@@ -227,7 +248,10 @@
       "reason": "12-16 +73 張（外資 -2,006）、反轉 L0；房市題材偏空，續抱不加碼",
       "note": "🛑 12-17 盤後已決：L4（9.2%）→ 12-18 開盤出場；收盤價入帳",
       "actual_close": 21.4,
-      "close_price": 21.4
+      "close_price": 21.4,
+      "intraday_price": 21.65,
+      "intraday_time": "12:35",
+      "intraday_return_pct": 0.0
     }
   ],
   "opening_exits_today": [
@@ -298,5 +322,37 @@
     "2609 陽明": "動能 +159%",
     "3706 神達": "動能 +329%",
     "2317 鴻海": "真連買2天、動能 +382%"
+  },
+  "track_b_observations": [
+    {
+      "stock_code": "2344",
+      "stock_name": "華邦電",
+      "note": "偵測器強80，但今日-7.1%、動能+247.6%、外資10日-21K，排除"
+    },
+    {
+      "stock_code": "5388",
+      "stock_name": "中磊",
+      "note": "偵測器強75，動能+133%>100%、真連買僅2天，排除"
+    },
+    {
+      "stock_code": "6183",
+      "stock_name": "關貿",
+      "note": "偵測器強65，累計-27張、狀態不明、處置預警，排除"
+    },
+    {
+      "stock_code": "3706",
+      "stock_name": "神達",
+      "note": "中訊號55，真連買8天但動能+328.7%，觀察"
+    },
+    {
+      "stock_code": "3596",
+      "stock_name": "智易",
+      "note": "中訊號50，今日+4.2%、累計+840，觀察"
+    }
+  ],
+  "intraday_review": {
+    "time": "12:35",
+    "summary": "今日無盤中新推薦；3023 信邦L4待複核解除(L0)；2501 國建已決事項開盤出場；持倉6770/2337/2313/3090低於停損(已決)；2313今日L4 15.5%",
+    "pending_review": []
   }
 }
