@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "version": "v8.3.11",
-  "phase": "before_market",
+  "phase": "intraday",
   "settings": {
     "stop_loss_pct": -10,
     "settlement_days": 10
@@ -42,12 +42,18 @@
       "score": 76,
       "recommend_date": "2026-12-08",
       "result": "holding",
-      "holding_days": 8,
-      "holding_days_label": "D8/10",
+      "holding_days": 9,
+      "holding_days_label": "D9/10",
       "reason": "12-18 外資連買、10 日累計 +37K 張（chip）、L0；12-22 為 D10，收盤與推薦價 166.0 比較結算",
       "note": "⏳沿用進行中追蹤 D8/10（settlement_checker 12-21 盤前輸出），維持原進場價 166.0／停損 149.4 不變，不重複建倉",
       "close_price": 172.5,
-      "return_pct": 3.92
+      "return_pct": 3.92,
+      "intraday_price": 173.0,
+      "intraday_time": "2026-12-21 12:32",
+      "intraday_day_change_pct": 0.29,
+      "intraday_return_pct": 4.22,
+      "holding_days_note": "settlement_checker 12-21 盤中輸出（含今日）",
+      "intraday_status": "續抱；無出場訊號，法人真連買 10 天；12-22 為 D10"
     },
     {
       "stock_code": "3045",
@@ -63,12 +69,18 @@
       "score": 83,
       "recommend_date": "2026-12-10",
       "result": "holding",
-      "holding_days": 6,
-      "holding_days_label": "D6/10",
+      "holding_days": 7,
+      "holding_days_label": "D7/10",
       "reason": "12-18 +6,679 張、L0；動能 +101% 不加碼，續抱",
       "note": "⏳沿用進行中追蹤 D6/10（settlement_checker 12-21 盤前輸出），維持原進場價 127.5／停損 114.75 不變，不重複建倉",
       "close_price": 128.5,
-      "return_pct": 0.78
+      "return_pct": 0.78,
+      "intraday_price": 127.5,
+      "intraday_time": "2026-12-21 12:32",
+      "intraday_day_change_pct": -0.78,
+      "intraday_return_pct": 0.0,
+      "holding_days_note": "settlement_checker 12-21 盤中輸出（含今日）",
+      "intraday_status": "續抱不加碼；跌破 MA5/MA10（exit_signal_checker 建議減碼屬技術面提示，非鐵律），法人真連買 5 天、L0"
     },
     {
       "stock_code": "3023",
@@ -84,12 +96,18 @@
       "score": 76,
       "recommend_date": "2026-12-14",
       "result": "holding",
-      "holding_days": 4,
-      "holding_days_label": "D4/10",
+      "holding_days": 5,
+      "holding_days_label": "D5/10",
       "reason": "12-18 +462 張、L0；距停損 6.0%（266.85），續抱盯停損",
       "note": "⏳沿用進行中追蹤 D4/10（settlement_checker 12-21 盤前輸出），維持原進場價 296.5／停損 266.85 不變，不重複建倉",
       "close_price": 284.0,
-      "return_pct": -4.22
+      "return_pct": -4.22,
+      "intraday_price": 285.0,
+      "intraday_time": "2026-12-21 12:27",
+      "intraday_day_change_pct": 0.35,
+      "intraday_return_pct": -3.88,
+      "holding_days_note": "settlement_checker 12-21 盤中輸出（含今日）",
+      "intraday_status": "續抱盯停損 266.85；L0、真連買 2 天"
     },
     {
       "stock_code": "2382",
@@ -105,12 +123,18 @@
       "score": 88,
       "recommend_date": "2026-12-17",
       "result": "holding",
-      "holding_days": 1,
-      "holding_days_label": "D1/10",
+      "holding_days": 2,
+      "holding_days_label": "D2/10",
       "reason": "12-18 +3,693 張、L0；近目標 285.1（距 1.5%），D1 起收盤≥285.1 才結算；外資近 5 日 -20.9K、投信 +27.4K",
       "note": "⏳沿用進行中追蹤 D1/10（settlement_checker 12-21 盤前輸出），維持原進場價 264.0／停損 237.6 不變，不重複建倉",
       "close_price": 281.0,
-      "return_pct": 6.44
+      "return_pct": 6.44,
+      "intraday_price": 287.5,
+      "intraday_time": "2026-12-21 12:32",
+      "intraday_day_change_pct": 2.31,
+      "intraday_return_pct": 8.9,
+      "holding_days_note": "settlement_checker 12-21 盤中輸出（含今日）",
+      "intraday_status": "續抱；盤中 287.5 已高於目標 285.1，收盤仍≥285.1 則盤後結算 success（盤中不結算）"
     },
     {
       "stock_code": "2332",
@@ -126,12 +150,18 @@
       "score": 81,
       "recommend_date": "2026-12-18",
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "reason": "12-18 +355 張、L0；D0 收 18.4（-2.9%），距停損 7.3%",
       "note": "⏳沿用進行中追蹤 D0/10（settlement_checker 12-21 盤前輸出），維持原進場價 18.95／停損 17.05 不變，不重複建倉",
       "close_price": 18.4,
-      "return_pct": -2.9
+      "return_pct": -2.9,
+      "intraday_price": 19.6,
+      "intraday_time": "2026-12-21 12:32",
+      "intraday_day_change_pct": 6.52,
+      "intraday_return_pct": 3.43,
+      "holding_days_note": "settlement_checker 12-21 盤中輸出（含今日）",
+      "intraday_status": "續抱；L0、真連買 5 天"
     },
     {
       "stock_code": "4906",
@@ -147,12 +177,18 @@
       "score": 81,
       "recommend_date": "2026-12-18",
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "reason": "12-18 +1,408 張、L0；D0 收 32.85（-1.4%），成交量薄，距停損 8.8%",
       "note": "⏳沿用進行中追蹤 D0/10（settlement_checker 12-21 盤前輸出），維持原進場價 33.3／停損 29.97 不變，不重複建倉",
       "close_price": 32.85,
-      "return_pct": -1.35
+      "return_pct": -1.35,
+      "intraday_price": 36.1,
+      "intraday_time": "2026-12-21 12:31",
+      "intraday_day_change_pct": 9.89,
+      "intraday_return_pct": 8.41,
+      "holding_days_note": "settlement_checker 12-21 盤中輸出（含今日）",
+      "intraday_status": "續抱；盤中漲停 36.1 已高於目標 35.96，收盤仍≥35.96 則盤後結算 success（盤中不結算）"
     }
   ],
   "opening_exits_today": [
@@ -235,9 +271,68 @@
       "stock_code": "6669",
       "stock_name": "緯穎",
       "note": "訊號B 中期通過基礎篩選，但外資近5日 -8,443、topic 標↓"
+    },
+    {
+      "stock_code": "2356",
+      "stock_name": "英業達",
+      "source": "intraday",
+      "note": "硬性門檻皆過（L0、動能+6.3%、真連買3天、今日+1.7%），但估分 66<75 且催化未對齊（topic 標↓）"
+    },
+    {
+      "stock_code": "5876",
+      "stock_name": "上海商銀",
+      "source": "intraday",
+      "note": "L0、動能-76%，估分 67<75；金控題材僅中度"
+    },
+    {
+      "stock_code": "9921",
+      "stock_name": "巨大",
+      "source": "intraday",
+      "note": "偵測器強訊號75；5日+15.9% 已大漲不評分、10日法人累計僅+191張、外資近5日-4張；今日爆量下跌-3.0%"
+    },
+    {
+      "stock_code": "3062",
+      "stock_name": "建漢",
+      "source": "intraday",
+      "note": "偵測器強訊號60；今日+4.8%≥3% 且5日+13.8% 已大漲，不評分"
     }
   ],
-  "intraday_review": null,
+  "intraday_review": {
+    "time": "2026-12-21 12:32（Yahoo regularMarketPrice）",
+    "taiex": 39579.71,
+    "taiex_chg_pct": 2.97,
+    "exit_signals": "無觸及停損／2日累計-10%／新增 L3-L4",
+    "pending_review": [],
+    "track_b_new": 0,
+    "intraday_above_target": [
+      "2382 廣達 287.5≥285.1",
+      "4906 正文 36.1≥35.96"
+    ],
+    "holdings_stop_check": {
+      "6770": {
+        "price": 48.8
+      },
+      "2337": {
+        "price": 61.8
+      },
+      "2313": {
+        "price": 181.0
+      },
+      "3090": {
+        "price": 119.5
+      },
+      "1301": {
+        "price": 59.1
+      },
+      "4938": {
+        "price": 85.1
+      },
+      "2330": {
+        "price": 2200.0
+      }
+    },
+    "detector": "原腳本僅取得 46/691 檔行情；執行期包裝補價後 670 檔、強訊號 23 檔，全數不過篩選（今日≥3%／5日>10%／動能>100%／外資近5日<0／爆量重挫）"
+  },
   "tomorrow_opening_exits": [],
   "after_market_review": null,
   "yesterday_verification": {
