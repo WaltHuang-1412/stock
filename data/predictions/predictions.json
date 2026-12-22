@@ -7547,10 +7547,10 @@
       }
     ]
   },
-  "settled_accuracy": "53.7%",
-  "settled_count": 802,
-  "holding_count": 171,
-  "total_success": 431,
+  "settled_accuracy": "53.8%",
+  "settled_count": 803,
+  "holding_count": 170,
+  "total_success": 432,
   "total_fail": 371,
   "2026-03-30": {
     "predictions": [
@@ -19647,10 +19647,12 @@
         "settlement_days": 10,
         "position": "5%",
         "score": 76,
-        "result": "holding",
-        "settled_date": null,
-        "settled_price": null,
-        "holding_days": 1
+        "result": "success",
+        "settled_date": "2026-12-22",
+        "settled_price": 172.5,
+        "holding_days": 1,
+        "return_pct": 3.92,
+        "fail_reason": "D10 到期，收盤 172.5 > 推薦價 166.0（到期結算，未達目標 179.28）"
       }
     ],
     "settled_accuracy": null,
