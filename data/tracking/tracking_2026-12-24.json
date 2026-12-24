@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "version": "v8.3.11",
-  "phase": "intraday",
+  "phase": "after_market",
   "settings": {
     "stop_loss_pct": -10,
     "settlement_days": 10
@@ -18,12 +18,14 @@
     "nasdaq_pct": 1.16,
     "foreign_net_bn": 103.9,
     "total_net_bn": -32.04,
-    "bubble_stage": "惡化（維持）"
+    "bubble_stage": "惡化（維持）",
+    "taiex_close": 38040.02,
+    "taiex_close_chg_pct": 2.06,
+    "taiex_close_as_of": "2026-12-24"
   },
   "recommendations": [],
   "carry_over": [
     "2412",
-    "3045",
     "3023"
   ],
   "carry_over_recommendations": [
@@ -44,7 +46,7 @@
       "holding_days": 1,
       "holding_days_label": "D1/10",
       "prev_close": 169.5,
-      "return_pct": -1.74,
+      "return_pct": -1.45,
       "reason": "12-23 +3,581 張（外資 +2,489、投信 +955）、TOP50 第 10、買超佔成交 38.1%；真連買 10 天（10 買 0 賣）、10 日累計約 +33K、L0；動能 -1.5%；訊號A L2；月線上 +1.2%、季線上 +6.0%；12-24 重訊：發每人 3 萬元激勵金、董事會通過人事案（中性）；ADR -1.18%",
       "note": "⏳沿用進行中追蹤 D0/10（settlement_checker 12-24 盤前輸出），維持原進場價 172.5／停損 155.25 不變，不重複建倉",
       "today_score": 100,
@@ -63,8 +65,11 @@
       "intraday_time": "2026-12-24 12:26",
       "intraday_day_change_pct": 0.0,
       "intraday_return_pct": -1.74,
-      "holding_days_note": "settlement_checker 12-24 盤中輸出（含今日）",
-      "intraday_status": "續抱；無觸停損、2 日累計 -1.74%、反轉重掃籌碼健康（12-23 +3,581 張、真連買 10 天）；exit_signal_checker 均線提示非鐵律"
+      "holding_days_note": "settlement_checker 12-24 盤後輸出",
+      "intraday_status": "續抱；無觸停損、2 日累計 -1.74%、反轉重掃籌碼健康（12-23 +3,581 張、真連買 10 天）；exit_signal_checker 均線提示非鐵律",
+      "actual_close": 170.0,
+      "close_price": 170.0,
+      "holding_status": "D1；收 170.0（-1.45%，今日 +0.29%）；今日法人轉賣 -544 張（外資 -22、投信 -764、自營 +241），真連買由 10 天中斷為 0 天，10 日累計仍 +29,827 張；反轉 L2（單日反轉，賣超佔前 5 日均量 4.9%，貼近 L4 門檻 5% 但未達）→ 續抱不加碼，12-25 盤前重掃"
     },
     {
       "stock_code": "3045",
@@ -79,7 +84,7 @@
       "track": "A",
       "recommend_date": "2026-12-10",
       "score": 83,
-      "result": "holding",
+      "result": "fail",
       "holding_days": 10,
       "holding_days_label": "D10/10",
       "prev_close": 125.5,
@@ -91,7 +96,12 @@
       "intraday_day_change_pct": 0.0,
       "intraday_return_pct": -1.57,
       "holding_days_note": "settlement_checker 12-24 盤中輸出（含今日）",
-      "intraday_status": "續抱不加碼；今日 D10 到期，盤後以收盤對 127.5 結算（盤中 125.5 低於推薦價，收盤 ≤127.5 即判失敗）；L0、真連買 8 天"
+      "intraday_status": "續抱不加碼；今日 D10 到期，盤後以收盤對 127.5 結算（盤中 125.5 低於推薦價，收盤 ≤127.5 即判失敗）；L0、真連買 8 天",
+      "actual_close": 125.5,
+      "close_price": 125.5,
+      "settled_date": "2026-12-24",
+      "settled_price": 125.5,
+      "fail_reason": "D10 到期結算：12-24 收盤 125.5 ≤ 推薦價 127.5（-1.57%），依規定判失敗。未觸停損 114.75、未達目標 137.7。到期當日 12-24 法人仍買超 +2,317 張（外資 +5,099、投信 -2,995）、真連買 9 天、L0——法人持續買但股價未跟上"
     },
     {
       "stock_code": "3023",
@@ -110,15 +120,18 @@
       "holding_days": 8,
       "holding_days_label": "D8/10",
       "prev_close": 315.0,
-      "return_pct": 6.24,
+      "return_pct": 4.38,
       "reason": "12-23 +1,019 張（外資 +257、投信 +743）、真連買 5 天、10 日累計 +4,287、L0；距目標 320.2 僅 1.7%；5 日 +14.8%、動能 +132% 不加碼；當日時事資料無提及",
       "note": "⏳沿用進行中追蹤 D7/10（settlement_checker 12-24 盤前輸出），維持原進場價 296.5／停損 266.85 不變，不重複建倉",
       "intraday_price": 314.5,
       "intraday_time": "2026-12-24 12:26",
       "intraday_day_change_pct": -0.16,
       "intraday_return_pct": 6.07,
-      "holding_days_note": "settlement_checker 12-24 盤中輸出（含今日）",
-      "intraday_status": "續抱；12:10 報 319.5（距目標 320.2 僅 0.2%），12:26 回到 314.5；收盤 ≥320.2 才於盤後結算成功；L0、真連買 5 天；自 5 日高點 346.5 回落"
+      "holding_days_note": "settlement_checker 12-24 盤後輸出",
+      "intraday_status": "續抱；12:10 報 319.5（距目標 320.2 僅 0.2%），12:26 回到 314.5；收盤 ≥320.2 才於盤後結算成功；L0、真連買 5 天；自 5 日高點 346.5 回落",
+      "actual_close": 309.5,
+      "close_price": 309.5,
+      "holding_status": "D8；收 309.5（+4.38%，今日 -1.75%）；今日法人小賣 -51 張（外資 +394、投信 -473），真連買中斷為 0 天，10 日累計 +3,099 張；反轉 L2（賣超佔 2.0%）；距目標 320.2 為 3.5% → 續抱，12-28 為 D10 到期日"
     }
   ],
   "opening_exits_today": [
@@ -181,7 +194,23 @@
     }
   ],
   "pending_review": [],
-  "removed_stocks": [],
+  "removed_stocks": [
+    {
+      "stock_code": "3045",
+      "stock_name": "台灣大",
+      "recommend_date": "2026-12-10",
+      "recommend_price": 127.5,
+      "result": "fail",
+      "settled_date": "2026-12-24",
+      "settled_price": 125.5,
+      "actual_close": 125.5,
+      "return_pct": -1.57,
+      "holding_days": 10,
+      "removal_reason": "D10 到期結算：12-24 收盤 125.5 ≤ 推薦價 127.5（-1.57%），依規定判失敗。未觸停損 114.75、未達目標 137.7。到期當日 12-24 法人仍買超 +2,317 張（外資 +5,099、投信 -2,995）、真連買 9 天、L0——法人持續買但股價未跟上",
+      "fail_reason": "D10 到期結算：12-24 收盤 125.5 ≤ 推薦價 127.5（-1.57%），依規定判失敗。未觸停損 114.75、未達目標 137.7。到期當日 12-24 法人仍買超 +2,317 張（外資 +5,099、投信 -2,995）、真連買 9 天、L0——法人持續買但股價未跟上",
+      "settled_by": "settlement_checker D10 到期（收盤 ≤ 推薦價）"
+    }
+  ],
   "observations": [
     {
       "stock_code": "2353",
@@ -273,9 +302,70 @@
       "stock_name": "六方科-KY",
       "source": "intraday",
       "note": "偵測器強訊號 60；L0、真連買 3 天、動能 -78.9%、5 日 -3.9%；10 日累計僅 +23 張、不在 TOP50、無對應催化；時事10/法人5/產業6/技術12/價位6=39，動能 +15、偵測器 +5 → 59 分 <75，不推薦"
+    },
+    {
+      "stock_code": "8112",
+      "stock_name": "至上",
+      "source": "after_market",
+      "note": "12-24 TOP50 第 48、通過硬性門檻，評分 77（時事18/法人11/產業13/技術10/價位10＝62；動能 -13.9% +10、EPS Q3 年增 +680% +5）；今日 +843 張（外資 +886）、10 日 9 買 1 賣累計 +5,709、外資近 5 日 +885、L0；惟 Step 8 未過：真連買僅 1 天（12-23 才賣 -123 張、當日 L2），屬「偏多但不連續→觀察」；對應🔴DRAM 與記憶體但當日影響鏈未點名、僅登錄 tier_from_tracker；12-25 盤前完整流程優先重評"
+    },
+    {
+      "stock_code": "3189",
+      "stock_name": "景碩",
+      "source": "after_market",
+      "note": "評分 74 但 Step 8 未過：真連買 2 天、10 日 5 買 5 賣、近 5 日三大合計 -170 張；美銀 12-24 下修目標價（催化方向↓）；2 日 -9.15%、低於月線 24.8%；觀察"
+    },
+    {
+      "stock_code": "4958",
+      "stock_name": "臻鼎-KY",
+      "source": "after_market",
+      "note": "盤前所訂重評條件兩項皆成立（2 日累計 -5.75%、近 5 日三大合計 +4,712 張），但含今日 T86 後動能由 -151% 翻為 +350.5%（>100% 追高排除），對應催化 ABF／PCB 方向↓不符超強催化覆寫 → 不推薦，續觀察"
     }
   ],
-  "tomorrow_opening_exits": [],
+  "tomorrow_opening_exits": [
+    {
+      "stock_code": "6770",
+      "stock_name": "力積電",
+      "category": "持倉（已決事項）",
+      "reason": "鐵律① 收 46.65<停損 73.26；12-24 L4 賣超 -9,206 張佔 14.6%（外資 -8,633）、10 日累計 -8,390 張"
+    },
+    {
+      "stock_code": "2337",
+      "stock_name": "旺宏",
+      "category": "持倉（已決事項）",
+      "reason": "鐵律① 收 59.4<停損 147.6；12-24 L3 連續賣超（近 2 日 -3,331 張）、10 日累計 -9,940 張"
+    },
+    {
+      "stock_code": "2313",
+      "stock_name": "華通",
+      "category": "持倉（已決事項）",
+      "reason": "鐵律① 收 178.5<停損 235.98；12-24 +1,020 張（外資 -3,335、投信 +5,042）、10 日累計 -47,689 張（狀態不明）"
+    },
+    {
+      "stock_code": "3090",
+      "stock_name": "日電貿",
+      "category": "持倉（已決事項）",
+      "reason": "鐵律① 收 118.0<停損 256.5；12-24 L4 賣超 -254 張佔 14.2%"
+    },
+    {
+      "stock_code": "1301",
+      "stock_name": "台塑",
+      "category": "持倉（已決事項）",
+      "reason": "11-06 出場決議；收 59.0>停損 54.08（未觸發）；12-24 +1,081 張、10 日累計 -24,430 張（狀態不明）"
+    },
+    {
+      "stock_code": "4938",
+      "stock_name": "和碩",
+      "category": "持倉（已決事項）",
+      "reason": "11/12 已決維持；收 83.8>停損 76.5；12-24 L0（+651 張、10 日累計 +5,856 張）"
+    },
+    {
+      "stock_code": "2330",
+      "stock_name": "台積電零股",
+      "category": "持倉（已決事項）",
+      "reason": "L3/L4 已決沿用；12-24 法人回買 +3,801 張（外資 +3,014）、10 日累計 -3,758 張（狀態不明）；yaml 無 stop_loss 欄位"
+    }
+  ],
   "intraday_review": {
     "time": "2026-12-24 12:26（Yahoo regularMarketPrice）",
     "taiex": 38081.97,
@@ -321,5 +411,46 @@
     },
     "detector": "原腳本僅取得 26/391 檔行情（強訊號 2 檔：1402 遠東新、7732 金興精密）；補價重跑 331 檔、訊號 37 檔、強訊號 14 檔；合計 15 檔強訊號：13 檔被硬性門檻排除、3023 信邦為追蹤股、4569 六方科-KY 評 59 分 <75",
     "preflight": "ERROR「L4 未出場 17 檔」為掃描盤前候選池之誤報：追蹤 3 檔（2412／3045／3023）皆不在其中；2330 台積電零股、2337 旺宏、2313 華通為持倉且已列已決出場事項；其餘 14 檔非追蹤亦非持倉"
+  },
+  "tomorrow_recommendations": [],
+  "after_market_review": {
+    "t86_note": "12-24 T86 於 16:3x 已公布並寫入快取（初版，可能於隔日修訂）；12-23 T86 已有修訂（例：2330 台積電 -3,063→-3,040 張）",
+    "taiex": "收 38,040.02（+768.89 點、+2.06%，Yahoo ^TWII；12-23 收 37,271.13）",
+    "settled": [
+      "3045 台灣大 fail -1.57%（D10 到期，收盤 125.5 ≤ 推薦價 127.5）"
+    ],
+    "origin_files_written": [
+      "tracking_2026-12-10.json"
+    ],
+    "new_exit_decision": [],
+    "target_touch_not_settled": [],
+    "d10_upcoming": [
+      "3023 信邦：12-28 D10 到期（目前 D8，收 309.5，推薦價 296.5）"
+    ],
+    "reversal_after": "2412 中華電 L2（-544 張，佔 4.9%，貼近 5% 門檻未達）；3023 信邦 L2（-51 張，佔 2.0%）；皆非 L3／L4，無出場、無待複核",
+    "not_recommended": "今日無達標推薦：12-24 法人 TOP50 買超 50 檔逐檔篩選，5 日>10% 11 檔、動能>100% 16 檔、10 日累計為負／狀態不明 12 檔、反轉 L1 3 檔（8046、3037、2471）、今日到期結算 1 檔（3045）；進入評分 7 檔：8112 至上 77（Step 8 未過）、3189 景碩 74（Step 8 未過）、2376 技嘉 61（篩選②未過）、2609 陽明 56、8926 台汽電 53（篩選②未過）、2887 台新新光金 51、2883 凱基金 46",
+    "flow_defects": "無新增缺陷；既有已知項再現：動能因子單日翻轉（4958 臻鼎-KY -151%→+350.5%）、preflight D10 檢查未偵測到期（3045）"
+  },
+  "yesterday_verification": {
+    "settled": [
+      "3045"
+    ],
+    "results": [
+      {
+        "stock_code": "3045",
+        "stock_name": "台灣大",
+        "result": "fail",
+        "return_pct": -1.57,
+        "close_price": 125.5
+      }
+    ],
+    "accuracy": {
+      "settled_today": 1,
+      "success": 0,
+      "fail": 1,
+      "cumulative_pct": 53.8,
+      "cumulative_success": 433,
+      "cumulative_fail": 372
+    }
   }
 }

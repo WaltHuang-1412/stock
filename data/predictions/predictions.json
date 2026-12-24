@@ -7547,11 +7547,11 @@
       }
     ]
   },
-  "settled_accuracy": "53.9%",
-  "settled_count": 804,
-  "holding_count": 170,
+  "settled_accuracy": "53.8%",
+  "settled_count": 805,
+  "holding_count": 169,
   "total_success": 433,
-  "total_fail": 371,
+  "total_fail": 372,
   "2026-03-30": {
     "predictions": [
       {
@@ -19710,10 +19710,12 @@
         "settlement_days": 10,
         "position": "10%",
         "score": 83,
-        "result": "holding",
-        "settled_date": null,
-        "settled_price": null,
-        "holding_days": 1
+        "result": "fail",
+        "settled_date": "2026-12-24",
+        "settled_price": 125.5,
+        "holding_days": 1,
+        "return_pct": -1.57,
+        "fail_reason": "D10 到期結算：12-24 收盤 125.5 ≤ 推薦價 127.5（-1.57%），依規定判失敗。未觸停損 114.75、未達目標 137.7；持有 10 日收盤區間 125.5～127.5 附近整理。到期當日 12-24 法人仍買超 +2,317 張（外資 +5,099、投信 -2,995）、真連買 9 天、L0——法人持續買但股價未跟上"
       },
       {
         "symbol": "2382",

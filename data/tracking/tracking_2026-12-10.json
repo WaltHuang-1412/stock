@@ -69,8 +69,8 @@
       "position": "10%",
       "track": "A",
       "score": 83,
-      "result": "holding",
-      "holding_days": 0,
+      "result": "fail",
+      "holding_days": 10,
       "holding_days_label": "D0/10",
       "entry_rule": "開盤高於 131.3（+3%）不追；低於 114.75 不進場",
       "score_breakdown": {
@@ -85,11 +85,15 @@
       "reason": "12-09 三大法人 +1,266 張（外資 +1,546）、真連買 8 天、10 日累計 +35K 張、近 5 日外資 +17K 張；反轉 L0；訊號A L2；月季線上（月線 +1.8%）；電信類歷史勝率 71%。營收快取仍為 10 月，本因子未採計。弱點：防禦股，大盤若強彈相對落後；近 5 日已漲 4.1%",
       "dossier": "三來源 ok；無法說會／除權息／重訊；mentions 8 筆",
       "intraday_price": 127.5,
-      "actual_close": 126.5,
+      "actual_close": 125.5,
       "close_price": 126.5,
-      "return_pct": -0.78,
+      "return_pct": -1.57,
       "holding_status": "D0；收 126.5（-0.8%）；今日 +602 張（外資 +423）、真連買 9 天；L1（買超減速） → 續抱不加碼",
-      "change_percent": -0.78
+      "change_percent": -0.78,
+      "settled_date": "2026-12-24",
+      "settled_price": 125.5,
+      "fail_reason": "D10 到期結算：12-24 收盤 125.5 ≤ 推薦價 127.5（-1.57%），依規定判失敗。未觸停損 114.75、未達目標 137.7。到期當日 12-24 法人仍買超 +2,317 張（外資 +5,099、投信 -2,995）、真連買 9 天、L0——法人持續買但股價未跟上",
+      "sync_note": "2026-12-24 盤後結算，同步寫入來源檔／removed_stocks／predictions"
     },
     {
       "stock_code": "2382",
