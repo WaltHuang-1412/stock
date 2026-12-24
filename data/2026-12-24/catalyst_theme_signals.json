@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-24",
+  "lookback_dates": [
+    "2026-12-24",
+    "2026-12-23",
+    "2026-12-22",
+    "2026-12-21",
+    "2026-12-18",
+    "2026-12-17",
+    "2026-12-16"
+  ],
+  "leader_trends": {
+    "Micron": {
+      "cumulative": 4.96,
+      "consecutive_up": 0,
+      "latest_change": -0.37,
+      "signal_level": "none",
+      "days_tracked": 7
+    },
+    "NVIDIA": {
+      "cumulative": 14.03,
+      "consecutive_up": 1,
+      "latest_change": 4.37,
+      "signal_level": "strong",
+      "days_tracked": 7
+    },
+    "Apple": {
+      "cumulative": 2.93,
+      "consecutive_up": 1,
+      "latest_change": 0.24,
+      "signal_level": "nascent",
+      "days_tracked": 7
+    },
+    "AMD": {
+      "cumulative": 19.01,
+      "consecutive_up": 1,
+      "latest_change": 2.55,
+      "signal_level": "strong",
+      "days_tracked": 7
+    },
+    "Tesla": {
+      "cumulative": 8.44,
+      "consecutive_up": 2,
+      "latest_change": 0.43,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    },
+    "Super Micro": {
+      "cumulative": 26.82,
+      "consecutive_up": 1,
+      "latest_change": 5.51,
+      "signal_level": "strong",
+      "days_tracked": 7
+    },
+    "Broadcom": {
+      "cumulative": 14.29,
+      "consecutive_up": 1,
+      "latest_change": 2.78,
+      "signal_level": "strong",
+      "days_tracked": 7
+    },
+    "Lam Research": {
+      "cumulative": 4.66,
+      "consecutive_up": 1,
+      "latest_change": 0.67,
+      "signal_level": "nascent",
+      "days_tracked": 7
+    },
+    "Applied Materials": {
+      "cumulative": 2.2,
+      "consecutive_up": 1,
+      "latest_change": 0.68,
+      "signal_level": "nascent",
+      "days_tracked": 7
+    },
+    "Western Digital": {
+      "cumulative": 15.14,
+      "consecutive_up": 1,
+      "latest_change": 3.14,
+      "signal_level": "strong",
+      "days_tracked": 7
+    },
+    "Dell": {
+      "cumulative": 19.66,
+      "consecutive_up": 1,
+      "latest_change": 3.47,
+      "signal_level": "strong",
+      "days_tracked": 7
+    },
+    "ASML": {
+      "cumulative": 7.46,
+      "consecutive_up": 1,
+      "latest_change": 1.11,
+      "signal_level": "moderate",
+      "days_tracked": 7
+    }
+  },
+  "preposition_candidates": [
+    {
+      "code": "3231",
+      "name": "緯創",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": 4437,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": -136.95652173913044,
+        "consecutive_buy": 0,
+        "cumulative_foreign": 9605,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": 3593,
+        "buy_days": 7,
+        "sell_days": 3,
+        "momentum_pct": 358.7869362363919,
+        "consecutive_buy": 1,
+        "cumulative_foreign": 4037,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "動能+359%>100%排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "2449",
+      "name": "京元電",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": 1185,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": 362.99862448418156,
+        "consecutive_buy": 0,
+        "cumulative_foreign": 19716,
+        "reversal_level": "Level 2",
+        "exclusion_reason": "動能+363%>100%排除",
+        "passed": false
+      }
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": 1400,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": -140.60246075519728,
+        "consecutive_buy": 1,
+        "cumulative_foreign": 15024,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": 510,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": 51.23152709359605,
+        "consecutive_buy": 1,
+        "cumulative_foreign": 1153,
+        "reversal_level": "Level 0",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "3324",
+      "name": "雙鴻",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": null,
+        "buy_days": null,
+        "sell_days": null,
+        "momentum_pct": null,
+        "consecutive_buy": null,
+        "cumulative_foreign": null,
+        "reversal_level": "unknown",
+        "exclusion_reason": "數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "6230",
+      "name": "超眾",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": -17,
+        "buy_days": 4,
+        "sell_days": 5,
+        "momentum_pct": 93.75,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -18,
+        "reversal_level": "unknown",
+        "exclusion_reason": "累計-17為負｜數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "3234",
+      "name": "光環",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": null,
+        "buy_days": null,
+        "sell_days": null,
+        "momentum_pct": null,
+        "consecutive_buy": null,
+        "cumulative_foreign": null,
+        "reversal_level": "unknown",
+        "exclusion_reason": "數據不足無法評分",
+        "passed": false
+      }
+    },
+    {
+      "code": "4977",
+      "name": "眾達-KY",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": 1262,
+        "buy_days": 8,
+        "sell_days": 2,
+        "momentum_pct": 12.457912457912455,
+        "consecutive_buy": 0,
+        "cumulative_foreign": 1254,
+        "reversal_level": "Level 2",
+        "exclusion_reason": "通過基礎篩選",
+        "passed": true
+      }
+    },
+    {
+      "code": "2392",
+      "name": "正崴",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {
+        "cumulative_total": -885,
+        "buy_days": 5,
+        "sell_days": 5,
+        "momentum_pct": 87.9746835443038,
+        "consecutive_buy": 0,
+        "cumulative_foreign": -911,
+        "reversal_level": "Level 4",
+        "exclusion_reason": "反轉Level 4排除｜累計-885為負",
+        "passed": false
+      }
+    },
+    {
+      "code": "6239",
+      "name": "力成",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {}
+    },
+    {
+      "code": "2421",
+      "name": "建準",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {}
+    },
+    {
+      "code": "2354",
+      "name": "鴻準",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {}
+    },
+    {
+      "code": "5264",
+      "name": "鎧勝-KY",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {}
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "signal_level": "strong",
+      "leader_cumulative": 14.03,
+      "leader_consecutive_up": 1,
+      "maturity": "early",
+      "tw_5d_change": null,
+      "in_top50": false,
+      "score": 90,
+      "chip_data": {}
+    }
+  ],
+  "already_in_top50": [
+    {
+      "code": "3037",
+      "name": "欣興",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 14.03,
+      "tw_5d_change": -10.887772194304858
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 14.03,
+      "tw_5d_change": -12.68472906403941
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 14.03,
+      "tw_5d_change": -10.10719754977029
+    },
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 14.03,
+      "tw_5d_change": 1.4134329917404387
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 14.03,
+      "tw_5d_change": -6.377551020408164
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 14.03,
+      "tw_5d_change": -9.126984126984127
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 14.29,
+      "tw_5d_change": -8.43585237258348
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "tw_industry": "網通",
+      "us_leader": "Broadcom",
+      "leader_cumulative": 14.29,
+      "tw_5d_change": -0.10570663396833932
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 14.03,
+      "tw_5d_change": 2.6578073089700998
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "tw_industry": "AI伺服器",
+      "us_leader": "NVIDIA",
+      "leader_cumulative": 14.03,
+      "tw_5d_change": 4.537521815008725
+    }
+  ],
+  "already_moved_count": 35
+}
