@@ -52,14 +52,19 @@ def _check_twse_holiday_schedule(date_str):
     year = date_str[:4]
     if year not in _holiday_cache:
         url = (f"https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule"
-               f"?response=json&queryYear={year}")
+               f"?response=json&date={year}0101")  # 2026-12-25 修：queryYear 參數被 TWSE 忽略（年底起一律回次年行事曆）
         try:
             resp = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'},
                                 timeout=10, verify=False)
             if resp.status_code == 200:
                 raw = resp.content.decode('big5', errors='replace')
                 data = json.loads(raw)
-                _holiday_cache[year] = {row[0] for row in data.get('data', [])}
+                rows = {row[0] for row in data.get('data', [])}
+                # 回傳年度必須與查詢年度一致，否則視為查詢失敗（不得拿別年行事曆判定開市）
+                if not rows or not any(d.startswith(year) for d in rows):
+                    print(f"[WARN] TWSE 假日 API 回傳年度不符（查 {year}，得 {data.get('queryYear')}）", file=sys.stderr)
+                    return None
+                _holiday_cache[year] = rows
             else:
                 return None
         except Exception as e:
