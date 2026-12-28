@@ -1,153 +1,158 @@
 {
-  "date": "2026-12-24",
-  "data_range": "20260506~20261223",
-  "total_cycles": 1253,
-  "overall_success_rate": 39.5,
+  "date": "2026-12-28",
+  "data_range": "20260506~20261224",
+  "total_cycles": 1271,
+  "overall_success_rate": 41.3,
   "dimension_stats": {
     "buy_days": {
       "2天": {
-        "accuracy": 34.2,
-        "avg_return": -3.55,
-        "sample": 524
-      },
-      "3天": {
-        "accuracy": 41.3,
-        "avg_return": -1.61,
-        "sample": 269
+        "accuracy": 37.3,
+        "avg_return": -3.23,
+        "sample": 544
       },
       "4天": {
         "accuracy": 47.7,
-        "avg_return": -1.25,
+        "avg_return": -1.1,
         "sample": 153
       },
+      "3天": {
+        "accuracy": 42.2,
+        "avg_return": -1.48,
+        "sample": 268
+      },
       "5天": {
-        "accuracy": 38.4,
-        "avg_return": -2.63,
-        "sample": 99
+        "accuracy": 38.8,
+        "avg_return": -2.42,
+        "sample": 98
       },
       "6天+": {
-        "accuracy": 45.2,
-        "avg_return": -0.51,
+        "accuracy": 47.1,
+        "avg_return": -0.35,
         "sample": 208
       }
     },
     "volume": {
       "10K-30K": {
-        "accuracy": 40.5,
-        "avg_return": -1.28,
+        "accuracy": 41.6,
+        "avg_return": -1.27,
         "sample": 358
       },
       "30K+": {
-        "accuracy": 44.1,
-        "avg_return": -1.63,
-        "sample": 261
+        "accuracy": 45.6,
+        "avg_return": -1.29,
+        "sample": 272
       },
       "5K-10K": {
-        "accuracy": 40.2,
-        "avg_return": -2.35,
-        "sample": 244
+        "accuracy": 41.2,
+        "avg_return": -2.2,
+        "sample": 243
       },
       "<5K": {
-        "accuracy": 35.1,
-        "avg_return": -3.58,
-        "sample": 390
+        "accuracy": 38.2,
+        "avg_return": -3.25,
+        "sample": 398
       }
     },
     "stealth": {
-      "偷偷買": {
-        "accuracy": 32.9,
-        "avg_return": -2.89,
-        "sample": 316
-      },
       "越買越跌": {
-        "accuracy": 31.7,
-        "avg_return": -3.66,
-        "sample": 126
+        "accuracy": 32.6,
+        "avg_return": -3.46,
+        "sample": 129
       },
-      "邊買邊漲": {
-        "accuracy": 42.3,
-        "avg_return": -1.94,
-        "sample": 496
+      "偷偷買": {
+        "accuracy": 34.5,
+        "avg_return": -2.86,
+        "sample": 330
       },
       "追漲": {
-        "accuracy": 44.8,
-        "avg_return": -1.62,
-        "sample": 315
+        "accuracy": 47.5,
+        "avg_return": -1.13,
+        "sample": 316
+      },
+      "邊買邊漲": {
+        "accuracy": 44.2,
+        "avg_return": -1.78,
+        "sample": 496
       }
     },
     "leader": {
       "外資主導": {
-        "accuracy": 40.8,
-        "avg_return": -1.96,
-        "sample": 1018
+        "accuracy": 42.2,
+        "avg_return": -1.78,
+        "sample": 1034
       },
       "投信主導": {
-        "accuracy": 31.8,
-        "avg_return": -4.22,
-        "sample": 132
+        "accuracy": 36.1,
+        "avg_return": -3.82,
+        "sample": 133
       },
       "混合": {
-        "accuracy": 36.9,
-        "avg_return": -2.92,
-        "sample": 103
+        "accuracy": 39.4,
+        "avg_return": -2.73,
+        "sample": 104
       }
     },
     "sell_speed": {
       "快速出貨": {
-        "accuracy": 33.7,
-        "avg_return": -3.57,
-        "sample": 893
+        "accuracy": 35.1,
+        "avg_return": -3.33,
+        "sample": 912
       },
       "緩慢出貨": {
-        "accuracy": 54.0,
-        "avg_return": 0.99,
-        "sample": 339
+        "accuracy": 55.1,
+        "avg_return": 1.08,
+        "sample": 334
       },
       "沒出貨": {
-        "accuracy": 52.4,
-        "avg_return": 0.22,
-        "sample": 21
+        "accuracy": 84.0,
+        "avg_return": 1.89,
+        "sample": 25
       }
     },
     "industry": {
+      "光通訊（tier_from_tracker；本業面板顯示 tier_0）": {
+        "accuracy": 61.5,
+        "avg_return": 3.68,
+        "sample": 13
+      },
       "面板顯示 tier_0（LCD面板）／另登錄光通訊 tier_from_tracker（CPO）": {
         "accuracy": 20.0,
-        "avg_return": -8.03,
+        "avg_return": -8.15,
         "sample": 15
       },
       "記憶體 tier_0 DRAM/Flash（industry_chains）": {
         "accuracy": 28.6,
-        "avg_return": -5.14,
+        "avg_return": -5.41,
         "sample": 14
       },
       "半導體（industry_chains tier_0 晶圓代工）": {
         "accuracy": 45.5,
-        "avg_return": -1.84,
+        "avg_return": -1.82,
         "sample": 11
+      },
+      "記憶體／DRAM 代工（industry_chains 記憶體 tier_from_tracker「DRAM 與記憶體」→ 產業邏輯以 13-16 分計）": {
+        "accuracy": 23.1,
+        "avg_return": -6.87,
+        "sample": 13
       },
       "鋼鐵原物料": {
         "accuracy": 27.3,
         "avg_return": -1.59,
         "sample": 11
       },
-      "記憶體／DRAM 代工（industry_chains 記憶體 tier_from_tracker「DRAM 與記憶體」→ 產業邏輯以 13-16 分計）": {
-        "accuracy": 23.1,
-        "avg_return": -6.77,
-        "sample": 13
-      },
       "金融（金控）": {
-        "accuracy": 37.9,
-        "avg_return": -1.63,
-        "sample": 66
+        "accuracy": 43.3,
+        "avg_return": -1.44,
+        "sample": 67
       },
       "AI伺服器/tier_from_tracker": {
         "accuracy": 62.5,
-        "avg_return": -2.05,
+        "avg_return": -2.02,
         "sample": 8
       },
       "AI伺服器（龍頭）": {
-        "accuracy": 32.1,
-        "avg_return": -3.01,
+        "accuracy": 35.7,
+        "avg_return": -2.9,
         "sample": 28
       },
       "塑化 tier_0（industry_chains；另登錄 中東地緣政治 tier_from_tracker）": {
@@ -160,30 +165,30 @@
         "avg_return": 2.87,
         "sample": 9
       },
+      "金融（金控；industry_chains 僅登錄 tier_from_tracker 待審區，產業邏輯一律 13-16）": {
+        "accuracy": 61.5,
+        "avg_return": -0.33,
+        "sample": 13
+      },
       "金融": {
-        "accuracy": 35.7,
-        "avg_return": -1.62,
-        "sample": 42
+        "accuracy": 37.2,
+        "avg_return": -1.49,
+        "sample": 43
       },
       "AI伺服器 ODM（industry_chains AI／tier_1）": {
         "accuracy": 50.0,
-        "avg_return": -1.89,
+        "avg_return": -1.7,
         "sample": 12
-      },
-      "金融（金控；industry_chains 僅登錄 tier_from_tracker 待審區，產業邏輯一律 13-16）": {
-        "accuracy": 61.5,
-        "avg_return": -0.31,
-        "sample": 13
-      },
-      "金融／金控（industry_chains 金融 tier_0 金控）": {
-        "accuracy": 50.0,
-        "avg_return": -0.91,
-        "sample": 18
       },
       "金融（industry_chains 僅登錄 tier_from_tracker → 產業邏輯以 13-16 分計）": {
         "accuracy": 38.5,
-        "avg_return": -2.75,
+        "avg_return": -2.79,
         "sample": 13
+      },
+      "金融／金控（industry_chains 金融 tier_0 金控）": {
+        "accuracy": 57.9,
+        "avg_return": -0.65,
+        "sample": 19
       },
       "記憶體 DRAM（industry_chains 記憶體 tier_0 DRAM）": {
         "accuracy": 25.0,
@@ -192,7 +197,7 @@
       },
       "金融（industry_chains 金融 tier_0 金控）": {
         "accuracy": 41.7,
-        "avg_return": -1.31,
+        "avg_return": -1.33,
         "sample": 12
       },
       "營建水泥（industry_chains tier_1 水泥）": {
@@ -202,12 +207,12 @@
       },
       "航空": {
         "accuracy": 33.3,
-        "avg_return": -1.07,
+        "avg_return": -1.11,
         "sample": 12
       },
       "記憶體-NOR Flash": {
         "accuracy": 18.2,
-        "avg_return": -4.82,
+        "avg_return": -4.85,
         "sample": 11
       },
       "航空/tier_0": {
@@ -215,14 +220,14 @@
         "avg_return": 1.18,
         "sample": 10
       },
-      "塑化 tier_0 塑化龍頭（industry_chains；另登錄 中東地緣政治 tier_from_tracker）": {
-        "accuracy": 45.5,
-        "avg_return": -0.69,
-        "sample": 11
-      },
       "金融（金控；tier 未驗證）": {
         "accuracy": 27.3,
-        "avg_return": -2.98,
+        "avg_return": -3.08,
+        "sample": 11
+      },
+      "塑化 tier_0 塑化龍頭（industry_chains；另登錄 中東地緣政治 tier_from_tracker）": {
+        "accuracy": 45.5,
+        "avg_return": -1.1,
         "sample": 11
       },
       "電線電纜／鋼鐵（tier_from_tracker）": {
@@ -232,18 +237,18 @@
       },
       "半導體 tier_0 晶圓代工龍頭（industry_chains）": {
         "accuracy": 44.4,
-        "avg_return": -0.39,
+        "avg_return": -0.1,
         "sample": 9
-      },
-      "石化塑膠（industry_chains: 中東地緣政治/tier_from_tracker，產業邏輯以 14 分計）": {
-        "accuracy": 50.0,
-        "avg_return": -1.26,
-        "sample": 12
       },
       "航運": {
         "accuracy": 61.9,
-        "avg_return": 3.99,
+        "avg_return": 3.95,
         "sample": 42
+      },
+      "石化塑膠（industry_chains: 中東地緣政治/tier_from_tracker，產業邏輯以 14 分計）": {
+        "accuracy": 58.3,
+        "avg_return": -1.23,
+        "sample": 12
       },
       "金融（聯準會利率政策 tier_from_tracker）": {
         "accuracy": 23.1,
@@ -251,14 +256,14 @@
         "sample": 13
       },
       "未知": {
-        "accuracy": 31.8,
-        "avg_return": -3.08,
-        "sample": 211
+        "accuracy": 34.0,
+        "avg_return": -3.01,
+        "sample": 212
       },
       "IC設計/ASIC測試": {
-        "accuracy": 25.0,
-        "avg_return": -11.41,
-        "sample": 8
+        "accuracy": 28.6,
+        "avg_return": -10.58,
+        "sample": 7
       },
       "金融（銀行；tier 未驗證，依 topic_tracker『AI以外資金輪動』『Fed 利率』金融鏈）": {
         "accuracy": 50.0,
@@ -267,18 +272,18 @@
       },
       "塑化（industry_chains 塑化／tier_from_tracker）": {
         "accuracy": 30.8,
-        "avg_return": -4.52,
+        "avg_return": -4.68,
         "sample": 13
       },
       "電信（industry_chains 電信 tier_0 電信龍頭）": {
         "accuracy": 71.4,
-        "avg_return": 1.97,
+        "avg_return": 2.01,
         "sample": 7
       },
       "AI伺服器（ODM二線）": {
-        "accuracy": 37.5,
-        "avg_return": -3.89,
-        "sample": 16
+        "accuracy": 41.2,
+        "avg_return": -3.6,
+        "sample": 17
       },
       "光通訊": {
         "accuracy": 45.5,
@@ -287,63 +292,63 @@
       },
       "金融/tier_0 金控龍頭": {
         "accuracy": 63.2,
-        "avg_return": 0.21,
+        "avg_return": 0.14,
         "sample": 19
       },
       "被動元件 tier_0 MLCC 龍頭（industry_chains）": {
         "accuracy": 30.0,
-        "avg_return": -3.32,
+        "avg_return": -3.08,
         "sample": 10
       },
       "蘋果漲價／企業財報重點 tier_from_tracker": {
         "accuracy": 50.0,
-        "avg_return": -0.72,
+        "avg_return": -0.71,
         "sample": 20
       },
       "台股信用槓桿過熱/tier_from_tracker（待審區，產業邏輯一律以 13-16 分計）": {
-        "accuracy": 35.3,
-        "avg_return": -2.52,
+        "accuracy": 29.4,
+        "avg_return": -2.49,
         "sample": 17
       },
       "半導體 tier_1 封測（industry_chains；另登錄 AI伺服器與半導體／DRAM與記憶體 tier_from_tracker）": {
         "accuracy": 20.0,
-        "avg_return": -13.94,
+        "avg_return": -13.79,
         "sample": 5
       },
       "紡織": {
         "accuracy": 30.8,
-        "avg_return": -1.69,
+        "avg_return": -1.77,
         "sample": 13
       },
       "塑化": {
         "accuracy": 38.5,
-        "avg_return": -2.83,
+        "avg_return": -2.72,
         "sample": 13
       },
       "鋼鐵-不鏽鋼/鋁（industry_chains: 鋼鐵市場需求觸底反轉 tier_from_tracker）": {
         "accuracy": 72.2,
-        "avg_return": 0.73,
+        "avg_return": 0.72,
         "sample": 18
       },
       "光通訊/PCB": {
         "accuracy": 25.0,
-        "avg_return": -7.95,
+        "avg_return": -7.83,
         "sample": 12
       },
       "未分類（食品內需）": {
         "accuracy": 18.2,
-        "avg_return": -2.12,
-        "sample": 11
-      },
-      "先進封測（industry_chains AI／tier_0）": {
-        "accuracy": 36.4,
-        "avg_return": -3.91,
+        "avg_return": -2.17,
         "sample": 11
       },
       "電信（industry_chains 電信；AI以外資金輪動：防禦 中度催化）": {
         "accuracy": 44.4,
-        "avg_return": 0.69,
+        "avg_return": 0.72,
         "sample": 9
+      },
+      "先進封測（industry_chains AI／tier_0）": {
+        "accuracy": 40.0,
+        "avg_return": -2.52,
+        "sample": 10
       },
       "營建/水泥 tier_1（水泥）": {
         "accuracy": 75.0,
@@ -352,23 +357,23 @@
       },
       "光通訊與網通": {
         "accuracy": 50.0,
-        "avg_return": -1.5,
+        "avg_return": -1.22,
         "sample": 12
       },
       "ABF載板（industry_chains AI／tier_0）": {
-        "accuracy": 55.6,
-        "avg_return": 3.66,
-        "sample": 9
+        "accuracy": 60.0,
+        "avg_return": 4.04,
+        "sample": 10
       },
       "AI（tier_3 電源供應器）": {
-        "accuracy": 50.0,
-        "avg_return": 5.01,
+        "accuracy": 66.7,
+        "avg_return": 6.15,
         "sample": 12
       },
       "AI伺服器（tier_from_tracker 待審區；另登錄 電動車 tier_1、綠能儲能 tier_1）": {
-        "accuracy": 42.9,
-        "avg_return": -2.28,
-        "sample": 14
+        "accuracy": 46.2,
+        "avg_return": -1.91,
+        "sample": 13
       },
       "太陽能／能源（tier_from_tracker 待審區）": {
         "accuracy": 30.0,
@@ -376,118 +381,125 @@
         "sample": 10
       },
       "被動元件族群": {
-        "accuracy": 16.7,
-        "avg_return": -12.75,
-        "sample": 12
-      },
-      "金融（銀行，tier_from_tracker 待審區）": {
-        "accuracy": 33.3,
-        "avg_return": -0.82,
-        "sample": 9
+        "accuracy": 18.2,
+        "avg_return": -11.22,
+        "sample": 11
       },
       "被動元件（tier_from_tracker 待審區）": {
         "accuracy": 63.6,
-        "avg_return": -0.2,
+        "avg_return": -0.73,
         "sample": 11
+      },
+      "金融（銀行，tier_from_tracker 待審區）": {
+        "accuracy": 33.3,
+        "avg_return": -1.0,
+        "sample": 9
       },
       "記憶體/tier_from_tracker（待審區）": {
         "accuracy": 36.4,
-        "avg_return": -0.68,
+        "avg_return": -0.73,
         "sample": 11
       },
       "塑化/tier_2 化學纖維": {
         "accuracy": 40.0,
-        "avg_return": -4.13,
+        "avg_return": -4.42,
         "sample": 20
       },
       "電腦週邊": {
         "accuracy": 57.9,
-        "avg_return": -1.26,
+        "avg_return": -1.28,
         "sample": 19
       },
       "未分類(輪胎)": {
-        "accuracy": 27.3,
-        "avg_return": -1.81,
+        "accuracy": 36.4,
+        "avg_return": -1.13,
         "sample": 11
       },
       "蘋果供應鏈": {
         "accuracy": 58.3,
-        "avg_return": -2.46,
+        "avg_return": -2.43,
         "sample": 12
       },
       "營建（industry_chains 僅登錄於 台股市場動態/tier_from_tracker，待審區，產業邏輯以 13 分計）": {
         "accuracy": 57.1,
-        "avg_return": -1.17,
+        "avg_return": -0.98,
         "sample": 14
       },
       "記憶體／半導體封測（AI tier_2、記憶體 tier_2、半導體 tier_1）": {
-        "accuracy": 20.0,
-        "avg_return": -9.47,
-        "sample": 10
+        "accuracy": 27.3,
+        "avg_return": -8.32,
+        "sample": 11
       },
       "重電/電網（industry_chains: 電動車 tier_1 充電系統）": {
         "accuracy": 46.7,
-        "avg_return": -2.09,
+        "avg_return": -2.03,
         "sample": 15
       },
       "光通訊-PD/LED 封裝（industry_chains: 光通訊 tier_from_tracker）": {
         "accuracy": 21.4,
-        "avg_return": -7.42,
+        "avg_return": -7.92,
         "sample": 14
       },
       "重電/AI電力基建（industry_chains: AI資料中心電力瓶頸/tier_from_tracker，產業邏輯以二線 14 分計）": {
         "accuracy": 33.3,
-        "avg_return": -2.67,
+        "avg_return": -2.58,
         "sample": 15
       },
       "中東地緣政治/石化（industry_chains tier_from_tracker 待審區，產業邏輯以 13 計）": {
-        "accuracy": 30.8,
-        "avg_return": -2.29,
-        "sample": 13
+        "accuracy": 35.7,
+        "avg_return": -2.0,
+        "sample": 14
       },
       "被動元件（industry_chains tier_from_tracker 待審區，產業以 14 計）": {
-        "accuracy": 26.3,
-        "avg_return": -5.8,
-        "sample": 19
+        "accuracy": 27.8,
+        "avg_return": -4.42,
+        "sample": 18
       },
       "AI（ABF載板 tier_0）": {
-        "accuracy": 28.6,
-        "avg_return": -9.12,
-        "sample": 14
+        "accuracy": 33.3,
+        "avg_return": -8.43,
+        "sample": 15
       },
       "AI伺服器電源": {
         "accuracy": 50.0,
-        "avg_return": 0.46,
+        "avg_return": 0.99,
         "sample": 8
       },
       "AI tier_3 電源供應器／電動車 tier_0／綠能儲能 tier_1（industry_chains）": {
         "accuracy": 37.5,
-        "avg_return": -3.27,
+        "avg_return": -2.73,
         "sample": 8
       },
       "半導體通路（AI伺服器/被動元件鏈，tier_from_tracker 待審）": {
-        "accuracy": 56.2,
-        "avg_return": -2.15,
-        "sample": 16
+        "accuracy": 58.8,
+        "avg_return": -1.26,
+        "sample": 17
       },
       "CCL材料": {
         "accuracy": 42.9,
-        "avg_return": 4.77,
+        "avg_return": 5.01,
         "sample": 14
       },
       "軍工/航太（industry_chains: 軍工與無人機 tier_from_tracker）": {
         "accuracy": 42.9,
-        "avg_return": -0.3,
+        "avg_return": -0.77,
         "sample": 14
       },
       "PCB": {
         "accuracy": 38.5,
-        "avg_return": -4.97,
+        "avg_return": -4.86,
         "sample": 13
       }
     }
   },
   "hot_patterns": [
+    {
+      "dimension": "sell_speed",
+      "value": "沒出貨",
+      "accuracy": 84.0,
+      "avg_return": 1.89,
+      "sample": 25
+    },
     {
       "dimension": "industry",
       "value": "營建/水泥 tier_1（水泥）",
@@ -499,14 +511,14 @@
       "dimension": "industry",
       "value": "鋼鐵-不鏽鋼/鋁（industry_chains: 鋼鐵市場需求觸底反轉 tier_from_tracker）",
       "accuracy": 72.2,
-      "avg_return": 0.73,
+      "avg_return": 0.72,
       "sample": 18
     },
     {
       "dimension": "industry",
       "value": "電信（industry_chains 電信 tier_0 電信龍頭）",
       "accuracy": 71.4,
-      "avg_return": 1.97,
+      "avg_return": 2.01,
       "sample": 7
     },
     {
@@ -518,17 +530,31 @@
     },
     {
       "dimension": "industry",
+      "value": "AI（tier_3 電源供應器）",
+      "accuracy": 66.7,
+      "avg_return": 6.15,
+      "sample": 12
+    },
+    {
+      "dimension": "industry",
       "value": "金融/tier_0 金控龍頭",
       "accuracy": 63.2,
-      "avg_return": 0.21,
+      "avg_return": 0.14,
       "sample": 19
     },
     {
       "dimension": "industry",
       "value": "航運",
       "accuracy": 61.9,
-      "avg_return": 3.99,
+      "avg_return": 3.95,
       "sample": 42
+    },
+    {
+      "dimension": "industry",
+      "value": "光通訊（tier_from_tracker；本業面板顯示 tier_0）",
+      "accuracy": 61.5,
+      "avg_return": 3.68,
+      "sample": 13
     },
     {
       "dimension": "industry",
@@ -536,70 +562,56 @@
       "accuracy": 60.0,
       "avg_return": 1.18,
       "sample": 10
-    },
-    {
-      "dimension": "industry",
-      "value": "ABF載板（industry_chains AI／tier_0）",
-      "accuracy": 55.6,
-      "avg_return": 3.66,
-      "sample": 9
     }
   ],
   "cold_patterns": [
     {
       "dimension": "industry",
-      "value": "被動元件族群",
-      "accuracy": 16.7,
-      "avg_return": -12.75,
-      "sample": 12
-    },
-    {
-      "dimension": "industry",
       "value": "記憶體-NOR Flash",
       "accuracy": 18.2,
-      "avg_return": -4.82,
+      "avg_return": -4.85,
       "sample": 11
     },
     {
       "dimension": "industry",
       "value": "未分類（食品內需）",
       "accuracy": 18.2,
-      "avg_return": -2.12,
+      "avg_return": -2.17,
+      "sample": 11
+    },
+    {
+      "dimension": "industry",
+      "value": "被動元件族群",
+      "accuracy": 18.2,
+      "avg_return": -11.22,
       "sample": 11
     },
     {
       "dimension": "industry",
       "value": "面板顯示 tier_0（LCD面板）／另登錄光通訊 tier_from_tracker（CPO）",
       "accuracy": 20.0,
-      "avg_return": -8.03,
+      "avg_return": -8.15,
       "sample": 15
     },
     {
       "dimension": "industry",
       "value": "半導體 tier_1 封測（industry_chains；另登錄 AI伺服器與半導體／DRAM與記憶體 tier_from_tracker）",
       "accuracy": 20.0,
-      "avg_return": -13.94,
+      "avg_return": -13.79,
       "sample": 5
-    },
-    {
-      "dimension": "industry",
-      "value": "記憶體／半導體封測（AI tier_2、記憶體 tier_2、半導體 tier_1）",
-      "accuracy": 20.0,
-      "avg_return": -9.47,
-      "sample": 10
     },
     {
       "dimension": "industry",
       "value": "光通訊-PD/LED 封裝（industry_chains: 光通訊 tier_from_tracker）",
       "accuracy": 21.4,
-      "avg_return": -7.42,
+      "avg_return": -7.92,
       "sample": 14
     },
     {
       "dimension": "industry",
       "value": "記憶體／DRAM 代工（industry_chains 記憶體 tier_from_tracker「DRAM 與記憶體」→ 產業邏輯以 13-16 分計）",
       "accuracy": 23.1,
-      "avg_return": -6.77,
+      "avg_return": -6.87,
       "sample": 13
     },
     {
@@ -615,68 +627,75 @@
       "accuracy": 25.0,
       "avg_return": -5.23,
       "sample": 12
+    },
+    {
+      "dimension": "industry",
+      "value": "光通訊/PCB",
+      "accuracy": 25.0,
+      "avg_return": -7.83,
+      "sample": 12
     }
   ],
   "best_combos": [
     {
+      "combo": "buy_days=2天 + sell_speed=沒出貨",
+      "accuracy": 100.0,
+      "avg_return": 1.26,
+      "sample": 11
+    },
+    {
+      "combo": "stealth=邊買邊漲 + sell_speed=沒出貨",
+      "accuracy": 100.0,
+      "avg_return": 1.27,
+      "sample": 9
+    },
+    {
       "combo": "stealth=追漲 + sell_speed=沒出貨",
       "accuracy": 100.0,
-      "avg_return": 5.18,
-      "sample": 5
+      "avg_return": 4.31,
+      "sample": 9
     },
     {
       "combo": "stealth=追漲 + industry=鋼鐵-不鏽鋼/鋁（industry_chains: 鋼鐵市場需求觸底反轉 tier_from_tracker）",
       "accuracy": 100.0,
-      "avg_return": 4.49,
+      "avg_return": 4.47,
       "sample": 7
     },
     {
       "combo": "sell_speed=緩慢出貨 + industry=鋼鐵-不鏽鋼/鋁（industry_chains: 鋼鐵市場需求觸底反轉 tier_from_tracker）",
       "accuracy": 100.0,
-      "avg_return": 4.91,
+      "avg_return": 4.9,
       "sample": 7
     },
     {
       "combo": "volume=5K-10K + industry=航運",
       "accuracy": 100.0,
-      "avg_return": 5.62,
+      "avg_return": 5.58,
       "sample": 5
+    },
+    {
+      "combo": "buy_days=6天+ + sell_speed=沒出貨",
+      "accuracy": 90.0,
+      "avg_return": 3.46,
+      "sample": 10
+    },
+    {
+      "combo": "leader=投信主導 + sell_speed=沒出貨",
+      "accuracy": 87.5,
+      "avg_return": 4.25,
+      "sample": 8
     },
     {
       "combo": "volume=30K+ + industry=金融／金控（industry_chains 金融 tier_0 金控）",
       "accuracy": 87.5,
-      "avg_return": 3.93,
+      "avg_return": 3.78,
       "sample": 8
     },
     {
-      "combo": "leader=外資主導 + industry=航空/tier_0",
-      "accuracy": 85.7,
-      "avg_return": 2.41,
-      "sample": 7
-    },
-    {
-      "combo": "stealth=邊買邊漲 + sell_speed=沒出貨",
-      "accuracy": 83.3,
-      "avg_return": 0.41,
-      "sample": 6
-    },
-    {
-      "combo": "buy_days=6天+ + industry=金融／金控（industry_chains 金融 tier_0 金控）",
-      "accuracy": 83.3,
-      "avg_return": 2.69,
-      "sample": 6
-    },
-    {
-      "combo": "volume=5K-10K + industry=金融/tier_0 金控龍頭",
-      "accuracy": 83.3,
-      "avg_return": 4.45,
-      "sample": 6
-    },
-    {
-      "combo": "volume=5K-10K + sell_speed=沒出貨",
-      "accuracy": 83.3,
-      "avg_return": 0.54,
-      "sample": 6
+      "combo": "sell_speed=緩慢出貨 + industry=金融／金控（industry_chains 金融 tier_0 金控）",
+      "accuracy": 87.5,
+      "avg_return": 2.48,
+      "sample": 8
     }
   ],
   "worst_combos": [
@@ -705,12 +724,6 @@
       "sample": 6
     },
     {
-      "combo": "buy_days=2天 + industry=金融／金控（industry_chains 金融 tier_0 金控）",
-      "accuracy": 0.0,
-      "avg_return": -4.44,
-      "sample": 6
-    },
-    {
       "combo": "volume=10K-30K + industry=記憶體 DRAM（industry_chains 記憶體 tier_0 DRAM）",
       "accuracy": 0.0,
       "avg_return": -15.88,
@@ -723,22 +736,28 @@
       "sample": 5
     },
     {
-      "combo": "volume=<5K + industry=金融",
-      "accuracy": 0.0,
-      "avg_return": -5.91,
-      "sample": 6
-    },
-    {
-      "combo": "volume=<5K + sell_speed=沒出貨",
-      "accuracy": 0.0,
-      "avg_return": -3.31,
-      "sample": 7
-    },
-    {
       "combo": "stealth=追漲 + industry=光通訊/PCB",
       "accuracy": 0.0,
       "avg_return": -20.39,
       "sample": 5
+    },
+    {
+      "combo": "stealth=邊買邊漲 + industry=PCB",
+      "accuracy": 0.0,
+      "avg_return": -12.78,
+      "sample": 5
+    },
+    {
+      "combo": "buy_days=2天 + industry=記憶體／DRAM 代工（industry_chains 記憶體 tier_from_tracker「DRAM 與記憶體」→ 產業邏輯以 13-16 分計）",
+      "accuracy": 11.1,
+      "avg_return": -8.77,
+      "sample": 9
+    },
+    {
+      "combo": "buy_days=5天 + leader=投信主導",
+      "accuracy": 11.1,
+      "avg_return": -5.88,
+      "sample": 9
     }
   ]
 }
