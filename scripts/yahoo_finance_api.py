@@ -14,10 +14,21 @@ Yahoo Finance API 替代方案（不依賴 yfinance）
 
 import requests
 import json
+import threading
 from datetime import datetime, timedelta, timezone
 
 
 HEADERS = {'User-Agent': 'Mozilla/5.0'}
+
+_local = threading.local()
+
+
+def _get_session():
+    """每個執行緒沿用同一條連線：每次新建連線都要重新載入憑證檔，本機實測一次 1～7 秒"""
+    if not hasattr(_local, 'session'):
+        _local.session = requests.Session()
+        _local.session.headers.update(HEADERS)
+    return _local.session
 
 
 def _fetch_chart(code, interval='1d', range_str='1d'):
@@ -30,7 +41,7 @@ def _fetch_chart(code, interval='1d', range_str='1d'):
     for suffix in ['.TW', '.TWO']:
         try:
             url = f'https://query1.finance.yahoo.com/v8/finance/chart/{code}{suffix}?interval={interval}&range={range_str}'
-            response = requests.get(url, headers=HEADERS, timeout=10)
+            response = _get_session().get(url, timeout=10)
             data = response.json()
 
             if 'chart' in data and 'result' in data['chart'] and data['chart']['result']:

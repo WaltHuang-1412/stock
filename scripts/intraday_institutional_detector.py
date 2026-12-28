@@ -24,6 +24,7 @@ import os
 import io
 import json
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from datetime import datetime
 import requests
@@ -132,81 +133,95 @@ def load_module_a_candidates(date):
 
 # ===== TWSE 即時行情 =====
 
-def fetch_realtime_batch(stock_codes):
-    """從 TWSE 即時 API 批次取得行情"""
-    results = {}
+def _first_price(raw):
+    """取第一個大於 0 的價位（五檔以 _ 分隔；'-' 為無資料，漲跌停時首格可能是 0）"""
+    for part in (raw or '').split('_'):
+        try:
+            value = float(part)
+        except ValueError:
+            continue
+        if value > 0:
+            return value
+    return None
 
-    # TWSE 每次最多查 20 檔
+
+def parse_quote(item):
+    """解析單檔即時行情，資料不足回傳 None"""
+    code = item.get('c')
+    # 盤中當下沒有成交時 z 是 '-'（很常見），改用最佳買價→賣價→最低價
+    # （2026-12-28 修：原本整檔丟掉，518 檔只剩 40 檔）
+    price = next((p for p in map(_first_price, (item.get(k) for k in 'zbal')) if p), None)
+    yesterday = _first_price(item.get('y'))
+    if not code or not price or not yesterday:
+        return None
+    try:
+        volume = int(item.get('v') or 0)  # 張
+    except ValueError:
+        volume = 0  # '-' 為今日尚無成交
+    return {
+        'code': code,
+        'name': item.get('n', code),
+        'price': price,
+        'yesterday': yesterday,
+        'change_pct': (price - yesterday) / yesterday * 100,
+        'volume': volume,
+    }
+
+
+def fetch_realtime_batch(stock_codes):
+    """從 TWSE 即時 API 批次取得行情（上市＋上櫃），失敗的批次會重試"""
+    results = {}
+    session = requests.Session()  # 沿用連線，避免每批重新載入憑證檔（一次數秒）
+    session.headers.update({
+        'User-Agent': 'Mozilla/5.0',
+        'Referer': 'https://mis.twse.com.tw/',
+    })
+
+    # 每次 20 檔，市場別不明故 tse／otc 都查，不存在的不會回傳
     batch_size = 20
     for i in range(0, len(stock_codes), batch_size):
         batch = stock_codes[i:i+batch_size]
-        ex_ch = "|".join([f"tse_{code}.tw" for code in batch])
-        url = f"https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch={ex_ch}&json=1"
+        ex_ch = "|".join(f"{market}_{code}.tw" for code in batch for market in ('tse', 'otc'))
+        url = f"https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch={ex_ch}&json=1&delay=0"
 
-        try:
-            r = requests.get(url, headers={
-                'User-Agent': 'Mozilla/5.0',
-                'Referer': 'https://mis.twse.com.tw/',
-            }, timeout=10)
-            data = r.json()
-
-            for item in data.get('msgArray', []):
-                code = item.get('c', '')
-                if not code:
-                    continue
-
-                try:
-                    # 即時價格
-                    price = float(item.get('z', '0') or '0')
-                    if price == 0:
-                        price = float(item.get('l', '0') or '0')  # 用最低價
-                    # 昨收
-                    yesterday = float(item.get('y', '0') or '0')
-                    # 成交量（股）
-                    volume = int(item.get('v', '0') or '0')
-                    # 股票名稱
-                    name = item.get('n', code)
-
-                    if yesterday > 0:
-                        change_pct = (price - yesterday) / yesterday * 100
-                    else:
-                        change_pct = 0
-
-                    results[code] = {
-                        'code': code,
-                        'name': name,
-                        'price': price,
-                        'yesterday': yesterday,
-                        'change_pct': change_pct,
-                        'volume': volume,  # 股
-                    }
-                except (ValueError, TypeError):
-                    continue
-
-        except Exception:
-            pass
+        for attempt in range(1, 4):
+            try:
+                r = session.get(url, timeout=10)
+                items = r.json().get('msgArray') or []
+                if not items:
+                    raise ValueError('回傳空資料')
+                for item in items:
+                    quote = parse_quote(item)
+                    if quote:
+                        results[quote['code']] = quote
+                break
+            except Exception as e:
+                print(f"[WARN] 即時行情第 {i // batch_size + 1} 批第 {attempt} 次失敗: {type(e).__name__}")
+                if attempt < 3:
+                    time.sleep(3)
 
         if i + batch_size < len(stock_codes):
-            time.sleep(0.3)
+            time.sleep(1)
 
     return results
 
 
-def fetch_avg_volume_batch(stock_codes):
-    """用 Yahoo Finance 取得 20 日均量（回傳單位：張，自動支援上市/上櫃）"""
+def _fetch_avg_volume(code):
+    """單檔 20 日均量（張），資料不足回傳 None"""
     from yahoo_finance_api import get_history
 
-    avg_volumes = {}
-    for code in stock_codes:
-        hist = get_history(code, period='30d', interval='1d')
-        if hist:
-            volumes = [v for v in hist.get('volumes', []) if v]
-            if len(volumes) >= 5:
-                avg_vol_shares = sum(volumes[:-1]) / len(volumes[:-1])
-                avg_volumes[code] = avg_vol_shares / 1000  # 股→張
-        time.sleep(0.2)
+    hist = get_history(code, period='30d', interval='1d')
+    volumes = [v for v in (hist or {}).get('volumes', []) if v]
+    if len(volumes) < 5:
+        return None
+    return sum(volumes[:-1]) / len(volumes[:-1]) / 1000  # 股→張
 
-    return avg_volumes
+
+def fetch_avg_volume_batch(stock_codes):
+    """用 Yahoo Finance 取得 20 日均量（回傳單位：張，自動支援上市/上櫃）"""
+    with ThreadPoolExecutor(4) as pool:
+        volumes = pool.map(_fetch_avg_volume, stock_codes)
+        return {code: vol for code, vol in zip(stock_codes, volumes) if vol}
 
 
 # ===== 主程式 =====
@@ -249,13 +264,15 @@ def main():
     # Step 2: 取得即時行情
     print("取得即時行情...")
     realtime = fetch_realtime_batch(all_codes)
-    print(f"取得 {len(realtime)} 檔即時資料")
+    print(f"取得 {len(realtime)}/{len(all_codes)} 檔即時資料")
+    if len(realtime) < len(all_codes) * 0.9:
+        print("⚠️ 即時行情覆蓋率不足 90%，本次偵測結果不完整，請重跑")
 
     # Step 3: 取得均量（用來算量比）
     valid_codes = list(realtime.keys())
     print(f"取得均量...")
     avg_volumes = fetch_avg_volume_batch(valid_codes)
-    print(f"取得 {len(avg_volumes)} 檔均量")
+    print(f"取得 {len(avg_volumes)}/{len(valid_codes)} 檔均量")
     print()
 
     # Step 4: 交叉篩選
@@ -394,6 +411,8 @@ def main():
         'scan_time': datetime.now().strftime("%H:%M:%S"),
         'latest_t86': latest_date,
         'scanned': len(all_codes),
+        'quoted': len(realtime),
+        'avg_volume_count': len(avg_volumes),
         'signals_count': len(signals),
         'strong': strong,
         'moderate': moderate[:10],
