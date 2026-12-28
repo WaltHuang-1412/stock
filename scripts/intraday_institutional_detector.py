@@ -57,39 +57,24 @@ def load_t86(date_str):
 
 
 def find_consecutive_buyers(t86_dates):
-    """找出連續買超的股票 + 連買天數"""
-    # 倒著看最近的交易日
-    stock_streak = {}
+    """找出真連續買超 ≥2 天的股票：從最近一天往回算，遇到沒買超就停（定義同 chip_analysis）"""
+    streaks = {}
+    ended = set()  # 已中斷，不再往回累計
 
-    if not t86_dates:
-        return {}
-
-    # 從最新往回看
     for date in reversed(t86_dates):
-        data = load_t86(date)
-        for code, info in data.items():
-            if not code.isdigit() or len(code) != 4 or code.startswith('00'):
+        for code, info in load_t86(date).items():
+            if not code.isdigit() or len(code) != 4 or code.startswith('00') or code in ended:
                 continue
             total = info.get('total', 0)
+            if total <= 0:
+                ended.add(code)
+                continue
+            streak = streaks.setdefault(code, {
+                'streak': 0, 'last_buy': total, 'cum_buy': 0, 'latest_date': date})
+            streak['streak'] += 1
+            streak['cum_buy'] += total
 
-            if code not in stock_streak:
-                if total > 0:
-                    stock_streak[code] = {
-                        'streak': 1,
-                        'last_buy': total,
-                        'cum_buy': total,
-                        'latest_date': date,
-                    }
-                else:
-                    stock_streak[code] = {'streak': 0}
-            elif stock_streak[code]['streak'] > 0:
-                if total > 0:
-                    stock_streak[code]['streak'] += 1
-                    stock_streak[code]['cum_buy'] += total
-                else:
-                    pass  # 已經斷了，不再往回看
-
-    return {code: info for code, info in stock_streak.items() if info.get('streak', 0) >= 2}
+    return {code: info for code, info in streaks.items() if info['streak'] >= 2}
 
 
 def get_top_buyers(latest_date, top_n=30):
