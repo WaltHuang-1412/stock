@@ -57,9 +57,12 @@ def _check_twse_holiday_schedule(date_str):
             resp = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'},
                                 timeout=10, verify=False)
             if resp.status_code == 200:
-                raw = resp.content.decode('big5', errors='replace')
-                data = json.loads(raw)
-                rows = {row[0] for row in data.get('data', [])}
+                data = json.loads(resp.content.decode('utf-8'))
+                all_rows = data.get('data', [])
+                # 行事曆混有「開始交易日／最後交易日」，這些日子有開市，不可當休市
+                # （2026-12-28 修：否則 2027-01-04 會被判休市，整天排程無聲跳過）
+                rows = {row[0] for row in all_rows
+                        if not row[1].strip().endswith(('開始交易日', '最後交易日'))}
                 # 回傳年度必須與查詢年度一致，否則視為查詢失敗（不得拿別年行事曆判定開市）
                 if not rows or not any(d.startswith(year) for d in rows):
                     print(f"[WARN] TWSE 假日 API 回傳年度不符（查 {year}，得 {data.get('queryYear')}）", file=sys.stderr)

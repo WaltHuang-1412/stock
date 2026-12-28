@@ -11,6 +11,9 @@ $Date = Get-Date -Format "yyyy-MM-dd"
 $LogDir = "$ProjectDir\automation\logs"
 $LogFile = "$LogDir\${Date}_after_market.log"
 
+# 固定模型，不跟隨使用者的預設模型（2026-12-28：預設模型額度用完，整天停擺）
+$ClaudeModel = "opus"
+
 # === 暫停開關檢查 ===
 if (Test-Path "$ProjectDir\automation\PAUSED") {
     Write-Output "[$(Get-Date -Format 'HH:mm:ss')] 排程已暫停（PAUSED 檔案存在），跳過"
@@ -45,8 +48,10 @@ if (-not $AuthOK) {
 # === 前置檢查：盤中分析是否完成 ===
 $IntradayFile = "$ProjectDir\data\$Date\intraday_analysis.md"
 if (!(Test-Path $IntradayFile)) {
-    Write-Output "[ERROR] 盤中分析未完成，跳過盤後分析"
-    Write-Output "缺少: $IntradayFile"
+    New-Item -ItemType Directory -Force -Path $LogDir | Out-Null
+    Write-Output "[$(Get-Date -Format 'HH:mm:ss')] [ERROR] 盤中分析未完成，跳過盤後分析" | Tee-Object -FilePath $LogFile -Append
+    Write-Output "缺少: $IntradayFile" | Tee-Object -FilePath $LogFile -Append
+    python "$ProjectDir\scripts\notify_line.py" "⚠️ 盤後分析已跳過 ($Date)：盤中分析未完成，請補跑盤中後再重跑盤後" 2>&1 | Tee-Object -FilePath $LogFile -Append
     exit 1
 }
 
@@ -79,7 +84,7 @@ for ($attempt = 1; $attempt -le ($MaxRetries + 1); $attempt++) {
     }
 
     Write-Output "[$(Get-Date -Format 'HH:mm:ss')] Claude 執行中（第 $attempt 次）..." | Tee-Object -FilePath $LogFile -Append
-    claude -p $Prompt --dangerously-skip-permissions 2>&1 | Tee-Object -FilePath $LogFile -Append
+    claude -p $Prompt --model $ClaudeModel --dangerously-skip-permissions 2>&1 | Tee-Object -FilePath $LogFile -Append
 
     # 檢查主要輸出檔是否產生
     if (Test-Path $MainOutputFile) {
@@ -120,7 +125,8 @@ foreach ($f in $RequiredFiles) {
 Write-Output "" | Tee-Object -FilePath $LogFile -Append
 Write-Output "[validate] 執行 validate_analysis.py after_market..." | Tee-Object -FilePath $LogFile -Append
 python "$ProjectDir\scripts\validate_analysis.py" after_market $Date 2>&1 | Tee-Object -FilePath $LogFile -Append
-if ($LASTEXITCODE -ne 0) {
+$ValidatePassed = ($LASTEXITCODE -eq 0)
+if (-not $ValidatePassed) {
     Write-Output "[validate] 驗證未通過（見上方輸出），資料仍保留但需人工修正" | Tee-Object -FilePath $LogFile -Append
     python "$ProjectDir\scripts\notify_line.py" "⚠️ after_market 驗證未通過 ($Date)，請檢查 log"
 } else {
@@ -178,3 +184,7 @@ if ($AllExist) {
     python "$ProjectDir\scripts\notify_line.py" "盤後分析失敗 ($Date) 有缺漏檔案，請檢查 log"
 }
 Write-Output "========================================" | Tee-Object -FilePath $LogFile -Append
+
+# 失敗要讓工作排程器看得到（原本一律回傳 0）
+if (-not $AllExist -or -not $ValidatePassed) { exit 1 }
+exit 0

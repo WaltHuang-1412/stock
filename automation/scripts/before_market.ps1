@@ -11,6 +11,9 @@ $Date = Get-Date -Format "yyyy-MM-dd"
 $LogDir = "$ProjectDir\automation\logs"
 $LogFile = "$LogDir\${Date}_before_market.log"
 
+# 固定模型，不跟隨使用者的預設模型（2026-12-28：預設模型額度用完，整天停擺）
+$ClaudeModel = "opus"
+
 # === 暫停開關檢查 ===
 if (Test-Path "$ProjectDir\automation\PAUSED") {
     Write-Output "[$(Get-Date -Format 'HH:mm:ss')] 排程已暫停（PAUSED 檔案存在），跳過"
@@ -71,7 +74,7 @@ if ($MarketStatus -eq "snapshot") {
         }
 
         Write-Output "[$(Get-Date -Format 'HH:mm:ss')] Claude 執行中（第 $attempt 次）..." | Tee-Object -FilePath $LogFile -Append
-        claude -p $Prompt --dangerously-skip-permissions 2>&1 | Tee-Object -FilePath $LogFile -Append
+        claude -p $Prompt --model $ClaudeModel --dangerously-skip-permissions 2>&1 | Tee-Object -FilePath $LogFile -Append
 
         if (Test-Path $MainOutputFile) {
             Write-Output "[$(Get-Date -Format 'HH:mm:ss')] 主要輸出檔已產生，成功" | Tee-Object -FilePath $LogFile -Append
@@ -134,6 +137,7 @@ if ($MarketStatus -eq "snapshot") {
         python "$ProjectDir\scripts\notify_line.py" "假日美股快照失敗 ($Date) 請檢查 log"
     }
     Write-Output "========================================" | Tee-Object -FilePath $LogFile -Append
+    if (-not $AllExist) { exit 1 }  # 失敗要讓工作排程器看得到
 
 } else {
     # ========== 正常模式：完整盤前分析 ==========
@@ -164,7 +168,7 @@ if ($MarketStatus -eq "snapshot") {
         }
 
         Write-Output "[$(Get-Date -Format 'HH:mm:ss')] Claude 執行中（第 $attempt 次）..." | Tee-Object -FilePath $LogFile -Append
-        claude -p $Prompt --dangerously-skip-permissions 2>&1 | Tee-Object -FilePath $LogFile -Append
+        claude -p $Prompt --model $ClaudeModel --dangerously-skip-permissions 2>&1 | Tee-Object -FilePath $LogFile -Append
 
         if (Test-Path $MainOutputFile) {
             Write-Output "[$(Get-Date -Format 'HH:mm:ss')] 主要輸出檔已產生，成功" | Tee-Object -FilePath $LogFile -Append
@@ -232,7 +236,7 @@ if ($MarketStatus -eq "snapshot") {
         $ErrLines = ($ValidateOut | Out-String)
         $FixPrompt = "盤前分析 $Date 的 validate_analysis.py 驗證未通過。驗證輸出：" + [Environment]::NewLine + "" + $ErrLines + "" + [Environment]::NewLine + "請只做修復，不要重跑整個盤前流程：" + [Environment]::NewLine + "1. 逐條修正 data/$Date/before_market_analysis.md、data/$Date/before_market_line.txt、data/tracking/tracking_$Date.json" + [Environment]::NewLine + "2. 內容一律取自今日既有的 JSON 與 md 報告，禁止編造；LINE 摘要須 <=5000 字元" + [Environment]::NewLine + "3. 若錯誤為「LINE 摘要缺少 Module A/B」，把 md 報告中的訊號A（預埋掃描）與訊號B（催化主題）兩節摘要抄進 LINE 摘要；即使 L3=0 或通過 0 檔也必須寫出並註明 0 檔" + [Environment]::NewLine + "4. 修完執行 python3 scripts/validate_analysis.py before_market $Date，必須顯示「可以 commit」才算完成" + [Environment]::NewLine + "5. 絕對禁止執行 scripts/notify_line.py"
         $env:CLAUDECODE = $null
-        claude -p $FixPrompt --dangerously-skip-permissions 2>&1 | Tee-Object -FilePath $LogFile -Append
+        claude -p $FixPrompt --model $ClaudeModel --dangerously-skip-permissions 2>&1 | Tee-Object -FilePath $LogFile -Append
 
         Write-Output "[validate] 修復後重驗..." | Tee-Object -FilePath $LogFile -Append
         python "$ProjectDir\scripts\validate_analysis.py" before_market $Date 2>&1 | Tee-Object -FilePath $LogFile -Append
@@ -280,4 +284,6 @@ if ($MarketStatus -eq "snapshot") {
         python "$ProjectDir\scripts\notify_line.py" "盤前分析失敗 ($Date) 有缺漏檔案，請檢查 log"
     }
     Write-Output "========================================" | Tee-Object -FilePath $LogFile -Append
+    if (-not $AllExist -or -not $ValidatePassed) { exit 1 }  # 失敗要讓工作排程器看得到
 }
+exit 0
