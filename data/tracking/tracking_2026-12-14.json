@@ -84,19 +84,23 @@
         "EPS": 3
       },
       "entry_rule": "開盤高於 305.4（+3%）不追；低於 266.85 不進場",
-      "result": "holding",
+      "result": "success",
       "dossier": "三來源 ok",
       "reason": "真連買 3 天、10 日 9 買 1 賣累計 +3,482 張、近 5 日外資 +365 張；反轉 L0；月線季線之上；11 月營收 YoY +35.3%、Q3 EPS YoY +24.3%。弱點：12-11 僅買超 35 張、不在 TOP50；今日資料源無提及",
       "intraday_price": 290.0,
       "intraday_pct": -2.2,
       "intraday_time": "12:46",
-      "actual_close": 290.5,
+      "actual_close": 323.5,
       "close_price": 290.5,
-      "return_pct": -2.02,
+      "return_pct": 9.11,
       "change_percent": -2.02,
-      "holding_days": 0,
+      "holding_days": 10,
       "holding_days_label": "D0/10",
-      "holding_status": "D0；收 290.5（-2.0%）；今日 +191 張（外資 +171）、真連買 4 天；L0 → 續抱"
+      "holding_status": "D0；收 290.5（-2.0%）；今日 +191 張（外資 +171）、真連買 4 天；L0 → 續抱",
+      "settled_date": "2026-12-29",
+      "settled_price": 323.5,
+      "success_note": "D10 收盤 323.5 ≥ 目標 320.2（settlement_checker 判定達標）；同日亦為 12-28 盤後定案的鐵律③ L4 開盤出場（12-28 賣超 -599 張佔前 5 日均量 17.6%）。依規定以 12-29 收盤 323.5 入帳（+9.11%；開盤價 302.5 計為 +2.02%）。出場當日法人轉買 +120 張（外資 +855、投信 -758），已決事項不重評",
+      "sync_note": "2026-12-29 盤後結算，同步寫入來源檔／removed_stocks／predictions"
     }
   ],
   "carry_over": [

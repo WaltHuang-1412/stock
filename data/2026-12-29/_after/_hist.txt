@@ -1,0 +1,245 @@
+2026-12-29 ['date', 'data_range', 'total_cycles', 'overall_success_rate', 'dimension_stats', 'hot_patterns', 'cold_patterns', 'best_combos', 'worst_combos']
+/dimension_stats/industry/光通訊（tier_from_tracker；本業面板顯示 tier_0） {"accuracy": 57.1, "avg_return": 3.33, "sample": 14}
+/dimension_stats/industry/面板顯示 tier_0（LCD面板）／另登錄光通訊 tier_from_tracker（CPO） {"accuracy": 12.5, "avg_return": -7.9, "sample": 16}
+/dimension_stats/industry/航運 {"accuracy": 63.4, "avg_return": 4.08, "sample": 41}
+/dimension_stats/industry/IC設計/ASIC測試 {"accuracy": 28.6, "avg_return": -10.7, "sample": 7}
+/dimension_stats/industry/被動元件 tier_0 MLCC 龍頭（industry_chains） {"accuracy": 36.4, "avg_return": -2.53, "sample": 11}
+/dimension_stats/industry/被動元件族群 {"accuracy": 18.2, "avg_return": -11.16, "sample": 11}
+/dimension_stats/industry/被動元件（tier_from_tracker 待審區） {"accuracy": 63.6, "avg_return": -1.05, "sample": 11}
+/dimension_stats/industry/被動元件（industry_chains tier_from_tracker 待審區，產業以 14 計） {"accuracy": 27.8, "avg_return": -4.56, "sample": 18}
+/dimension_stats/industry/半導體通路（AI伺服器/被動元件鏈，tier_from_tracker 待審） {"accuracy": 58.8, "avg_return": -1.27, "sample": 17}
+/hot_patterns {"dimension": "industry", "value": "航運", "accuracy": 63.4, "avg_return": 4.08, "sample": 41}
+/cold_patterns {"dimension": "industry", "value": "面板顯示 tier_0（LCD面板）／另登錄光通訊 tier_from_tracker（CPO）", "accuracy": 12.5, "avg_return": -7.9, "sample": 16}
+/cold_patterns {"dimension": "industry", "value": "被動元件族群", "accuracy": 18.2, "avg_return": -11.16, "sample": 11}
+/best_combos {"combo": "volume=5K-10K + industry=航運", "accuracy": 100.0, "avg_return": 5.51, "sample": 5}
+/worst_combos {"combo": "volume=10K-30K + industry=面板顯示 tier_0（LCD面板）／另登錄光通訊 tier_from_tracker（CPO）", "accuracy": 0.0, "avg_return": -7.84, "sample": 6}
+/worst_combos {"combo": "buy_days=3天 + industry=面板顯示 tier_0（LCD面板）／另登錄光通訊 tier_from_tracker（CPO）", "accuracy": 0.0, "avg_return": -9.82, "sample": 5}
+2026-09-22 3481 群創 78 50.4 fail 2026-09-24 49.55 -1.69
+2026-09-22 2454 聯發科 71 5010.0 fail 2026-09-30 4920.0 -1.8
+2026-10-02 2327 國巨* 90 602.0 success 2026-10-06 625.0 3.82
+/industries/AI/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "AI 伺服器與半導體"}
+/industries/衛星通訊/tiers/tier_2/stocks {"code": "2454", "name": "聯發科", "category": "衛星通訊晶片"}
+/industries/電動車/tiers/tier_2/stocks {"code": "2327", "name": "國巨", "category": "車用MLCC"}
+/industries/網通設備/tiers/tier_1/stocks {"code": "2454", "name": "聯發科", "category": "Wi-Fi晶片"}
+/industries/面板顯示/tiers/tier_0/stocks {"code": "3481", "name": "群創", "category": "LCD面板"}
+/industries/光通訊/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "光通訊與網通（含CPO/矽光子量產）"}
+/industries/光通訊/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "光通訊與網通（含CPO/矽光子量產）"}
+/industries/AR_VR/tiers/tier_2/stocks {"code": "3481", "name": "群創", "category": "面板"}
+/industries/被動元件/tiers/tier_0/stocks {"code": "2327", "name": "國巨", "category": "MLCC龍頭"}
+/industries/IC設計/tiers/tier_1/stocks {"code": "2454", "name": "聯發科", "category": "端側AI/ASIC/天璣"}
+/industries/AI伺服器/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "AI伺服器與半導體"}
+/industries/被動元件族群/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "被動元件族群（含功率半導體漲價潮）"}
+/industries/川普貿易政策/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "川普貿易政策與關稅（含川習會結果、稀土、關稅互降）"}
+/industries/企業財報重點/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "企業財報重點"}
+/industries/企業財報重點/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "企業財報重點"}
+/industries/企業財報重點/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "企業財報重點"}
+/industries/矽光子/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "矽光子與CPO量產"}
+/industries/蘋果漲價/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "蘋果漲價與消費電子壓力（首日強催化）"}
+/industries/台股市場動態/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態"}
+/industries/台股市場動態/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態"}
+/industries/台股市場動態/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態"}
+/industries/ASIC自研晶片/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "ASIC自研晶片與去輝達化"}
+/industries/台股信用槓桿過熱/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股信用槓桿過熱（處置新制上路＋「盖牌」疑慮延續）"}
+/industries/中國長鑫存儲/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "中國長鑫存儲（CXMT）擴產IPO：A股掛牌暴漲驗證陸系記憶體崛起"}
+/industries/AI泡沫前兆檢查清單/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "AI泡沫前兆檢查清單（系統性風險監控）【每日必檢】"}
+/industries/AI泡沫前兆檢查清單/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "AI泡沫前兆檢查清單（系統性風險監控）【每日必檢】"}
+/industries/AI泡沫前兆檢查清單/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "AI泡沫前兆檢查清單（系統性風險監控）【每日必檢】"}
+/industries/台灣ETF/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台灣ETF與資金流向"}
+/industries/Google/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "Google Gemini延遲與陸系AI模型崛起（Kimi K3衝擊）"}
+/industries/國巨被動元件反轉訊號觀察/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "國巨被動元件反轉訊號觀察"}
+/industries/被動元件MLCC缺貨搶料潮加劇/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "被動元件MLCC缺貨搶料潮加劇"}
+/industries/MLCC/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "MLCC/被動元件缺貨漲價與國巨股價背離（利多不漲觀察）"}
+/industries/被動元件缺貨漲價/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "被動元件缺貨漲價（MLCC三星電機Q4報價最高漲30%）"}
+/industries/面板報價止跌回升/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "面板報價止跌回升（中國三大廠十一長假減產＋電視面板漲價契機）"}
+/industries/台股市場動態：史上新高48,601點、外資狂買友達/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：史上新高48,601點、外資狂買友達"}
+/industries/高通/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "高通/聯發科AI晶片戰線擴大：手機、NB雙線搶進AI代理"}
+/industries/邁威爾/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "邁威爾(Marvell)與Google TPU合作"}
+/industries/散熱/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "散熱與ASIC選股：健策股王、瑞銀/法人優選"}
+/industries/友達先進封裝雙線作戰/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "友達先進封裝雙線作戰（英特爾CPO＋台積電FOPLP＋玻璃基板、面板雙虎）"}
+/industries/台股市場動態：連假前守48K、外資轉賣338億元、法人看Q4行情/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：連假前守48K、外資轉賣338億元、法人看Q4行情"}
+/industries/台股市場動態：連假前守48K、外資轉賣338億元、法人看Q4行情/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：連假前守48K、外資轉賣338億元、法人看Q4行情"}
+/industries/輝達玻璃基板封裝：2028年前導入下一代GPU/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "輝達玻璃基板封裝：2028年前導入下一代GPU"}
+/industries/美中AI技術戰升級/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "美中AI技術戰升級（升級自觀察中）"}
+/industries/台股市場動態：復市後攻防48,000、法人喊5萬點、融資餘額重返6,000億/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：復市後攻防48,000、法人喊5萬點、融資餘額重返6,000億"}
+/industries/台股市場動態：節後補跌失守48,000、外資賣超632億、融資約6,000億/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：節後補跌失守48,000、外資賣超632億、融資約6,000億"}
+/industries/台股市場動態：節後補跌失守48,000、外資賣超632億，夜盤反彈/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：節後補跌失守48,000、外資賣超632億，夜盤反彈"}
+/industries/台股市場動態：收47,940、外資回頭買超296億，尾盤賣壓/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收47,940、外資回頭買超296億，尾盤賣壓"}
+/industries/台股市場動態：收47,940、外資回頭買超296億，尾盤賣壓/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收47,940、外資回頭買超296億，尾盤賣壓"}
+/industries/企業財報重點彙整/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "企業財報重點彙整"}
+/industries/企業財報重點彙整/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "企業財報重點彙整"}
+/industries/企業財報重點彙整/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "企業財報重點彙整"}
+/industries/台股市場動態：收47,940、史上最強9月/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收47,940、史上最強9月"}
+/industries/台股市場動態：收47,940、史上最強9月/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收47,940、史上最強9月"}
+/industries/台股市場動態：收48,353創收盤新高/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收48,353創收盤新高"}
+/industries/台股市場動態：收48,353創收盤新高/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收48,353創收盤新高"}
+/industries/台股市場動態：收48,353創收盤新高/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收48,353創收盤新高"}
+/industries/記憶體缺貨衝擊終端：PC明年恐砍25%、毛利率承壓/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "記憶體缺貨衝擊終端：PC明年恐砍25%、毛利率承壓"}
+/industries/台股市場動態：收48,476創收盤新高、週線連三紅/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收48,476創收盤新高、週線連三紅"}
+/industries/台股市場動態：收48,476創收盤新高、週線連三紅/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收48,476創收盤新高、週線連三紅"}
+/industries/台股市場動態：收48,476創收盤新高、週線連三紅/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收48,476創收盤新高、週線連三紅"}
+/industries/半導體通膨第二波漲價潮：IC設計/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "半導體通膨第二波漲價潮：IC設計（電源管理IC、驅動IC、MCU）與功率半導體"}
+/industries/台股市場動態：收49,712創收盤新高、量1.15兆、外資連買4日/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收49,712創收盤新高、量1.15兆、外資連買4日"}
+/industries/台股市場動態：收49,712創收盤新高、量1.15兆、外資連買4日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收49,712創收盤新高、量1.15兆、外資連買4日"}
+/industries/台股市場動態：收49,712創收盤新高、量1.15兆、外資連買4日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收49,712創收盤新高、量1.15兆、外資連買4日"}
+/industries/面板需求轉弱：TrendForce下修10月報價/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "面板需求轉弱：TrendForce下修10月報價與Q4需求"}
+/industries/台股市場動態：收49,822創收盤新高、量9,759億、外資終止連買4日/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收49,822創收盤新高、量9,759億、外資終止連買4日"}
+/industries/台股市場動態：收49,822創收盤新高、量9,759億、外資終止連買4日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收49,822創收盤新高、量9,759億、外資終止連買4日"}
+/industries/台股市場動態：收49,822創收盤新高、量9,759億、外資終止連買4日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收49,822創收盤新高、量9,759億、外資終止連買4日"}
+/industries/台股市場動態：收49,822創收盤新高、量9,759億、外資轉賣、夜盤-31點/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收49,822創收盤新高、量9,759億、外資轉賣、夜盤-31點"}
+/industries/台股市場動態：收49,822創收盤新高、量9,759億、外資轉賣、夜盤-31點/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收49,822創收盤新高、量9,759億、外資轉賣、夜盤-31點"}
+/industries/台股市場動態：收49,822創收盤新高、量9,759億、外資轉賣、夜盤-31點/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收49,822創收盤新高、量9,759億、外資轉賣、夜盤-31點"}
+/industries/台股市場動態：收49,806量縮、外資連賣2日-130億、5萬點前震盪/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收49,806量縮、外資連賣2日-130億、5萬點前震盪"}
+/industries/台股市場動態：收49,806量縮、外資連賣2日-130億、5萬點前震盪/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收49,806量縮、外資連賣2日-130億、5萬點前震盪"}
+/industries/台股市場動態：收49,806量縮、外資連賣2日-130億、5萬點前震盪/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收49,806量縮、外資連賣2日-130億、5萬點前震盪"}
+/industries/台股市場動態：收49,806量縮、外資連賣2日-130億、台指期失守5萬點/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收49,806量縮、外資連賣2日-130億、台指期失守5萬點"}
+/industries/台股市場動態：收49,806量縮、外資連賣2日-130億、台指期失守5萬點/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收49,806量縮、外資連賣2日-130億、台指期失守5萬點"}
+/industries/台股市場動態：收49,806量縮、外資連賣2日-130億、台指期失守5萬點/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收49,806量縮、外資連賣2日-130億、台指期失守5萬點"}
+/industries/台股市場動態：收49,313/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收49,313(-493點)、外資單日-758.5億連賣3日、量縮8,697億"}
+/industries/台股市場動態：收49,313/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收49,313(-493點)、外資單日-758.5億連賣3日、量縮8,697億"}
+/industries/台股市場動態：收49,313/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收49,313(-493點)、外資單日-758.5億連賣3日、量縮8,697億"}
+/industries/台股市場動態：收49,313、外資單日-758.5億連賣3日、量縮8,697億/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收49,313、外資單日-758.5億連賣3日、量縮8,697億"}
+/industries/台股市場動態：收49,313、外資單日-758.5億連賣3日、量縮8,697億/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收49,313、外資單日-758.5億連賣3日、量縮8,697億"}
+/industries/台股市場動態：收49,313、外資單日-758.5億連賣3日、量縮8,697億/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收49,313、外資單日-758.5億連賣3日、量縮8,697億"}
+/industries/台股市場動態：收49,302、外資單日-522.0億連賣4日、量縮8,439億/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收49,302、外資單日-522.0億連賣4日、量縮8,439億"}
+/industries/台股市場動態：收49,302、外資單日-522.0億連賣4日、量縮8,439億/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收49,302、外資單日-522.0億連賣4日、量縮8,439億"}
+/industries/台股市場動態：收49,302、外資單日-522.0億連賣4日、量縮8,439億/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收49,302、外資單日-522.0億連賣4日、量縮8,439億"}
+/industries/台廠籌資擴產潮：現增、GDR/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台廠籌資擴產潮：現增、GDR與聯貸"}
+/industries/台股市場動態：收48,341、外資單日-1,653.4億連賣5日/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收48,341、外資單日-1,653.4億連賣5日（史上第3大）、成交1.125兆"}
+/industries/台股市場動態：收48,341、外資單日-1,653.4億連賣5日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收48,341、外資單日-1,653.4億連賣5日（史上第3大）、成交1.125兆"}
+/industries/台股市場動態：收48,341、外資單日-1,653.4億連賣5日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收48,341、外資單日-1,653.4億連賣5日（史上第3大）、成交1.125兆"}
+/industries/記憶體缺貨衝擊終端：PC、遊戲機、手機、顯卡漲價/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "記憶體缺貨衝擊終端：PC、遊戲機、手機、顯卡漲價"}
+/industries/台股市場動態：收48,625.83/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收48,625.83(+0.59%)、外資-200.4億連賣6日、成交9,286億"}
+/industries/台股市場動態：收48,625.83/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：收48,625.83(+0.59%)、外資-200.4億連賣6日、成交9,286億"}
+/industries/台股市場動態：收48,625.83/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收48,625.83(+0.59%)、外資-200.4億連賣6日、成交9,286億"}
+/industries/台股市場動態：收46,969.87/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收46,969.87(-3.41%)、外資-3,025.6億史上最大賣超連賣7日"}
+/industries/台股市場動態：收46,969.87/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收46,969.87(-3.41%)、外資-3,025.6億史上最大賣超連賣7日"}
+/industries/台股市場動態：收47,111.26/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收47,111.26(+0.30%)、外資連賣8日"}
+/industries/台股市場動態：收47,111.26/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收47,111.26(+0.30%)、外資連賣8日"}
+/industries/台股市場動態：收47,111/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收47,111(+0.31%)、外資連賣8日、夜盤重挫"}
+/industries/台股市場動態：收47,111/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收47,111(+0.31%)、外資連賣8日、夜盤重挫"}
+/industries/台股市場動態：收46,822/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收46,822(-0.61%)、外資連賣9日、盤中重挫941點尾盤收斂"}
+/industries/台股市場動態：收46,822/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收46,822(-0.61%)、外資連賣9日、盤中重挫941點尾盤收斂"}
+/industries/台股市場動態：收46,293/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收46,293(-1.13%)、外資連賣10日、今年賣超約2.11兆"}
+/industries/台股市場動態：收46,293/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收46,293(-1.13%)、外資連賣10日、今年賣超約2.11兆"}
+/industries/台股市場動態：收46,888/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收46,888(+1.28%)、外資終止連賣10日、今年賣超約2.03兆"}
+/industries/台股市場動態：收46,888/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收46,888(+1.28%)、外資終止連賣10日、今年賣超約2.03兆"}
+/industries/台股市場動態：收46,041/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：收46,041(-1.81%)失守季線、外資再賣816.6億"}
+/industries/台股市場動態：收46,041/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：收46,041(-1.81%)失守季線、外資再賣816.6億"}
+/industries/台積電產能瓶頸、美國第二園區/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台積電產能瓶頸、美國第二園區與稀土替代（含CoWoS-L、HBM base die、CoPoS）"}
+/industries/台股市場動態：休市四天、10/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：休市四天、10/22收46,041(-1.81%)失守季線"}
+/industries/台股市場動態：休市四天、10/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：休市四天、10/22收46,041(-1.81%)失守季線"}
+/industries/台股市場動態：復市首日、10/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：復市首日、10/22收46,041"}
+/industries/台股市場動態：復市首日、10/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：復市首日、10/22收46,041"}
+/industries/台股市場動態：復市首日收46,096、量放9,765億/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：復市首日收46,096、量放9,765億"}
+/industries/台股市場動態：虎頭蛇尾、散戶資金創高/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：虎頭蛇尾、散戶資金創高"}
+/industries/台股市場動態：虎頭蛇尾後強彈、散戶資金創高/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：虎頭蛇尾後強彈、散戶資金創高"}
+/industries/台股市場動態：強彈站回47K、年底作帳啟動/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：強彈站回47K、年底作帳啟動"}
+/industries/台股市場動態：回測季線、外資轉賣、年底作帳仍在/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：回測季線、外資轉賣、年底作帳仍在"}
+/industries/台股市場動態：回測季線、外資轉賣、年底作帳仍在/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：回測季線、外資轉賣、年底作帳仍在"}
+/industries/台股市場動態：回測季線、外資轉賣、年底作帳仍在/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：回測季線、外資轉賣、年底作帳仍在"}
+/industries/友達轉虧：Q3每股虧0.33元、中科廠售台積電、廣達撤銷華亞廠收購/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "友達轉虧：Q3每股虧0.33元、中科廠售台積電、廣達撤銷華亞廠收購"}
+/industries/台股市場動態：失守半年線、外資狂賣、年底作帳仍在/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：失守半年線、外資狂賣、年底作帳仍在"}
+/industries/台股市場動態：失守半年線、外資狂賣、年底作帳仍在/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：失守半年線、外資狂賣、年底作帳仍在"}
+/industries/台股市場動態：失守半年線、外資狂賣、年底作帳仍在/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：失守半年線、外資狂賣、年底作帳仍在"}
+/industries/友達轉虧：Q3每股虧0.33元、中科廠售台積電/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "友達轉虧：Q3每股虧0.33元、中科廠售台積電"}
+/industries/台廠籌資擴產潮：現增、轉債、GDR/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台廠籌資擴產潮：現增、轉債、GDR與聯貸"}
+/industries/台股市場動態：失守半年線、外資狂賣、公股護盤/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：失守半年線、外資狂賣、公股護盤"}
+/industries/台股市場動態：失守半年線、外資狂賣、公股護盤/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：失守半年線、外資狂賣、公股護盤"}
+/industries/台股市場動態：失守半年線、外資狂賣、公股護盤/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：失守半年線、外資狂賣、公股護盤"}
+/industries/Wi-Fi/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "Wi-Fi 7/8換機週期：立積、瑞昱"}
+/industries/台股市場動態：失守半年線、外資狂賣、融資追繳/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：失守半年線、外資狂賣、融資追繳"}
+/industries/台股市場動態：失守半年線、外資狂賣、融資追繳/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：失守半年線、外資狂賣、融資追繳"}
+/industries/台股市場動態：失守半年線、外資狂賣、融資追繳/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：失守半年線、外資狂賣、融資追繳"}
+/industries/記憶體缺貨衝擊終端：PC、遊戲機、手機、顯卡、車用漲價/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "記憶體缺貨衝擊終端：PC、遊戲機、手機、顯卡、車用漲價"}
+/industries/美股AI股大逃殺：費半-12.28%、Nasdaq修正、科技七巨頭市值蒸發逾1兆美元/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "美股AI股大逃殺：費半-12.28%、Nasdaq修正、科技七巨頭市值蒸發逾1兆美元"}
+/industries/台股市場動態：史上最大盤中跌點、國安基金第10度護盤、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：史上最大盤中跌點、國安基金第10度護盤、外資連賣7日"}
+/industries/台股市場動態：史上最大盤中跌點、國安基金第10度護盤、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：史上最大盤中跌點、國安基金第10度護盤、外資連賣7日"}
+/industries/台股市場動態：史上最大盤中跌點、國安基金第10度護盤、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：史上最大盤中跌點、國安基金第10度護盤、外資連賣7日"}
+/industries/台股市場動態：史上最大盤中跌點後國安基金護盤、金管會限空令、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：史上最大盤中跌點後國安基金護盤、金管會限空令、外資連賣7日"}
+/industries/台股市場動態：史上最大盤中跌點後國安基金護盤、金管會限空令、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：史上最大盤中跌點後國安基金護盤、金管會限空令、外資連賣7日"}
+/industries/台股市場動態：史上最大盤中跌點後國安基金護盤、金管會限空令、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：史上最大盤中跌點後國安基金護盤、金管會限空令、外資連賣7日"}
+/industries/美股AI股大逃殺/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "美股AI股大逃殺與反彈：費半一日-12.28%後+4.16%"}
+/industries/台股市場動態：史上最大單週跌點後國安基金護盤、金管會限空令、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：史上最大單週跌點後國安基金護盤、金管會限空令、外資連賣7日"}
+/industries/台股市場動態：史上最大單週跌點後國安基金護盤、金管會限空令、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：史上最大單週跌點後國安基金護盤、金管會限空令、外資連賣7日"}
+/industries/台股市場動態：史上最大單週跌點後國安基金護盤、金管會限空令、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：史上最大單週跌點後國安基金護盤、金管會限空令、外資連賣7日"}
+/industries/台股市場動態：史上最大單週跌點後國安基金護盤、限空令、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：史上最大單週跌點後國安基金護盤、限空令、外資連賣7日"}
+/industries/台股市場動態：史上最大單週跌點後國安基金護盤、限空令、外資連賣7日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：史上最大單週跌點後國安基金護盤、限空令、外資連賣7日"}
+/industries/Marvell併購Lumentum/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "Marvell併購Lumentum與ASIC客製化需求鏈（含聯發科AI ASIC）"}
+/industries/記憶體缺貨衝擊終端/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "記憶體缺貨衝擊終端"}
+/industries/台股市場動態：國安基金第十度護盤，單日+1,960點但外資連賣8日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：國安基金第十度護盤，單日+1,960點但外資連賣8日"}
+/industries/台股市場動態：國安基金第十度護盤，單日+1,960點但外資連賣8日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：國安基金第十度護盤，單日+1,960點但外資連賣8日"}
+/industries/Google第8代TPU/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "Google第8代TPU與TorchTPU挑戰輝達生態（新增）"}
+/industries/同欣電收購新加坡環邦科技GTC：封測一站式整合/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "同欣電收購新加坡環邦科技GTC：封測一站式整合（由雛形升級）"}
+/industries/台股市場動態：國安基金第十度護盤，連兩日大漲但外資連賣9日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：國安基金第十度護盤，連兩日大漲但外資連賣9日"}
+/industries/台股市場動態：國安基金第十度護盤，連兩日大漲但外資連賣9日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：國安基金第十度護盤，連兩日大漲但外資連賣9日"}
+/industries/台股市場動態：國安基金第十度護盤，三日反彈約6,000點、外資連賣10日但賣壓收斂/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：國安基金第十度護盤，三日反彈約6,000點、外資連賣10日但賣壓收斂"}
+/industries/台股市場動態：國安基金第十度護盤，三日反彈約6,000點、外資連賣10日但賣壓收斂/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：國安基金第十度護盤，三日反彈約6,000點、外資連賣10日但賣壓收斂"}
+/industries/台股市場動態：國安基金第十度護盤，三日反彈4,555點、外資連賣10日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：國安基金第十度護盤，三日反彈4,555點、外資連賣10日"}
+/industries/台股市場動態：國安基金第十度護盤，三日反彈4,555點、外資連賣10日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：國安基金第十度護盤，三日反彈4,555點、外資連賣10日"}
+/industries/輝達董事會調查黃仁勳：WSJ稱準備撤換CEO/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "輝達董事會調查黃仁勳：WSJ稱準備撤換CEO"}
+/industries/同欣電收購新加坡環邦科技GTC/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "同欣電收購新加坡環邦科技GTC"}
+/industries/台股市場動態：國安基金第十度護盤，三日反彈後今日回跌1,165點、外資連賣11日/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：國安基金第十度護盤，三日反彈後今日回跌1,165點、外資連賣11日"}
+/industries/台股市場動態：國安基金第十度護盤，三日反彈後今日回跌1,165點、外資連賣11日/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：國安基金第十度護盤，三日反彈後今日回跌1,165點、外資連賣11日"}
+/industries/台廠籌資擴產/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台廠籌資擴產與海外擴產"}
+/industries/台股市場動態：國安基金第十度護盤，11/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：國安基金第十度護盤，11/12回跌1,165點、外資連賣11日"}
+/industries/台股市場動態：國安基金第十度護盤，11/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：國安基金第十度護盤，11/12回跌1,165點、外資連賣11日"}
+/industries/黃仁勳辭任輝達執行長：換帥、司法調查/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "黃仁勳辭任輝達執行長：換帥、司法調查與國會作證"}
+/industries/台股市場動態：外資終止連11賣、週漲10%，國安基金第十度護盤/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：外資終止連11賣、週漲10%，國安基金第十度護盤"}
+/industries/台股市場動態：外資終止連11賣、週漲10%，國安基金第十度護盤/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：外資終止連11賣、週漲10%，國安基金第十度護盤"}
+/industries/上市櫃庫藏股買回潮/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "上市櫃庫藏股買回潮"}
+/industries/台股市場動態：外資終止連11賣、週漲10%，國安基金護盤/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：外資終止連11賣、週漲10%，國安基金護盤"}
+/industries/台股市場動態：外資終止連11賣、週漲10%，國安基金護盤/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：外資終止連11賣、週漲10%，國安基金護盤"}
+/industries/先進封裝擴產：日月光、矽品、CoWoS、CoPoS/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "先進封裝擴產：日月光、矽品、CoWoS、CoPoS"}
+/industries/台股市場動態：史上第二大跌點，證交所/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：史上第二大跌點，證交所與央行護盤"}
+/industries/台股市場動態：史上第二大跌點，證交所/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：史上第二大跌點，證交所與央行護盤"}
+/industries/中國經濟走弱/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "中國經濟走弱與中國AI硬體股重挫"}
+/industries/台股市場動態：史上第二大跌點後，護盤/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：史上第二大跌點後，護盤與止跌訊號觀察"}
+/industries/台股市場動態：史上第二大跌點後，護盤/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：史上第二大跌點後，護盤與止跌訊號觀察"}
+/industries/台股市場動態：兩日重挫8.2%後，護盤/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：兩日重挫8.2%後，護盤與止跌訊號觀察"}
+/industries/台股市場動態：兩日重挫8.2%後，護盤/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：兩日重挫8.2%後，護盤與止跌訊號觀察"}
+/industries/黃仁勳辭任、走私調查/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "黃仁勳辭任、走私調查與渾水放空"}
+/industries/台股市場動態：兩日重挫後驚險守4萬點，外資賣壓未歇/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：兩日重挫後驚險守4萬點，外資賣壓未歇"}
+/industries/台股市場動態：兩日重挫後驚險守4萬點，外資賣壓未歇/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：兩日重挫後驚險守4萬點，外資賣壓未歇"}
+/industries/深圳APEC川習普三方峰會/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "深圳APEC川習普三方峰會"}
+/industries/台股市場動態：九檔違約交割，外資賣壓未歇/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：九檔違約交割，外資賣壓未歇"}
+/industries/台股市場動態：九檔違約交割，外資賣壓未歇/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：九檔違約交割，外資賣壓未歇"}
+/industries/輝達治理危機/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "輝達治理危機與FY27Q3財報（黃仁勳辭任、董事會拒回任、渾水放空、國會調查）"}
+/industries/台股市場動態：失守年線、櫃買重挫7%、融資斷頭/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：失守年線、櫃買重挫7%、融資斷頭與二度限空"}
+/industries/台股市場動態：失守年線、櫃買重挫7%、融資斷頭/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：失守年線、櫃買重挫7%、融資斷頭與二度限空"}
+/industries/台股市場動態：失守年線、史上最大週跌點、融資斷頭/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：失守年線、史上最大週跌點、融資斷頭與限空令2.0"}
+/industries/台股市場動態：失守年線、史上最大週跌點、融資斷頭/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：失守年線、史上最大週跌點、融資斷頭與限空令2.0"}
+/industries/台股市場動態：失守年線、史上最大週跌點、融資斷頭/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：失守年線、史上最大週跌點、融資斷頭與限空令3.0"}
+/industries/台股市場動態：失守年線、史上最大週跌點、融資斷頭、限空令3.0/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：失守年線、史上最大週跌點、融資斷頭、限空令3.0與反彈"}
+/industries/台股市場動態：失守年線、史上最大週跌點、融資斷頭、限空令3.0/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：失守年線、史上最大週跌點、融資斷頭、限空令3.0與反彈"}
+/industries/台股市場動態：失守年線、史上最大週跌點、融資斷頭、限空令3.0/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "台股市場動態：失守年線、史上最大週跌點、融資斷頭、限空令3.0與反彈"}
+/industries/輝達治理危機落幕？黃仁勳11/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "輝達治理危機落幕？黃仁勳11/23閃電復職（含SEC、司法部、國會調查）"}
+/industries/台股市場動態：失守年線、融資壓力、限空令/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：失守年線、融資壓力、限空令與熱錢撤離"}
+/industries/台股市場動態：重挫後反彈、外資提款/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：重挫後反彈、外資提款與官股護盤"}
+/industries/台股市場動態：重挫後反彈、外資提款/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：重挫後反彈、外資提款與官股護盤"}
+/industries/中國股市政策護盤/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "中國股市政策護盤與AI硬體股反彈"}
+/industries/全球股市AI交易修正/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "全球股市AI交易修正與反彈（美股、日韓台港）"}
+/industries/面板雙虎輕資產轉型/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "面板雙虎輕資產轉型"}
+/industries/台股市場動態：選後行情、外資提款/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：選後行情、外資提款與官股護盤"}
+/industries/台股市場動態：選後行情、外資回補/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：選後行情、外資回補與年底作帳"}
+/industries/ASIC客製化晶片需求鏈/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "ASIC客製化晶片需求鏈（AWS、Google TPU、聯發科、Marvell併Lumentum）"}
+/industries/台股市場動態：選後行情、外資/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：選後行情、外資與年底作帳"}
+/industries/先進封裝擴產：CoWoS、CoPoS/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "先進封裝擴產：CoWoS、CoPoS"}
+/industries/中國股市政策/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "中國股市政策與AI硬體股"}
+/industries/量子運算/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "量子運算與後量子密碼（PQC）／QKD"}
+/industries/5G/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "5G SA與6G"}
+/industries/先進封裝擴產：CoWoS、CoPoS、EMIB/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "先進封裝擴產：CoWoS、CoPoS、EMIB"}
+/industries/先進封裝擴產：CoWoS、CoPoS、EMIB/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "先進封裝擴產：CoWoS、CoPoS、EMIB"}
+/industries/台股市場動態：重挫失守年線/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：重挫失守年線與國安基金"}
+/industries/面板報價/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "面板報價與電視需求"}
+/industries/台廠籌資擴產、併購/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台廠籌資擴產、併購與海外擴產"}
+/industries/消費電子需求疲弱/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "消費電子需求疲弱（面板、手機）"}
+/industries/消費電子需求疲弱/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "消費電子需求疲弱（面板、手機、PC）"}
+/industries/台股市場動態：失守年線後量縮震盪/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：失守年線後量縮震盪與國安基金"}
+/industries/台股市場動態：恐慌重挫、量縮破底/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：恐慌重挫、量縮破底"}
+/industries/台股市場動態：恐慌重挫、單週跌逾一成/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：恐慌重挫、單週跌逾一成"}
+/industries/先進封裝擴產：CoWoS、CoPoS、EMIB、TGV/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "先進封裝擴產：CoWoS、CoPoS、EMIB、TGV"}
+/industries/先進封裝擴產：CoWoS、CoPoS、EMIB、TGV/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "先進封裝擴產：CoWoS、CoPoS、EMIB、TGV"}
+/industries/台股市場動態：重挫逼近前低/tiers/tier_from_tracker/stocks {"code": "2327", "name": "國巨", "category": "台股市場動態：重挫逼近前低"}
+/industries/台股市場動態：前低保衛戰/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "台股市場動態：前低保衛戰"}
+/industries/中國晶片自主、股市政策/tiers/tier_from_tracker/stocks {"code": "2454", "name": "聯發科", "category": "中國晶片自主、股市政策與AI硬體股"}
+/industries/先進封裝擴產：CoWoS、CoPoS、EMIB、TGV、PLP/tiers/tier_from_tracker/stocks {"code": "3481", "name": "群創", "category": "先進封裝擴產：CoWoS、CoPoS、EMIB、TGV、PLP"}

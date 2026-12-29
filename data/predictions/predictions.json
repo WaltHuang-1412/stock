@@ -7548,10 +7548,10 @@
     ]
   },
   "settled_accuracy": "53.8%",
-  "settled_count": 805,
-  "holding_count": 170,
-  "total_success": 433,
-  "total_fail": 372,
+  "settled_count": 807,
+  "holding_count": 169,
+  "total_success": 434,
+  "total_fail": 373,
   "2026-03-30": {
     "predictions": [
       {
@@ -19767,10 +19767,12 @@
         "settlement_days": 10,
         "position": "5%",
         "score": 76,
-        "result": "holding",
-        "settled_date": null,
-        "settled_price": null,
-        "holding_days": 1
+        "result": "success",
+        "settled_date": "2026-12-29",
+        "settled_price": 323.5,
+        "holding_days": 1,
+        "return_pct": 9.11,
+        "fail_reason": "D10 收盤 323.5 ≥ 目標 320.2（settlement_checker 判定達標）；同日亦為 12-28 盤後定案的鐵律③ L4 開盤出場（12-28 賣超 -599 張佔前 5 日均量 17.6%）。依規定以 12-29 收盤 323.5 入帳（+9.11%；開盤價 302.5 計為 +2.02%）。出場當日法人轉買 +120 張（外資 +855、投信 -758），已決事項不重評"
       }
     ],
     "settled_accuracy": null,
@@ -19914,10 +19916,12 @@
         "settlement_days": 10,
         "position": "10%",
         "score": 90,
-        "result": "holding",
-        "settled_date": null,
-        "settled_price": null,
-        "holding_days": 1
+        "result": "fail",
+        "settled_date": "2026-12-29",
+        "settled_price": 172.0,
+        "holding_days": 1,
+        "return_pct": -0.29,
+        "fail_reason": "鐵律③法人反轉 L4 出場（12-28 賣超 -1,837 張佔前 5 日均量 18.5%，12-28 盤後定案 12-29 開盤出場）；依規定以 12-29 收盤 172.0 入帳（-0.29%；開盤價 170.5 計為 -1.16%）。出場當日法人續賣 -1,272 張（外資 +2,565、投信 -4,335），仍為 L4（14.2%）"
       }
     ],
     "settled_accuracy": null,
@@ -19935,6 +19939,27 @@
         "settlement_days": 10,
         "position": "5%",
         "score": 72,
+        "result": "holding",
+        "settled_date": null,
+        "settled_price": null,
+        "holding_days": 1
+      }
+    ],
+    "settled_accuracy": null,
+    "settled_count": 0
+  },
+  "2026-12-29": {
+    "predictions": [
+      {
+        "symbol": "9933",
+        "name": "中鼎",
+        "recommend_price": 57.6,
+        "target_price": 62.21,
+        "stop_loss": 51.84,
+        "stop_loss_pct": -10,
+        "settlement_days": 10,
+        "position": "10%",
+        "score": 81,
         "result": "holding",
         "settled_date": null,
         "settled_price": null,
