@@ -39,8 +39,8 @@
    "position": "5%",
    "track": "A",
    "score": 72,
-   "result": "holding",
-   "holding_days": 0,
+   "result": "success",
+   "holding_days": 2,
    "holding_days_label": "D0/10",
    "entry_rule": "開盤高於 170.46（+3%）不追；低於 157.23 不進場",
    "score_breakdown": {
@@ -70,10 +70,14 @@
    "holding_days_note": "settlement_checker 12-28 盤後輸出",
    "intraday_status": "續抱，跌破 157.23 即出場；開盤 166.0 進場條件成立，盤中最低 158.0（離停損 0.5%）；L0、真連買 3 天；exit_signal_checker 均線提示非鐵律",
    "close_price": 164.0,
-   "actual_close": 164.0,
+   "actual_close": 184.5,
    "change_percent": -0.91,
-   "return_pct": -0.91,
-   "holding_status": "D0；收 164.0（-0.91%）；12-28 法人 +544 張（外資 +710、投信 -47、自營 -119），真連買 4 天、10 日 7 買 3 賣累計 +3,604 張；反轉 L0；盤中最低 158.0，距停損 157.23 收盤計 4.1% → 續抱，收盤跌破 157.23 出場"
+   "return_pct": 11.48,
+   "holding_status": "D0；收 164.0（-0.91%）；12-28 法人 +544 張（外資 +710、投信 -47、自營 -119），真連買 4 天、10 日 7 買 3 賣累計 +3,604 張；反轉 L0；盤中最低 158.0，距停損 157.23 收盤計 4.1% → 續抱，收盤跌破 157.23 出場",
+   "settled_date": "2026-12-30",
+   "settled_price": 184.5,
+   "success_note": "D2 收盤 184.5 ≥ 目標 178.74（settlement_checker 判定達標），以收盤價入帳 +11.48%。資安族群走強，盤中最高 187.5。同日法人轉賣 -3,038 張（外資 -3,057、投信 -51），佔均量 27.2%，屬 L4；達標結案在先，不影響判定",
+   "sync_note": "2026-12-30 盤後結算，同步寫入來源檔／removed_stocks／predictions"
   }
  ],
  "carry_over": [
