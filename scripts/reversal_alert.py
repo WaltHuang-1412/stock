@@ -57,7 +57,7 @@ except ImportError:
 
 # 導入 TWSE 快取模組（避免重複 API 呼叫）
 try:
-    from twse_institutional_cache import get_institutional_data as cached_get_institutional
+    from twse_institutional_cache import get_institutional_data as cached_get_institutional, fetch_all_institutional
     HAS_CACHE = True
 except ImportError:
     HAS_CACHE = False
@@ -430,12 +430,23 @@ def get_institutional_data(stock_code, date_str):
     return None
 
 def get_trading_dates(days=10):
-    """Get last N trading days (Mon-Fri)"""
+    """Get last N trading days (Mon-Fri, excluding exchange holidays)
+
+    2026-12-31 修正：平日休市日（全市場查無 T86）不再佔用名額，否則休市後
+    10 個交易日內窗口會少一天、累計正負可能相反（2409 友達 12-30 案例）。
+    今天的 T86 可能尚未公布，仍照舊佔一格。
+    """
     dates = []
     current = datetime.now()
-    while len(dates) < days:
-        if current.weekday() < 5:  # Mon-Fri
-            dates.append(current.strftime('%Y%m%d'))
+    today = current.strftime('%Y%m%d')
+    for _ in range(days * 3):
+        if len(dates) >= days:
+            break
+        date_str = current.strftime('%Y%m%d')
+        if current.weekday() < 5 and (
+            date_str == today or not HAS_CACHE or fetch_all_institutional(date_str)
+        ):
+            dates.append(date_str)
         current -= timedelta(days=1)
     return dates
 
