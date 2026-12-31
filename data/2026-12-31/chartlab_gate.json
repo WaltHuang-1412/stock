@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-31T08:07:45",
+  "generated_at": "2026-12-31T08:13:11",
   "results": [
+    {
+      "asof": "2026-12-30",
+      "close": 25.65,
+      "chg_pct": 0.2,
+      "structure": "up",
+      "support": 25.45,
+      "support_touches": 1,
+      "support_dist_pct": 0.78,
+      "resistance": 26.18,
+      "resistance_dist_pct": 2.08,
+      "vs_ma20_pct": 3.4,
+      "vs_ma60_pct": -3.34,
+      "rsi14": 53.1,
+      "volume_state": "normal",
+      "vol5_ratio": 1.02,
+      "last_vol_ratio": 1.22,
+      "new_low_10d": false,
+      "flag": "none",
+      "code": "2371"
+    },
     {
       "asof": "2026-12-30",
       "close": 58.0,
@@ -1242,10 +1262,5 @@
       "code": "3022"
     }
   ],
-  "errors": [
-    {
-      "code": "2371",
-      "error": "2371: .TW/.TWO 都抓不到資料 (404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/2371.TWO?interval=1d&range=1y&events=div%2Csplit&includeAdjustedClose=true)"
-    }
-  ]
+  "errors": []
 }
