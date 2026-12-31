@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "version": "v8.3.11",
-  "phase": "before_market",
+  "phase": "intraday",
   "settings": {
     "stop_loss_pct": -10,
     "settlement_days": 10
@@ -54,7 +54,16 @@
         "已大漲": "5 日 +3.7%，通過",
         "Step 8": "真連買 10 天＋累計>0＋L0，通過"
       },
-      "dossier": "三來源 ok；5 天內無法說會／除權息；今日重訊為蘇州子公司臨時股東會決議，中性"
+      "dossier": "三來源 ok；5 天內無法說會／除權息；今日重訊為蘇州子公司臨時股東會決議，中性",
+      "intraday_price": 676.0,
+      "intraday_time": "2026-12-31 12:18",
+      "intraday_day_change_pct": 9.03,
+      "intraday_open": 613.0,
+      "intraday_high": 680.0,
+      "intraday_low": 613.0,
+      "intraday_return_pct": 9.03,
+      "holding_days_note": "settlement_checker 12-31 盤中輸出（含今日）",
+      "intraday_status": "續抱；開盤 613<638.6 進場條件成立；盤中 676.0 已越目標 669.6（最高 680.0），D0 不結算，1/4（D1）起以收盤判定；L0、真連買 10 天；量比 3.1"
     },
     {
       "stock_code": "9933",
@@ -71,8 +80,8 @@
       "score": 56,
       "original_score": 81,
       "result": "holding",
-      "holding_days": 1,
-      "holding_days_label": "D1/10",
+      "holding_days": 2,
+      "holding_days_label": "D2/10",
       "prev_close": 58.0,
       "return_pct": 0.69,
       "score_breakdown": {
@@ -84,7 +93,16 @@
         "EPS": 5
       },
       "note": "⏳沿用進行中追蹤 D1/10（settlement_checker 12-31 盤前輸出），維持原進場價 57.6／停損 51.84 不變，不重複建倉",
-      "reason": "12-30 三大法人 +124 張（外資 +383、投信 0），買超連兩日縮小；真連買 7 天、10 日累計 +3,486 張、反轉 L0；儀表板仍只列再生能源觀察題材；鐵律均未觸發 → 續抱；距停損 10.6%"
+      "reason": "12-30 三大法人 +124 張（外資 +383、投信 0），買超連兩日縮小；真連買 7 天、10 日累計 +3,486 張、反轉 L0；儀表板仍只列再生能源觀察題材；鐵律均未觸發 → 續抱；距停損 10.6%",
+      "intraday_price": 59.2,
+      "intraday_time": "2026-12-31 12:18",
+      "intraday_day_change_pct": 2.07,
+      "intraday_open": 57.1,
+      "intraday_high": 59.5,
+      "intraday_low": 57.1,
+      "intraday_return_pct": 2.78,
+      "holding_days_note": "settlement_checker 12-31 盤中輸出（含今日）",
+      "intraday_status": "續抱；L0、真連買 7 天；站回 5 日線"
     },
     {
       "stock_code": "2371",
@@ -101,8 +119,8 @@
       "score": 39,
       "original_score": 76,
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "prev_close": 25.65,
       "return_pct": 0.2,
       "score_breakdown": {
@@ -117,7 +135,16 @@
         "EPS": -3
       },
       "note": "⏳沿用進行中追蹤 D0/10（settlement_checker 12-31 盤前輸出），維持原進場價 25.6／停損 23.04 不變，不重複建倉",
-      "reason": "12-30 三大法人 -109 張（外資 -81），連買 3 天中斷；反轉 L2（賣超佔均量 1.9%），未達 L3/L4；今日重電題材名單已無大同，只剩觀察區的 AI 軟體；鐵律均未觸發 → 續抱、不加碼；距停損 10.2%"
+      "reason": "12-30 三大法人 -109 張（外資 -81），連買 3 天中斷；反轉 L2（賣超佔均量 1.9%），未達 L3/L4；今日重電題材名單已無大同，只剩觀察區的 AI 軟體；鐵律均未觸發 → 續抱、不加碼；距停損 10.2%",
+      "intraday_price": 26.0,
+      "intraday_time": "2026-12-31 12:17",
+      "intraday_day_change_pct": 1.36,
+      "intraday_open": 25.4,
+      "intraday_high": 26.05,
+      "intraday_low": 25.4,
+      "intraday_return_pct": 1.56,
+      "holding_days_note": "settlement_checker 12-31 盤中輸出（含今日）",
+      "intraday_status": "續抱、不加碼；L2（-109 張，佔均量 2.0%），未達 L3/L4；量比 0.4"
     }
   ],
   "carry_over": [
@@ -140,8 +167,8 @@
       "score": 56,
       "original_score": 81,
       "result": "holding",
-      "holding_days": 1,
-      "holding_days_label": "D1/10",
+      "holding_days": 2,
+      "holding_days_label": "D2/10",
       "prev_close": 58.0,
       "return_pct": 0.69,
       "score_breakdown": {
@@ -153,7 +180,16 @@
         "EPS": 5
       },
       "note": "⏳沿用進行中追蹤 D1/10（settlement_checker 12-31 盤前輸出），維持原進場價 57.6／停損 51.84 不變，不重複建倉",
-      "reason": "12-30 三大法人 +124 張（外資 +383、投信 0），買超連兩日縮小；真連買 7 天、10 日累計 +3,486 張、反轉 L0；儀表板仍只列再生能源觀察題材；鐵律均未觸發 → 續抱；距停損 10.6%"
+      "reason": "12-30 三大法人 +124 張（外資 +383、投信 0），買超連兩日縮小；真連買 7 天、10 日累計 +3,486 張、反轉 L0；儀表板仍只列再生能源觀察題材；鐵律均未觸發 → 續抱；距停損 10.6%",
+      "intraday_price": 59.2,
+      "intraday_time": "2026-12-31 12:18",
+      "intraday_day_change_pct": 2.07,
+      "intraday_open": 57.1,
+      "intraday_high": 59.5,
+      "intraday_low": 57.1,
+      "intraday_return_pct": 2.78,
+      "holding_days_note": "settlement_checker 12-31 盤中輸出（含今日）",
+      "intraday_status": "續抱；L0、真連買 7 天；站回 5 日線"
     },
     {
       "stock_code": "2371",
@@ -170,8 +206,8 @@
       "score": 39,
       "original_score": 76,
       "result": "holding",
-      "holding_days": 0,
-      "holding_days_label": "D0/10",
+      "holding_days": 1,
+      "holding_days_label": "D1/10",
       "prev_close": 25.65,
       "return_pct": 0.2,
       "score_breakdown": {
@@ -186,7 +222,16 @@
         "EPS": -3
       },
       "note": "⏳沿用進行中追蹤 D0/10（settlement_checker 12-31 盤前輸出），維持原進場價 25.6／停損 23.04 不變，不重複建倉",
-      "reason": "12-30 三大法人 -109 張（外資 -81），連買 3 天中斷；反轉 L2（賣超佔均量 1.9%），未達 L3/L4；今日重電題材名單已無大同，只剩觀察區的 AI 軟體；鐵律均未觸發 → 續抱、不加碼；距停損 10.2%"
+      "reason": "12-30 三大法人 -109 張（外資 -81），連買 3 天中斷；反轉 L2（賣超佔均量 1.9%），未達 L3/L4；今日重電題材名單已無大同，只剩觀察區的 AI 軟體；鐵律均未觸發 → 續抱、不加碼；距停損 10.2%",
+      "intraday_price": 26.0,
+      "intraday_time": "2026-12-31 12:17",
+      "intraday_day_change_pct": 1.36,
+      "intraday_open": 25.4,
+      "intraday_high": 26.05,
+      "intraday_low": 25.4,
+      "intraday_return_pct": 1.56,
+      "holding_days_note": "settlement_checker 12-31 盤中輸出（含今日）",
+      "intraday_status": "續抱、不加碼；L2（-109 張，佔均量 2.0%），未達 L3/L4；量比 0.4"
     }
   ],
   "opening_exits_today": [
@@ -332,5 +377,158 @@
     "6669 緯穎": "39 分；❌ <70",
     "2353 宏碁": "36 分；❌ <70；點名↓",
     "5243 乙盛-KY": "34 分；❌ <70"
+  },
+  "track_b_observations": [
+    {
+      "stock_code": "2615",
+      "stock_name": "萬海",
+      "score": 104,
+      "source": "intraday",
+      "note": "觀察：儀表板未點名（篩選①）"
+    },
+    {
+      "stock_code": "2609",
+      "stock_name": "陽明",
+      "score": 103,
+      "source": "intraday",
+      "note": "觀察：題材僅🟢中度與觀察區（篩選①，待裁示）"
+    },
+    {
+      "stock_code": "2606",
+      "stock_name": "裕民",
+      "score": 86,
+      "source": "intraday",
+      "note": "外資近 5 日 -3,854 張（篩選②）；真連買 1 天"
+    },
+    {
+      "stock_code": "2882",
+      "stock_name": "國泰金",
+      "score": 83,
+      "source": "intraday",
+      "note": "外資近 5 日約 -29K 張（篩選②）"
+    },
+    {
+      "stock_code": "2883",
+      "stock_name": "凱基金",
+      "score": 80,
+      "source": "intraday",
+      "note": "真連買 2 天；點名→／↓；今日跌約 4%"
+    },
+    {
+      "stock_code": "2344",
+      "stock_name": "華邦電",
+      "score": 77,
+      "source": "intraday",
+      "note": "記憶體主題↓且點名↓（篩選①）"
+    },
+    {
+      "stock_code": "2002",
+      "stock_name": "中鋼",
+      "score": 76,
+      "source": "intraday",
+      "note": "外資近 5 日 -1,554 張（篩選②）；點名↓"
+    },
+    {
+      "stock_code": "2027",
+      "stock_name": "大成鋼",
+      "score": 73,
+      "source": "intraday",
+      "note": "<75；外資近 5 日約 -13K 張"
+    },
+    {
+      "stock_code": "2637",
+      "stock_name": "慧洋-KY",
+      "score": 70,
+      "source": "intraday",
+      "note": "<75；外資近 5 日 -1,012 張"
+    },
+    {
+      "stock_code": "2006",
+      "stock_name": "東和鋼鐵",
+      "score": 64,
+      "source": "intraday",
+      "note": "<75"
+    },
+    {
+      "stock_code": "2376",
+      "stock_name": "技嘉",
+      "score": 62,
+      "source": "intraday",
+      "note": "<75；外資近 5 日 -8,121 張；點名↓"
+    },
+    {
+      "stock_code": "5434",
+      "stock_name": "崇越",
+      "score": 55,
+      "source": "intraday",
+      "note": "<75；10 日累計 -549 張、反轉狀態不明；投信近 5 日 -3,546 張"
+    },
+    {
+      "stock_code": "6776",
+      "stock_name": "展碁國際",
+      "score": 53,
+      "source": "intraday",
+      "note": "<75；當日時事 0 提及；法人 10 日只買 115 張"
+    },
+    {
+      "stock_code": "2385",
+      "stock_name": "群光",
+      "score": 42,
+      "source": "intraday",
+      "note": "<75；當日時事 0 提及"
+    },
+    {
+      "stock_code": "2353",
+      "stock_name": "宏碁",
+      "score": 41,
+      "source": "intraday",
+      "note": "<75；外資近 5 日 -7,769 張；點名↓"
+    }
+  ],
+  "intraday_review": {
+    "time": "2026-12-31 12:18（Yahoo regularMarketPrice）",
+    "taiex": 38999.51,
+    "taiex_chg_pct": -0.2,
+    "exit_signals": "無鐵律出場；6139 亞翔盤中越目標但 D0 不結算",
+    "track_b_new": 0,
+    "holdings_stop_check": {
+      "6770": {
+        "price": 47.55,
+        "chg_pct": -0.73,
+        "stop_loss": 73.26
+      },
+      "2337": {
+        "price": 60.7,
+        "chg_pct": -0.98,
+        "stop_loss": 147.6
+      },
+      "2313": {
+        "price": 184.5,
+        "chg_pct": -0.81,
+        "stop_loss": 235.98
+      },
+      "3090": {
+        "price": 124.0,
+        "chg_pct": 1.64,
+        "stop_loss": 256.5
+      },
+      "1301": {
+        "price": 59.0,
+        "chg_pct": -1.99,
+        "stop_loss": 54.08
+      },
+      "4938": {
+        "price": 94.2,
+        "chg_pct": -0.32,
+        "stop_loss": 76.5
+      },
+      "2330": {
+        "price": 2165.0,
+        "chg_pct": -0.46,
+        "stop_loss": null
+      }
+    },
+    "detector": "取得 335/338 檔、訊號 27 檔、強訊號 8 檔，無一達標",
+    "preflight": "無 ERROR；偵測器檔已補齊"
   }
 }
