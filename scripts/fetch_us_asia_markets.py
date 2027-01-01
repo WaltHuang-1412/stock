@@ -111,6 +111,17 @@ def fetch_yahoo_quote(symbol: str) -> Dict[str, Any]:
         current_price = meta.get('regularMarketPrice', 0)
         prev_close = _prev_trading_close(result, meta)
         if not prev_close:
+            # 2027-01-01 修：Yahoo 對期貨（CL=F/GC=F）的 range=5d 只回 meta、沒有 K 棒，
+            # 直接退回 chartPreviousClose 會拿到數日前收盤（WTI 實際 +5.6% 被報成 +0.94%）。
+            # 先改用 range=10d 取日 K，仍失敗才退回並警告。
+            try:
+                r10 = requests.get(url.replace('range=5d', 'range=10d'),
+                                   headers=HEADERS, timeout=10).json()['chart']['result'][0]
+                prev_close = _prev_trading_close(r10, r10['meta'])
+            except Exception:
+                prev_close = None
+        if not prev_close:
+            print(f"⚠️ {symbol}: 取不到前一交易日收盤，漲跌幅改用 chartPreviousClose，可能不是單日漲跌")
             prev_close = meta.get('chartPreviousClose', meta.get('previousClose', current_price))
 
         if prev_close and prev_close > 0:
